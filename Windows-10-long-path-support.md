@@ -1,3 +1,13 @@
+### 8.3 filenames
+
+StaxRip has limited support for 8.3 filenames to workaround the 260 character limitation of Windows file paths.
+
+A problem with 8.3 filenames is not all drives have 8.3 filename support enabled by default because it has a negative performance impact. It's enabled by default on the C drive so maybe the performance is not so bad.
+
+Not all but only the most important staxrip features support the 8.3 filename workaround, more can be added by request.
+
+[Info about 8.3 filenames.](https://helgeklein.com/blog/2008/09/why-disabling-the-creation-of-83-dos-file-names-will-not-improve-performance-or-will-it/)
+
 ### Finished
 
 [AviSynth](https://github.com/AviSynth/AviSynthPlus/issues/187)
