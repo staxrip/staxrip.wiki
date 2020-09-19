@@ -1,4 +1,5 @@
-### 8.3 filenames
+8.3 filename workaround
+-----------------------
 
 StaxRip has limited support for 8.3 filenames to workaround the 260 character limitation of Windows file paths.
 
@@ -8,17 +9,29 @@ Not all but only the most important staxrip features support the 8.3 filename wo
 
 [Info about 8.3 filenames.](https://helgeklein.com/blog/2008/09/why-disabling-the-creation-of-83-dos-file-names-will-not-improve-performance-or-will-it/)
 
-### Finished
 
-[AviSynth](https://github.com/AviSynth/AviSynthPlus/issues/187)
+Prefix workaround
+-----------------
 
-[mkvtoolnix](https://gitlab.com/mbunkus/mkvtoolnix/-/issues/2916)
+Many WinAPIs support a long path workaround by prefixing the path with `\\?\`. This is only supported by a few tools like ffmpeg and StaxRip uses it only for the most important features, more can be added by request.
 
-### Under Construction
 
-https://code.videolan.org/videolan/x264/-/merge_requests/37
+Real long path support in Windows 10
+------------------------------------
 
-### Unfinished
+Real long path support is disabled by default in Windows 10, it can be enabled but will only work for tools that actually support it, most tools don't support real long paths.
+
+StaxRip supports it but it does not help because most of the tools used by StaxRip don't support real long paths.
+
+[AviSynth](https://github.com/AviSynth/AviSynthPlus/issues/187) will support it in the next release.
+
+[mkvtoolnix](https://gitlab.com/mbunkus/mkvtoolnix/-/issues/2916) supports it since v50.
+
+For [x264](https://code.videolan.org/videolan/x264/-/merge_requests/37) there is a merge request so it will likely be soon supported.
+
+
+Requests
+--------
 
 [MP4Box](https://github.com/gpac/gpac/issues/1589)
 
@@ -30,7 +43,9 @@ https://code.videolan.org/videolan/x264/-/merge_requests/37
 
 [media-autobuild_suite](https://github.com/m-ab-s/media-autobuild_suite/issues/1806)
 
-### Manifests
+
+Manifests
+---------
 
 x264:
 https://code.videolan.org/gramner/x264/-/blob/win10_long_path/x264res.manifest
@@ -47,7 +62,9 @@ https://raw.githubusercontent.com/mpv-player/mpv/master/osdep/mpv.exe.manifest
 mpv.net:
 https://raw.githubusercontent.com/stax76/mpv.net/master/mpv.net/app.manifest
 
-### Code
+
+Code
+----
 
 https://code.videolan.org/videolan/x264/-/merge_requests/37
 
