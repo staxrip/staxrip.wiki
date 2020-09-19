@@ -45,6 +45,8 @@ Requests
 
 [media-autobuild_suite](https://github.com/m-ab-s/media-autobuild_suite/issues/1806)
 
+[avsmeter](https://forum.doom9.org/showthread.php?p=1923853#post1923853)
+
 
 Manifests
 ---------
