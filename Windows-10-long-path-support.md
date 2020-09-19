@@ -16,18 +16,20 @@ Prefix workaround
 Many WinAPIs support a long path workaround by prefixing the path with `\\?\`. This is only supported by a few tools like ffmpeg and StaxRip uses it only for the most important features, more can be added by request.
 
 
-Real long path support in Windows 10
-------------------------------------
+Long path support in Windows 10
+-------------------------------
 
-Real long path support is disabled by default in Windows 10, it can be enabled but will only work for tools that actually support it, most tools don't support real long paths.
+Long path support is disabled by default in Windows 10, it can be enabled but will only work for tools that actually support it, most tools don't support long paths.
 
-StaxRip supports it but it does not help because most of the tools used by StaxRip don't support real long paths.
+StaxRip supports long paths but it does not help because most of the tools used by StaxRip don't support long paths.
 
 [AviSynth](https://github.com/AviSynth/AviSynthPlus/issues/187) will support it in the next release.
 
 [mkvtoolnix](https://gitlab.com/mbunkus/mkvtoolnix/-/issues/2916) supports it since v50.
 
-For [x264](https://code.videolan.org/videolan/x264/-/merge_requests/37) there is a merge request so it will likely be soon supported.
+[x264](https://code.videolan.org/videolan/x264/-/merge_requests/37) has a merge request so it will likely be soon supported.
+
+avs2pipemod supports long paths.
 
 
 Requests
