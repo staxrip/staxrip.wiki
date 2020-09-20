@@ -45,7 +45,7 @@ Prefix trick not working.
 [x265](https://bitbucket.org/multicoreware/x265_git/issues/569/windows-10-long-path-support)  
 Prefix trick not working.
 
-[VapourSynth](https://github.com/vapoursynth/vapoursynth/issues/629)  
+[vspipe](https://github.com/vapoursynth/vapoursynth/issues/629)  
 Prefix trick not working.
 
 [ffmpeg](https://trac.ffmpeg.org/ticket/8885#ticket)  
