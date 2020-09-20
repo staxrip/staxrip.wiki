@@ -80,6 +80,20 @@ mpv.net
 https://raw.githubusercontent.com/stax76/mpv.net/master/mpv.net/app.manifest
 
 
+Visual Studio C++ -> Project -> Properties -> Linker -> Manifest File
+
+```
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+    <assemblyIdentity name="none" version="0.0.0.0"/>
+    <application xmlns="urn:schemas-microsoft-com:asm.v3">
+        <windowsSettings>
+            <longPathAware xmlns="http://schemas.microsoft.com/SMI/2016/WindowsSettings">true</longPathAware>
+        </windowsSettings>
+    </application>
+</assembly>
+```
+
 Code
 ----
 
