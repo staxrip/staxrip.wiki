@@ -3,7 +3,7 @@
 
 StaxRip has limited support for 8.3 filenames to workaround the 260 character limitation of Windows file paths.
 
-A problem with 8.3 filenames is not all drives have 8.3 filename support enabled by default because it has a negative performance impact. It's enabled by default on the C drive so maybe the performance is not so bad.
+A problem with 8.3 filenames is not all drives have 8.3 filename support enabled by default because it has a negative performance impact.
 
 Not all but only the most important staxrip features support the 8.3 filename workaround, more can be added by request.
 
@@ -12,8 +12,8 @@ Not all but only the most important staxrip features support the 8.3 filename wo
 [fsutil 8dot3name](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-8dot3name)
 
 
-Prefix workaround
------------------
+Prefix trick
+------------
 
 Many WinAPIs support a long path workaround by prefixing the path with `\\?\`. This is only supported by a few tools like ffmpeg and StaxRip uses it only for the most important features, more can be added by request.
 
@@ -38,25 +38,25 @@ Requests and Status
 -------------------
 
 [MP4Box](https://github.com/gpac/gpac/issues/1589)  
-Prefix workaround not working.
+Prefix trick not working.
 
 [x265](https://bitbucket.org/multicoreware/x265_git/issues/569/windows-10-long-path-support)  
-Prefix workaround not working.
+Prefix trick not working.
 
 [VapourSynth](https://github.com/vapoursynth/vapoursynth/issues/629)  
-Prefix workaround not working.
+Prefix trick not working.
 
 [ffmpeg](https://trac.ffmpeg.org/ticket/8885#ticket)  
-Prefix workaround does work but staxrip implements it only for the most important ffmpeg features, more can be added on request.
+Prefix trick works but staxrip implements it only for the most important ffmpeg features, more can be added on request.
 
 [avsmeter](https://forum.doom9.org/showthread.php?p=1923853#post1923853)  
-Prefix workaround not working, author is working on the request.
+Prefix trick not working, author is working on the request.
 
 [eac3to](https://forum.doom9.org/showthread.php?p=1923907#post1923907)  
-Prefix workaround does work but staxrip implements it only for the most important eac3to features, more can be added on request.
+Prefix trick does work but staxrip implements it only for the most important eac3to features, more can be added on request.
 
 [fdkaac](https://github.com/nu774/fdkaac/issues/42)  
-Prefix workaround does work and is used by StaxRip.
+Prefix trick works and is used by StaxRip.
 
 
 Manifests
