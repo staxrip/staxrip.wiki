@@ -12,10 +12,10 @@ Not all but only the most important staxrip features support the 8.3 filename wo
 [fsutil 8dot3name](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-8dot3name)
 
 
-Prefix trick
+Prefix Trick
 ------------
 
-Many WinAPIs support a long path workaround by prefixing the path with `\\?\`. This is only supported by a few tools like ffmpeg and StaxRip uses it only for the most important features, more can be added by request.
+Many WinAPIs support a long path workaround by prefixing the path with `\\?\`. This is only supported by a few tools and StaxRip uses it only for the most important features, more can be added by request.
 
 
 Long path support in Windows 10
@@ -31,7 +31,9 @@ StaxRip supports long paths but it does not help because most of the tools used 
 
 [x264](https://code.videolan.org/videolan/x264/-/merge_requests/37) has a merge request so it will likely be soon supported.
 
-avs2pipemod supports long paths.
+**avs2pipemod** supports long paths because it does not use any file IO APIs.
+
+**qaac** supports long paths even though it has no manifest info, reason for why it still works is unknown.
 
 
 Requests and Status
