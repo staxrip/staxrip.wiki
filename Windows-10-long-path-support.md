@@ -55,6 +55,9 @@ Prefix workaround not working, author is working on the request.
 [eac3to](https://forum.doom9.org/showthread.php?p=1923907#post1923907)  
 Prefix workaround does work but staxrip implements it only for the most important eac3to features, more can be added on request.
 
+[fdkaac](https://github.com/nu774/fdkaac/issues/42)  
+Prefix workaround does work and is used by StaxRip.
+
 
 Manifests
 ---------
