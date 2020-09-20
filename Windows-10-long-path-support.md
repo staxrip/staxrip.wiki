@@ -32,20 +32,23 @@ StaxRip supports long paths but it does not help because most of the tools used 
 avs2pipemod supports long paths.
 
 
-Requests
---------
+Requests and Status
+-------------------
 
 [MP4Box](https://github.com/gpac/gpac/issues/1589)
+Prefix workaround not working.
 
 [x265](https://bitbucket.org/multicoreware/x265_git/issues/569/windows-10-long-path-support)
+Prefix workaround not working.
 
 [VapourSynth](https://github.com/vapoursynth/vapoursynth/issues/629)
+Prefix workaround not working.
 
 [ffmpeg](https://trac.ffmpeg.org/ticket/8885#ticket)
-
-[media-autobuild_suite](https://github.com/m-ab-s/media-autobuild_suite/issues/1806)
+Prefix workaround does work but staxrip implements it only for the most important features, more can be added on request.
 
 [avsmeter](https://forum.doom9.org/showthread.php?p=1923853#post1923853)
+Prefix workaround not working, author is working on the request.
 
 
 Manifests
