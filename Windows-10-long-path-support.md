@@ -47,10 +47,13 @@ Prefix workaround not working.
 Prefix workaround not working.
 
 [ffmpeg](https://trac.ffmpeg.org/ticket/8885#ticket)  
-Prefix workaround does work but staxrip implements it only for the most important features, more can be added on request.
+Prefix workaround does work but staxrip implements it only for the most important ffmpeg features, more can be added on request.
 
 [avsmeter](https://forum.doom9.org/showthread.php?p=1923853#post1923853)  
 Prefix workaround not working, author is working on the request.
+
+[eac3to](https://forum.doom9.org/showthread.php?p=1923907#post1923907)  
+Prefix workaround does work but staxrip implements it only for the most important eac3to features, more can be added on request.
 
 
 Manifests
