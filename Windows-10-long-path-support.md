@@ -56,19 +56,19 @@ Prefix workaround not working, author is working on the request.
 Manifests
 ---------
 
-x264:
+x264  
 https://code.videolan.org/gramner/x264/-/blob/win10_long_path/x264res.manifest
 
-staxrip:
+staxrip  
 https://raw.githubusercontent.com/staxrip/staxrip/master/My%20Project/app.manifest
 
-mkvtoolnix:
+mkvtoolnix  
 https://gitlab.com/mbunkus/mkvtoolnix/-/raw/main/src/extract/manifest.xml.erb
 
-mpv:
+mpv  
 https://raw.githubusercontent.com/mpv-player/mpv/master/osdep/mpv.exe.manifest
 
-mpv.net:
+mpv.net  
 https://raw.githubusercontent.com/stax76/mpv.net/master/mpv.net/app.manifest
 
 
