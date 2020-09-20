@@ -7,7 +7,7 @@ A problem with 8.3 filenames is not all drives have 8.3 filename support enabled
 
 Not all but only the most important staxrip features support the 8.3 filename workaround, more can be added by request.
 
-[Info about 8.3 filenames.](https://helgeklein.com/blog/2008/09/why-disabling-the-creation-of-83-dos-file-names-will-not-improve-performance-or-will-it/)
+[Info about 8.3 filenames](https://helgeklein.com/blog/2008/09/why-disabling-the-creation-of-83-dos-file-names-will-not-improve-performance-or-will-it/)
 
 [fsutil 8dot3name](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-8dot3name)
 
