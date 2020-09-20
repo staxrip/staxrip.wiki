@@ -23,7 +23,7 @@ Long path support in Windows 10
 
 Long path support is disabled by default in Windows 10, it can be enabled but will only work for tools that actually support it, most tools don't support long paths.
 
-StaxRip supports long paths but it does not help because most of the tools used by StaxRip don't support long paths.
+**StaxRip** supports long paths but it does not help because most of the tools used by StaxRip don't support long paths.
 
 [AviSynth](https://github.com/AviSynth/AviSynthPlus/issues/187) will support it in the next release.
 
