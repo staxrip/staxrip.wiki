@@ -64,6 +64,9 @@ Prefix trick works and is used by StaxRip.
 Manifests
 ---------
 
+fdkaac  
+https://github.com/nu774/fdkaac/blob/master/fdkaac.manifest
+
 x264  
 https://code.videolan.org/gramner/x264/-/blob/win10_long_path/x264res.manifest
 
