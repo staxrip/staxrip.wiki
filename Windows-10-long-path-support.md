@@ -97,6 +97,11 @@ Visual Studio C++ -> Project -> Properties -> Linker -> Manifest File
 Code
 ----
 
+x264  
 https://code.videolan.org/videolan/x264/-/merge_requests/37
 
+mkvtoolnix  
 https://gitlab.com/mbunkus/mkvtoolnix/-/commit/9cdae214ae5055aa2b0c218fccff96b862d3746f
+
+fdkaac  
+https://github.com/nu774/fdkaac/commit/ef17c9436ed5340f2e4370038cfcccba52ebc319
