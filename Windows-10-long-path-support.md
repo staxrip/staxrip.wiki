@@ -25,15 +25,17 @@ Long path support is disabled by default in Windows 10, it can be enabled but wi
 
 **StaxRip** supports long paths but it does not help because most of the tools used by StaxRip don't support long paths.
 
-[AviSynth](https://github.com/AviSynth/AviSynthPlus/issues/187) will support it in the next release.
+**AviSynth** will support it in the next release after v3.6.1
 
-[mkvtoolnix](https://gitlab.com/mbunkus/mkvtoolnix/-/issues/2916) supports it since v50.
+**mkvtoolnix** supports it since v50.
 
-[x264](https://code.videolan.org/videolan/x264/-/merge_requests/37) has a merge request so it will likely be soon supported.
+**x264** has a merge request so it will likely be soon supported.
 
 **avs2pipemod** supports long paths because it does not use any file IO APIs.
 
 **qaac** supports long paths even though it has no manifest info, reason for why it still works is unknown.
+
+**fdkaac** supports long paths since v1.0.1
 
 
 Requests and Status
@@ -56,9 +58,6 @@ Prefix trick not working, author is working on the request.
 
 [eac3to](https://forum.doom9.org/showthread.php?p=1923907#post1923907)  
 Prefix trick does work but staxrip implements it only for the most important eac3to features, more can be added on request.
-
-[fdkaac](https://github.com/nu774/fdkaac/issues/42)  
-Prefix trick works and is used by StaxRip.
 
 
 Manifests
