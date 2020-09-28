@@ -33,13 +33,14 @@ Long path support is disabled by default in Windows 10, it can be enabled but wi
 
 **avs2pipemod** supports long paths because it does not use any file IO APIs.
 
-**qaac** supports long paths even though it has no manifest info, reason for why it still works is unknown.
-
 **fdkaac** supports long paths since v1.0.1
 
 
 Requests and Status
 -------------------
+
+[qaac](https://github.com/nu774/qaac/issues/71)
+Prefix trick not working.
 
 [MP4Box](https://github.com/gpac/gpac/issues/1589)  
 Prefix trick not working.
