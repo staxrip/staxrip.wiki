@@ -39,7 +39,7 @@ Long path support is disabled by default in Windows 10, it can be enabled but wi
 Requests and Status
 -------------------
 
-[qaac](https://github.com/nu774/qaac/issues/71)
+[qaac](https://github.com/nu774/qaac/issues/71)  
 Prefix trick not working.
 
 [MP4Box](https://github.com/gpac/gpac/issues/1589)  
