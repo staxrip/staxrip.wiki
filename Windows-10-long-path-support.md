@@ -35,12 +35,11 @@ Long path support is disabled by default in Windows 10, it can be enabled but wi
 
 **fdkaac** supports long paths since v1.0.1
 
+**qaac** supports long paths since v2.71
+
 
 Requests and Status
 -------------------
-
-[qaac](https://github.com/nu774/qaac/issues/71)  
-Prefix trick not working.
 
 [MP4Box](https://github.com/gpac/gpac/issues/1589)  
 Prefix trick not working.
