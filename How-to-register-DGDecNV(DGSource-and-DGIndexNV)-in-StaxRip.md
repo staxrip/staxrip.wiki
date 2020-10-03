@@ -20,9 +20,7 @@ So your DGDecNV folder becomes `%settings_dir%Plugins\Dual\DGDecNV`.
 2. Under the **[Source]** section, add the following lines with an empty line above and below:
 
 `DGSource =`
-
 `    LoadPlugin("%settings_dir%Plugins\Dual\DGDecNV\DGDecodeNV.dll")`
-
 `    DGSource("%source_file%")`
 
 ![](https://i.imgur.com/u8Vqrbr.jpg)
@@ -40,9 +38,7 @@ For VapourSynth, switch to VapourSynth and repeat similar steps as follows:
 ![](https://i.imgur.com/qfFsZDE.jpg)
 
 `DGSource =`
-
 `    core.std.LoadPlugin(r"%settings_dir%Plugins\Dual\DGDecNV\DGDecodeNV.dll")`
-
 `    clip = core.dgdecodenv.DGSource(r"%source_file%")`
 
 ![](https://i.imgur.com/52qgr1y.jpg)
