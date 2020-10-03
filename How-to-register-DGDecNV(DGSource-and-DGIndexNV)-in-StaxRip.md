@@ -72,10 +72,10 @@ Command: `"%settings_dir%Plugins\Dual\DGDecNV\DGIndexNV.exe"`
 Arguments: `-i %source_files_comma% -o "%temp_file%.dgi" -a -h`
 
 
-You can give a higher priority to DGIndexNV in preprocessing specific input file types by moving up DGIndexNV items.
+You can give a higher priority to DGIndexNV in preprocessing specific input file types by moving DGIndexNV items up in the list.
 
 ![](https://i.imgur.com/mKEEerY.jpg)
 
-And of course you can activate/deactivate DGIndexNV by clicking/unclicking the DGIndexNV items.
+And of course you can activate/deactivate DGIndexNV by checking/unchecking the DGIndexNV items.
 
 Depending on your situation, you may want to add _additional input file types_. See [this](https://forum.doom9.org/showpost.php?p=1913795&postcount=1914).
