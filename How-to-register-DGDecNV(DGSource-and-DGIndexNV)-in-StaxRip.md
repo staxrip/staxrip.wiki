@@ -6,7 +6,7 @@ This page shows how to register DGDecNV in StaxRip using the macro `%settings_di
 
 ![](https://i.imgur.com/zBu4acB.jpg)
 
-1. Unzip your licensed copy of DGDecNV folder there.
+2. Unzip your licensed copy of DGDecNV folder there.
 
 ![](https://i.imgur.com/FaD1pb1.jpg)
 
@@ -17,14 +17,14 @@ So your DGDecNV folder becomes `%settings_dir%Plugins\Dual\DGDecNV`.
 
 ![](https://i.imgur.com/TR3XRNV.jpg)
 
-1. Under the **[Source]** section, add the following lines with an empty line above and below:
+2. Under the **[Source]** section, add the following lines with an empty line above and below:
 `DGSource =`
 `    LoadPlugin("%settings_dir%Plugins\Dual\DGDecNV\DGDecodeNV.dll")`
 `    DGSource("%source_file%")`
 
 ![](https://i.imgur.com/u8Vqrbr.jpg)
 
-1. Go to Tools > Settings, and register DGSource as a source filter for _dgi_.
+3. Go to Tools > Settings, and register DGSource as a source filter for _dgi_.
 
 ![](https://i.imgur.com/7M3a40n.jpg)
 
