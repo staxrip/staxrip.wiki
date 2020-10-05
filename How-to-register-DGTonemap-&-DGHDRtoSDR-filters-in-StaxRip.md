@@ -6,7 +6,7 @@ Download **DGTonemap** and **DGHDRtoSDR** from the [developer's site](http://rat
 
 DGTonemap supports AviSynth only while DGHDRtoSDR supports both AviSynth and VapourSynth (dual mode).
 
-Recommended place for the filters are as follows:
+Recommended places for the filters are as follows:
 
 ```
 %settings_dir%Plugins\AviSynth\DGTonemap.dll
