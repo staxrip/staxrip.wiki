@@ -49,7 +49,7 @@ DGHDRtoSDR =
 
 # VapourSynth filters
 
-Change the filters type from AviSynth to VapourSynth by clicking **Fiter Setup** ⇨ **VapourSynth**:
+Change the filters type from AviSynth to VapourSynth by clicking **Filter Setup** ⇨ **VapourSynth**:
 
 ![](https://i.imgur.com/t7bale8.jpg)
 
@@ -69,4 +69,4 @@ DGHDRtoSDR =
     clip = core.dghdrtosdr.DGHDRtoSDR(clip, mode="$select:msg:Select Transfer Function;Perceptual Quantizer|pq;Hybrid Log Gamma|hlg$", white=$enter_text:Enter Overall Brightness in Integer (max 3,000 for PQ, max 10,000 for HLG)$)
 ```
 
-You can always edit the profile code by referring to the [StaxRip macros document](https://staxrip.readthedocs.io/macros.html).
+You can always edit the profiles code by referring to the [StaxRip macros document](https://staxrip.readthedocs.io/macros.html).
