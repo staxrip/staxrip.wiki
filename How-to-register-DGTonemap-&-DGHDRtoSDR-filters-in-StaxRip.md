@@ -1,8 +1,11 @@
 # Download & unzip the filter files
 
-Download DGTonemap and DGHDRtoSDR from the [developer's site](http://rationalqm.us/mine.html).
+Download **DGTonemap** and **DGHDRtoSDR** from the [developer's site](http://rationalqm.us/mine.html).
+
 Make sure to put x64 versions.
+
 DGTonemap supports AviSynth only while DGHDRtoSDR supports both AviSynth and VapourSynth (dual mode).
+
 Recommended place for the filters are as follows:
 
 ```
