@@ -2,7 +2,7 @@
 
 Download **DGTonemap** and **DGHDRtoSDR** from the [developer's site](http://rationalqm.us/mine.html).
 
-Make sure to put x64 versions.
+(Make sure to put x64 versions if your system is x64.)
 
 DGTonemap supports AviSynth only while DGHDRtoSDR supports both AviSynth and VapourSynth (dual mode).
 
