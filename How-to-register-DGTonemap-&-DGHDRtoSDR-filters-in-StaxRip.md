@@ -17,7 +17,7 @@ You can find your `%settings_dir%` by clicking Tools > Folders > Settings menu.
 
 Of course, you can always save the filters in other places. But somewhere under `%settings_dir%` is recommended in order to preserve the program folder structure as it is shipped.
 
-Now open an empty StaxRip window and do the following setting.
+Now open an empty StaxRip window and do the following setup.
 
 # AviSynth filters
 
