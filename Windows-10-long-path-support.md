@@ -67,7 +67,7 @@ fdkaac
 https://github.com/nu774/fdkaac/blob/master/fdkaac.manifest
 
 x264  
-https://code.videolan.org/gramner/x264/-/blob/win10_long_path/x264res.manifest
+https://code.videolan.org/videolan/x264/-/blob/master/x264res.manifest
 
 staxrip  
 https://raw.githubusercontent.com/staxrip/staxrip/master/My%20Project/app.manifest
