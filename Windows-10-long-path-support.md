@@ -29,7 +29,7 @@ Long path support is disabled by default in Windows 10, it can be enabled but wi
 
 **mkvtoolnix** supports it since v50.
 
-**x264** has a merge request so it will likely be soon supported.
+**x264** supports long paths since r3027.
 
 **avs2pipemod** supports long paths because it does not use any file IO APIs.
 
