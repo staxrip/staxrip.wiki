@@ -1,0 +1,17 @@
+For AAC encoding qaac requires a non-free library from Apple, download it from:
+
+https://secure-appldnld.apple.com/itunes12/001-50023-20201019-A1CA6082-1239-11EB-990E-FA5946985FC9/iTunes64Setup.exe
+
+Also download makeportable2:
+
+https://sites.google.com/site/qaacpage/cabinet/makeportable2.zip?attredirects=0&d=1
+
+Put them in the same folder, run mekeportable2.cmd and a QTfiles64 folder
+is created that contains all the required libraries.
+
+Put the QTfiles64 folder into the qaac folder or copy the files in
+the StaxRip settings folder at: `Tools\Apple Application Support`.
+
+If you put the files somewhere else use:
+
+Main Menu > Apps > Manage > Apple Application Support > Tools > Edit Path
