@@ -1,4 +1,4 @@
-For AAC encoding qaac requires a non-free library from Apple, download it from:
+For AAC encoding qaac requires a non-free library from Apple, download:
 
 https://secure-appldnld.apple.com/itunes12/001-50023-20201019-A1CA6082-1239-11EB-990E-FA5946985FC9/iTunes64Setup.exe
 
