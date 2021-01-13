@@ -6,8 +6,8 @@ Also download makeportable2:
 
 https://sites.google.com/site/qaacpage/cabinet/makeportable2.zip?attredirects=0&d=1
 
-Put both in the same folder, run mekeportable2.cmd and a QTfiles64 folder
-is created that contains all the required libraries.
+Put iTunes64Setup.exe and mekeportable2.cmd in the same folder and run mekeportable2.cmd,
+a QTfiles64 folder is created that contains all the required libraries.
 
 Put the QTfiles64 folder into the qaac folder or copy the files in
 the StaxRip settings folder at:
