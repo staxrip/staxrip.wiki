@@ -10,7 +10,9 @@ Put both in the same folder, run mekeportable2.cmd and a QTfiles64 folder
 is created that contains all the required libraries.
 
 Put the QTfiles64 folder into the qaac folder or copy the files in
-the StaxRip settings folder at: `Tools\Apple Application Support`.
+the StaxRip settings folder at:
+
+Tools\Apple Application Support
 
 If you put the files somewhere else use:
 
