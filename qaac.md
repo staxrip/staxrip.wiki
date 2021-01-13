@@ -20,14 +20,14 @@ Main Menu > Apps > Manage > Apple Application Support > Tools > Edit Path
 
 The following files are needed:
 
-ASL.dll
-CoreAudioToolbox.dll
-CoreFoundation.dll
-icudt55.dll
-libdispatch.dll
-libicuin.dll
-libicuuc.dll
-objc.dll
+ASL.dll  
+CoreAudioToolbox.dll  
+CoreFoundation.dll  
+icudt55.dll  
+libdispatch.dll  
+libicuin.dll  
+libicuuc.dll  
+objc.dll  
 
 The MS VC runtime files are not needed because StaxRip has an All-In-One runtime
 package included, it's located at:
