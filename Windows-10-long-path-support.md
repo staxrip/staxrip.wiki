@@ -12,8 +12,8 @@ Not all but only the most important staxrip features support the 8.3 filename wo
 [fsutil 8dot3name](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-8dot3name)
 
 
-Prefix Trick
-------------
+Prefix workaround
+-----------------
 
 Many WinAPIs support a long path workaround by prefixing the path with `\\?\`. This is only supported by a few tools and StaxRip uses it only for the most important features, more can be added by request.
 
@@ -50,19 +50,22 @@ Requests and Status
 -------------------
 
 [x265](https://bitbucket.org/multicoreware/x265_git/issues/569/windows-10-long-path-support)  
-Prefix trick not working.
+Prefix workaround not working.
 
 [vspipe](https://github.com/vapoursynth/vapoursynth/issues/629)  
-Prefix trick not working.
+Prefix workaround not working.
 
 [ffmpeg](https://trac.ffmpeg.org/ticket/8885#ticket)  
-Prefix trick works but staxrip implements it only for the most important ffmpeg features, more can be added on request.
+Prefix workaround does work but staxrip implements it only for the most important ffmpeg features, more can be added on request.
 
 [avsmeter](https://forum.doom9.org/showthread.php?p=1923853#post1923853)  
-Prefix trick not working, author is working on the request.
+Prefix workaround not working.
+
+[ffmsindex](https://github.com/FFMS/ffms2/issues/373)
+Prefix workaround does work.
 
 [eac3to](https://forum.doom9.org/showthread.php?p=1923907#post1923907)  
-Prefix trick does work but staxrip implements it only for the most important eac3to features, more can be added on request.
+Prefix workaround does work but staxrip implements it only for the most important eac3to features, more can be added on request.
 
 
 Code and Manifests
