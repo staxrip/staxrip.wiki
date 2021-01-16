@@ -1,7 +1,7 @@
 8.3 filename workaround
 -----------------------
 
-StaxRip has limited support for 8.3 filenames to workaround the 260 character limitation of Windows file paths.
+StaxRip has limited support for 8.3 filenames to work around the 260 character limitation of Windows file paths.
 
 A problem with 8.3 filenames is not all drives have 8.3 filename support enabled by default because it has a negative performance impact.
 
@@ -21,28 +21,33 @@ Many WinAPIs support a long path workaround by prefixing the path with `\\?\`. T
 Long path support in Windows 10
 -------------------------------
 
-Long path support is disabled by default in Windows 10, it can be enabled but will only work for tools that actually support it, most tools don't support long paths.
+Long path support is disabled by default in Windows 10, it can be enabled but will only work for tools that actually support it.
 
-**StaxRip** supports long paths but it does not help because most of the tools used by StaxRip don't support long paths.
+**StaxRip** supports long paths, but not all tools used by StaxRip support long paths.
 
-**AviSynth** will support it in the next release after v3.6.1
+**AviSynth** supports it since v3.6.2.  
+https://github.com/AviSynth/AviSynthPlus/issues/187
 
-**mkvtoolnix** supports it since v50.
+**mkvtoolnix** supports it since v50.  
+https://gitlab.com/mbunkus/mkvtoolnix/-/issues/2916
 
-**x264** supports long paths since r3027.
+**x264** supports long paths since r3027.  
+https://code.videolan.org/videolan/x264/-/issues/22
 
 **avs2pipemod** supports long paths because it does not use any file IO APIs.
 
-**fdkaac** supports long paths since v1.0.1
+**fdkaac** supports long paths since v1.0.1.  
+https://github.com/nu774/fdkaac/issues/42
 
-**qaac** supports long paths since v2.71
+**qaac** supports long paths since v2.71.  
+https://github.com/nu774/qaac/issues/71
+
+**MP4Box** supports long paths since v1.1.0 rev447.  
+https://github.com/gpac/gpac/issues/1589
 
 
 Requests and Status
 -------------------
-
-[MP4Box](https://github.com/gpac/gpac/issues/1589)  
-Prefix trick not working.
 
 [x265](https://bitbucket.org/multicoreware/x265_git/issues/569/windows-10-long-path-support)  
 Prefix trick not working.
@@ -60,8 +65,8 @@ Prefix trick not working, author is working on the request.
 Prefix trick does work but staxrip implements it only for the most important eac3to features, more can be added on request.
 
 
-Manifests
----------
+Code and Manifests
+------------------
 
 fdkaac  
 https://github.com/nu774/fdkaac/blob/master/fdkaac.manifest
@@ -81,6 +86,9 @@ https://raw.githubusercontent.com/mpv-player/mpv/master/osdep/mpv.exe.manifest
 mpv.net  
 https://raw.githubusercontent.com/stax76/mpv.net/master/mpv.net/app.manifest
 
+mingw  
+https://github.com/gpac/gpac/commit/af9bc874c710d3fa1e36c66ce006574d1cd0ac5f  
+https://github.com/gpac/gpac/commit/39a078f7ff8e27b3dfec86b78f139258251c519b
 
 Visual Studio C++ -> Project -> Properties -> Linker -> Manifest File
 
