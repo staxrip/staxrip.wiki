@@ -50,7 +50,7 @@ Requests and Status
 -------------------
 
 [x265](https://bitbucket.org/multicoreware/x265_git/issues/569/windows-10-long-path-support)  
-Prefix workaround not working.
+Prefix workaround not working. Only DJATOM builds support long path.
 
 [vspipe](https://github.com/vapoursynth/vapoursynth/issues/629)  
 Prefix workaround not working.
