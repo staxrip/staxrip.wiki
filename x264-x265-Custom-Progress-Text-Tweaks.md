@@ -1,0 +1,38 @@
+2.1.7.6 Beta introduced a new feature: _x264_ and _x265_ have shorter customized progress texts. This feature saves a lot of space in the progress bar if activated, and it goes well with the shipped modded x264/x265 builds by @DJATOM.
+
+You can enable this feature in `Tools` > `Settings` > `User Interface` as follows:
+
+![x264/x265 customized progress text setting](https://i.imgur.com/nCpIrIS.jpg)
+
+
+### [x264]
+
+The default customized progress text is as follows:
+
+![x264 default customized progress text](https://i.imgur.com/qyYX4JF.jpg)
+
+As you can see, the progress text is shortened drastically. But since @DJATOM's mod x264 build provides a progress header as well, it remains apart from the progress text.
+
+In order to remove this header, you need to add a custom x264 option `--no-progress-header` as follows:
+
+![x264 custom option --no-progress-header](https://i.imgur.com/lpmRxdC.jpg)
+
+This option removes the header as follows:
+
+![Tweaked x264 customized progress text](https://i.imgur.com/Hzer7e7.jpg)
+
+
+### [x265]
+
+The default customized progress text is as follows:
+
+![x265 default customized progress text](https://i.imgur.com/ZF85jgP.jpg)
+
+But @DJATOM provides a custom option that enables users to monitor how many frames are passed from the script to x265.
+You can enable it by adding this custom option `--progress-readframes` as follows:
+
+![x265 custom option --progress-readframes](https://i.imgur.com/07yl8ia.jpg)
+
+This option provides additional information in the progress text as follows:
+
+![Tweaked x265 customized progress text](https://i.imgur.com/jmonFHQ.jpg)
