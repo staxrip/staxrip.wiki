@@ -3,9 +3,11 @@ Starting 2.1.7.2 Beta, you can set custom quality definitions for x264 and x265.
 The default definitions are as follows:
 
 **[x264]**
+
 ![x264 default quality definitions](https://i.imgur.com/qb0pcrG.jpg)
 
 **[x265]**
+
 ![x265 default quality definitions](https://i.imgur.com/NL5e8c9.jpg)
 
 Go to `Tools` > `Settings` > `Video`, and put your own quality definitions.
@@ -28,7 +30,9 @@ For example, my definitions are as follows:
 Save and relaunch StaxRip, then you will see your own quality definitions as follows:
 
 **[x264]**
+
 ![x264 custom quality definitions](https://i.imgur.com/VZwjLvp.jpg)
 
 **[x265]**
+
 ![x265 custom quality definitions](https://i.imgur.com/2J2gShb.jpg)
