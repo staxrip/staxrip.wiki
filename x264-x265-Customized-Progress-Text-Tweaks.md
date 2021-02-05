@@ -11,11 +11,19 @@ The default customized progress text is as follows:
 
 ![x264 default customized progress text](https://i.imgur.com/qyYX4JF.jpg)
 
-As you can see, the progress text is shortened drastically. But since @DJATOM's mod x264 build provides a progress header as well, it remains apart from the progress text.
+As you can see, the progress text is shortened drastically. But since @DJATOM's x264 build provides a progress header as well, it remains apart from the progress text.
 
-In order to remove this header, you need to add a custom x264 option `--no-progress-header` as follows:
+In order to remove this header, you need to add a (custom) x264 option `--no-progress-header` as follows:
+
+**<2.1.7.6>**
 
 ![x264 custom option --no-progress-header](https://i.imgur.com/lpmRxdC.jpg)
+
+**<2.1.7.7 and above>**
+
+_Show progress header_ is incorporated as an x264 option in 2.1.7.7, so you just need to uncheck it.
+
+![x264 option --no-progress-header](https://i.imgur.com/vaUq41p.jpg)
 
 This option removes the header as follows:
 
