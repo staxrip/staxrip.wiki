@@ -1,23 +1,23 @@
-DGIndexNV and DGSource are packaged as DGDecNV, and it is a non-free program you need to buy for $15.
+DGIndexNV and DGSource are packaged as DGDecNV, and it is a _non-free_ program you need to buy for $15.
 This page shows how to register DGDecNV in StaxRip using the macro `%settings_dir%` to keep the original program app structure intact.
 
 # Unzip your licensed copy of DGDecNV
-1. Click Tools > Folders > Settings and go to Plugins > Dual.
+1. Click on `Tools` > `Folders` > `Settings` and go to `Plugins` > `Dual`.
 
 ![](https://i.imgur.com/zBu4acB.jpg)
 
-2. Unzip your licensed copy of DGDecNV folder there.
+2. Unzip your _licensed_ copy of DGDecNV folder there.
 
 ![](https://i.imgur.com/FaD1pb1.jpg)
 
 So your DGDecNV folder becomes `%settings_dir%Plugins\Dual\DGDecNV`.
 
 # Register DGSource as a source filter
-1. Add DGSource in AVS Filters > Profiles
+1. Add `DGSource` in `AVS Filters` > `Profiles`
 
 ![](https://i.imgur.com/TR3XRNV.jpg)
 
-2. Under the **[Source]** section, add the following lines with an empty line above and below:
+2. Under the **[Source]** section, add the following lines with an empty line above and below respectively:
 
 ```
 DGSource =
@@ -27,7 +27,7 @@ DGSource =
 
 ![](https://i.imgur.com/u8Vqrbr.jpg)
 
-3. Go to Tools > Settings, and register DGSource as a source filter for _dgi_.
+3. Go to `Tools` > `Settings`, and register `DGSource` as a source filter for _`dgi`_.
 
 ![](https://i.imgur.com/7M3a40n.jpg)
 
@@ -48,11 +48,11 @@ DGSource =
 ![](https://i.imgur.com/52qgr1y.jpg)
 
 # Register DGIndexNV as a preprocessor
-Under **Preprocessing** in Settings, register DGIndexNV as a command line demuxer.
+Under **Preprocessing** in Settings, register DGIndexNV as a _command line demuxer_.
 
 ![](https://i.imgur.com/6hpt6xQ.jpg)
 
-You can create 2 types of demuxers with DGIndexNV _depending on the input file types_.
+You can create 2 types of preprocessors with DGIndexNV _depending on the input file types_.
 
 ## Index, No demux
 
@@ -76,6 +76,26 @@ You can give a higher priority to DGIndexNV in preprocessing specific input file
 
 ![](https://i.imgur.com/mKEEerY.jpg)
 
-And of course you can activate/deactivate DGIndexNV by checking/unchecking the DGIndexNV items.
+And of course you can activate/deactivate DGIndexNV by checking/unchecking the DGIndexNV preprocessor items.
 
 Depending on your situation, you may want to add _additional input file types_. See [this](https://forum.doom9.org/showpost.php?p=1913795&postcount=1914).
+
+
+# Register DGIndexNV GUI as a menu (optional)
+In order to launch DGIndexNV GUI (separately) from within StaxRip, you need to register it as a menu.
+
+1. Click on `Tools` > `Edit Menu...`.
+2. Under `Apps` > `Indexing`, use _menu bar icons_ to copy and paste `DGIndex`.
+3. Drag it to adjust its location, and modify its settings as follows:
+
+![](https://i.imgur.com/Ot2LeOh.jpg)
+
+Text(=App name): `DGIndexNV` (your choice)
+
+Shortcut Key(optional): `Ctrl+Alt+I` (your choice)
+
+**Command**: `ExecuteCommandLine`
+
+**Command Line**: `"%settings_dir%Plugins\Dual\DGDecNV\DGIndexNV.exe"`
+
+Working Directory: `%source_dir%`
