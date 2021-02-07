@@ -1,6 +1,7 @@
-2.1.7.6 Beta introduced a new feature: _x264_ and _x265_ now have shorter customized progress texts. This feature saves a lot of space in the progress bar if activated, and it goes well with the shipped modded x264/x265 builds by @DJATOM.
+2.1.7.6 Beta introduced a new feature: _x264_ and _x265_ can be enabled to have shorter customized progress texts. This feature saves a lot of space in the progress bar if activated, and it goes well with the shipped x264/x265 mod builds by @DJATOM.
 
 You can enable this feature in `Tools` > `Settings` > `User Interface` as follows:
+(It's enabled by default starting with 2.1.7.8.)
 
 ![x264/x265 customized progress text setting](https://i.imgur.com/nCpIrIS.jpg)
 
