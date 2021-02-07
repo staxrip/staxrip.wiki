@@ -11,7 +11,7 @@ Now StaxRip moves `ffmpeg.exe` itself depending on the use case. By default, it 
 
 However, in case ffmpeg needs to use system `AviSynth.dll` instead of the portable one, `ffmpeg.exe` is moved back to the folder `%startup_dir%Apps\Encoders\ffmpeg\`.
 
-But there's a **catch** here. It's not moved _readily_ to the new location by the user's Frameserver Mode setting. It moves _based on demand_: that is, only when the system `AviSynth.dll` is needed by `ffmpeg.exe` - when it needs to read an `avs` script.
+But there's a **catch** here. It's not moved _readily_ to the new location by the user's Frameserver Mode setting. It moves _based on demand_: that is, only when the system `AviSynth.dll` is needed by `ffmpeg.exe` - when it needs to read an `avs` script (Decoder: AviSynth, Pipe: ffmpeg).
 
 To be precise, `ffmpeg.exe` and related files are moved on 4 occasions:
 
