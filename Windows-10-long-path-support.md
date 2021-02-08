@@ -50,7 +50,7 @@ Requests and Status
 -------------------
 
 [x265](https://bitbucket.org/multicoreware/x265_git/issues/569/windows-10-long-path-support)  
-Prefix workaround not working. Only DJATOM builds support long path.
+Prefix workaround not working. DJATOM and Asuna builds support long path.
 
 [vspipe](https://github.com/vapoursynth/vapoursynth/issues/629)  
 Prefix workaround not working.
@@ -77,7 +77,10 @@ https://github.com/nu774/fdkaac/blob/master/fdkaac.manifest
 x264  
 https://code.videolan.org/videolan/x264/-/blob/master/x264res.manifest
 
-staxrip  
+x265
+https://github.com/DJATOM/x265-aMod/blob/aMod-3.4-new/source/x265res.manifest.in
+
+StaxRip  
 https://raw.githubusercontent.com/staxrip/staxrip/master/My%20Project/app.manifest
 
 mkvtoolnix  
