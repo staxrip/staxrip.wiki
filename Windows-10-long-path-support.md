@@ -47,7 +47,7 @@ Prefix workaround not working. Only DJATOM and Asuna builds support long path.
 Prefix workaround not tested.
 
 [vspipe](https://github.com/vapoursynth/vapoursynth/issues/629)  
-Prefix workaround not working. Will be supported in r53. 
+Prefix workaround not working. Long path support will be available in r53.
 
 [ffmpeg](https://trac.ffmpeg.org/ticket/8885#ticket)  
 Prefix workaround not working.
