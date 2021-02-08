@@ -20,8 +20,8 @@ https://gitlab.com/mbunkus/mkvtoolnix/-/issues/2916
 **x264** supports long paths since r3027.  
 https://code.videolan.org/videolan/x264/-/issues/22
 
-[x265](https://github.com/DJATOM/x265-aMod)  
-Vanilla builds don't support long path, but it's supported in modded DJATOM and Asuna builds, StaxRip by default uses DJATOM builds.
+**x265** modded DJATOM and Asuna builds support long path, Vanilla builds don't support long path  
+https://github.com/DJATOM/x265-aMod
 
 **avs2pipemod** StaxRip Mod supports long path.
 
