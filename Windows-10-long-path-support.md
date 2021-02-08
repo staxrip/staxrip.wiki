@@ -1,29 +1,15 @@
-8.3 filename workaround
------------------------
-
-StaxRip has limited support for 8.3 filenames to work around the 260 character limitation of Windows file paths.
-
-A problem with 8.3 filenames is not all drives have 8.3 filename support enabled by default because it has a negative performance impact.
-
-Not all but only the most important staxrip features support the 8.3 filename workaround, more can be added by request.
-
-[Info about 8.3 filenames](https://helgeklein.com/blog/2008/09/why-disabling-the-creation-of-83-dos-file-names-will-not-improve-performance-or-will-it/)
-
-[fsutil 8dot3name](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-8dot3name)
-
-
-Prefix workaround
------------------
-
-Many WinAPIs support a long path workaround by prefixing the path with `\\?\`. This is only supported by a few tools and StaxRip uses it only for the most important features, more can be added by request.
-
-
-Long path support in Windows 10
--------------------------------
+Apps that already support long path in Windows 10
+-------------------------------------------------
 
 Long path support is disabled by default in Windows 10, it can be enabled but will only work for tools that actually support it.
 
-**StaxRip** supports long paths, but not all tools used by StaxRip support long paths.
+How to enable it:
+
+https://www.google.com/search?q=enable+long+paths+in+windows+10
+
+List of apps that already support long path:
+
+**StaxRip** and all the important apps used by StaxRip already support long path, there is one exception, nvenc.
 
 **AviSynth** supports it since v3.6.2.  
 https://github.com/AviSynth/AviSynthPlus/issues/187
@@ -33,6 +19,9 @@ https://gitlab.com/mbunkus/mkvtoolnix/-/issues/2916
 
 **x264** supports long paths since r3027.  
 https://code.videolan.org/videolan/x264/-/issues/22
+
+[x265](https://github.com/DJATOM/x265-aMod)  
+Vanilla builds don't support long path, but it's supported in modded DJATOM and Asuna builds, StaxRip by default uses DJATOM builds.
 
 **avs2pipemod** StaxRip Mod supports long path.
 
@@ -46,8 +35,8 @@ https://github.com/nu774/qaac/issues/71
 https://github.com/gpac/gpac/issues/1589
 
 
-Requests and Status
--------------------
+Apps that don't yet support long path but received a feature request from us:
+----------------------------------------------------------------------
 
 Below is a list of issue tracker requests we've made:
 
@@ -61,7 +50,7 @@ Prefix workaround not tested.
 Prefix workaround not working. Will be supported in r53. 
 
 [ffmpeg](https://trac.ffmpeg.org/ticket/8885#ticket)  
-Prefix workaround does work but staxrip implements it only for the most important ffmpeg features, more can be added on request.
+Prefix workaround not working.
 
 [avsmeter](https://forum.doom9.org/showthread.php?p=1923853#post1923853)  
 Prefix workaround not working.
