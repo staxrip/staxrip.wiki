@@ -52,8 +52,11 @@ Requests and Status
 [x265](https://bitbucket.org/multicoreware/x265_git/issues/569/windows-10-long-path-support)  
 Prefix workaround not working. DJATOM and Asuna builds support long path.
 
+[nvenc](https://github.com/rigaya/NVEnc/issues/309)  
+Prefix workaround not tested.
+
 [vspipe](https://github.com/vapoursynth/vapoursynth/issues/629)  
-Prefix workaround not working.
+Prefix workaround not working. Will be supported in r53. 
 
 [ffmpeg](https://trac.ffmpeg.org/ticket/8885#ticket)  
 Prefix workaround does work but staxrip implements it only for the most important ffmpeg features, more can be added on request.
