@@ -46,7 +46,7 @@ Add the following item related to DGHDRtoSDR under the **[Color]** section:
 ```
 DGHDRtoSDR =
     LoadPlugin("%settings_dir%Plugins\Dual\DGHDRtoSDR\DGHDRtoSDR.dll")
-    DGHDRtoSDR(mode="$select:msg:Select Transfer Function;Perceptual Quantizer|pq;Hybrid Log Gamma|hlg$", white=$enter_text:Enter Overall Brightness in Integer (max 3,000 for PQ, max 10,000 for HLG)$)
+    DGHDRtoSDR(mode="$select:msg:Select Transfer Function;Perceptual Quantizer|pq;Hybrid Log Gamma|hlg$", white=$enter_text:Enter Overall Brightness in Integer (max 2,000 for PQ, max 10,000 for HLG)$)
 ```
 
 # VapourSynth filters
@@ -68,7 +68,7 @@ Add the following item related to DGHDRtoSDR under the **[Color]** section:
 ```
 DGHDRtoSDR =
     core.std.LoadPlugin(r"%settings_dir%Plugins\Dual\DGHDRtoSDR\DGHDRtoSDR.dll")
-    clip = core.dghdrtosdr.DGHDRtoSDR(clip, mode="$select:msg:Select Transfer Function;Perceptual Quantizer|pq;Hybrid Log Gamma|hlg$", white=$enter_text:Enter Overall Brightness in Integer (max 3,000 for PQ, max 10,000 for HLG)$)
+    clip = core.dghdrtosdr.DGHDRtoSDR(clip, mode="$select:msg:Select Transfer Function;Perceptual Quantizer|pq;Hybrid Log Gamma|hlg$", white=$enter_text:Enter Overall Brightness in Integer (max 2,000 for PQ, max 10,000 for HLG)$)
 ```
 
 You can always edit the profiles code by referring to the [StaxRip macros document](https://staxrip.readthedocs.io/macros.html).
