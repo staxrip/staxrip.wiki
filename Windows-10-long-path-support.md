@@ -34,7 +34,7 @@ https://gitlab.com/mbunkus/mkvtoolnix/-/issues/2916
 **x264** supports long paths since r3027.  
 https://code.videolan.org/videolan/x264/-/issues/22
 
-**avs2pipemod** supports long paths because it does not use any file IO APIs.
+**avs2pipemod** StaxRip Mod supports long path.
 
 **fdkaac** supports long paths since v1.0.1.  
 https://github.com/nu774/fdkaac/issues/42
