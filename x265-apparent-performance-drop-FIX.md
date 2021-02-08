@@ -7,7 +7,7 @@ Default settings of x265 have been changed, which could lead x265 to make unnece
 ## Fix
 
 You need to check the Command Line that is generated in x265 options.
-If you see "--rskip 0" among the parameters then this is the cause of the degraded performance. You'll need to remove it.
+If you see "--rskip 0" among the parameters then this is the cause of the degraded performance. You'll need to remove it, by setting its value to 1 instead of 0.
 
 You can remove it in x265 options > Analysis > **Recursion Skip  => set to 1-**
 
