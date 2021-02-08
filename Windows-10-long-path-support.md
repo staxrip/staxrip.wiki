@@ -49,6 +49,8 @@ https://github.com/gpac/gpac/issues/1589
 Requests and Status
 -------------------
 
+Below is a list of issue tracker requests we've made:
+
 [x265](https://bitbucket.org/multicoreware/x265_git/issues/569/windows-10-long-path-support)  
 Prefix workaround not working. DJATOM and Asuna builds support long path.
 
