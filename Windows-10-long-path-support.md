@@ -17,7 +17,7 @@ https://github.com/AviSynth/AviSynthPlus/issues/187
 **mkvtoolnix** supports it since v50.  
 https://gitlab.com/mbunkus/mkvtoolnix/-/issues/2916
 
-**NVEnc** supports long paths since v5.27
+**NVEnc** supports long paths since v5.27  
 https://github.com/rigaya/NVEnc/issues/309
 
 **x264** supports long paths since r3027.  
@@ -55,7 +55,7 @@ Prefix workaround not working.
 [avsmeter](https://forum.doom9.org/showthread.php?p=1923853#post1923853)  
 Prefix workaround not working.
 
-[ffmsindex](https://github.com/FFMS/ffms2/issues/373)
+[ffmsindex](https://github.com/FFMS/ffms2/issues/373)  
 Prefix workaround does work.
 
 [eac3to](https://forum.doom9.org/showthread.php?p=1923907#post1923907)  
@@ -71,7 +71,7 @@ https://github.com/nu774/fdkaac/blob/master/fdkaac.manifest
 x264  
 https://code.videolan.org/videolan/x264/-/blob/master/x264res.manifest
 
-x265
+x265  
 https://github.com/DJATOM/x265-aMod/blob/aMod-3.4-new/source/x265res.manifest.in
 
 StaxRip  
