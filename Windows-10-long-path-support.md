@@ -17,6 +17,9 @@ https://github.com/AviSynth/AviSynthPlus/issues/187
 **mkvtoolnix** supports it since v50.  
 https://gitlab.com/mbunkus/mkvtoolnix/-/issues/2916
 
+**NVEnc** supports long paths since v5.27
+Prefix workaround not tested.
+
 **x264** supports long paths since r3027.  
 https://code.videolan.org/videolan/x264/-/issues/22
 
@@ -42,9 +45,6 @@ Below is a list of issue tracker requests we've made:
 
 [x265](https://bitbucket.org/multicoreware/x265_git/issues/569/windows-10-long-path-support)  
 Prefix workaround not working. Only DJATOM and Asuna builds support long path.
-
-[nvenc](https://github.com/rigaya/NVEnc/issues/309)  
-Prefix workaround not tested.
 
 [vspipe](https://github.com/vapoursynth/vapoursynth/issues/629)  
 Prefix workaround not working. Long path support will be available in r53.
