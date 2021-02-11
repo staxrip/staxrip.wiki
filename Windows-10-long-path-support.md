@@ -18,7 +18,7 @@ https://github.com/AviSynth/AviSynthPlus/issues/187
 https://gitlab.com/mbunkus/mkvtoolnix/-/issues/2916
 
 **NVEnc** supports long paths since v5.27
-Prefix workaround not tested.
+https://github.com/rigaya/NVEnc/issues/309
 
 **x264** supports long paths since r3027.  
 https://code.videolan.org/videolan/x264/-/issues/22
