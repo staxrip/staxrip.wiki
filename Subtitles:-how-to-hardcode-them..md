@@ -8,9 +8,9 @@ Of course you can downgrade a 10 Bit video to 8 bits, but this not recommended.
 Press Ctrl+H, browse to the subtitles file.
 You can check the subtitles are displayed in the preview window.
 
-### Method 2 - Vaooursynth (ALL BIT DEPTHS)
+### Method 2 - Vapoursynth (ALL BIT DEPTHS)
 
-Switch to VapourSynth (Click on "AVS Filters" in the main interface, select "Filter Setup", choose "VapourSynth"
+Switch to VapourSynth (Click on "AVS Filters" in the main interface, select "Filter Setup", choose "VapourSynth").
 
 Press Ctrl+H, browse to the subtitle file.
 You can check the subtitles are displayed in the preview window.
