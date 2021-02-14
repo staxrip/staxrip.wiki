@@ -24,4 +24,4 @@ With this method you can't check with the preview if the subtitles are being dis
 ## Important Note:
 
 To allow special characters in the subtitles to be displayed correctly, they must be saved with the **UTF-8 with BOM** encoding.
-You can use the 
+You can use the Subtitle Edit App included to do so.
