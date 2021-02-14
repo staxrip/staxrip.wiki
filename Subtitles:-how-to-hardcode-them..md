@@ -20,3 +20,8 @@ You can check the subtitles are displayed in the preview window.
 Only some encoder (like NVEnc,QSVEnc) include the option to directly hardcode the subtitle file at the encoder level.
 Browse the encoders options to Other > Subtitle file. Use it if available.
 With this method you can't check with the preview if the subtitles are being displayed or not.
+
+## Important Note:
+
+To allow special characters in the subtitles to be displayed correctly, they must be saved with the **UTF-8 with BOM** encoding.
+You can use the 
