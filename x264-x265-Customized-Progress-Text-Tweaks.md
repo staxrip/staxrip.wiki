@@ -42,6 +42,13 @@ You can enable it by adding this custom option `--progress-readframes` as follow
 
 ![x265 custom option --progress-readframes](https://i.imgur.com/07yl8ia.jpg)
 
+**<2.1.8.1 and above>**
+
+In 2.1.8.1, _Progress Readframes_ option is incorporated for @DJATOM's x265 build.
+
+![x265 --progress-readframes](https://i.imgur.com/ZUyI5b8.jpg)
+
+
 This option provides additional information in the progress text as follows:
 
 ![Tweaked x265 customized progress text](https://i.imgur.com/jmonFHQ.jpg)
