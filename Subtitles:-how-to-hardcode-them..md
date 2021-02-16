@@ -1,4 +1,4 @@
-Hardcoding the subtitles to your video could be done in several ways, although it is recommended not the harcode them, just multiplex them to the container file, here is how to do it, if you still want to hardcode them:
+Hardcoding the subtitles to your video could be done in several ways, although it is recommended not the harcode them, i.e. just multiplex them to the container file, here is how to hardcode them:
 
 ### Method 1 - AviSynth (ONLY FOR 8 BIT SOURCES)
 
@@ -15,11 +15,6 @@ Switch to VapourSynth (Click on "AVS Filters" in the main interface, select "Fil
 Press Ctrl+H, browse to the subtitle file.
 You can check the subtitles are displayed in the preview window.
 
-### Method 3 - Use the encoder's hardcoded subtitles feature
-
-Only some encoder (like NVEnc,QSVEnc) include the option to directly hardcode the subtitle file at the encoder level.
-Browse the encoders options to Other > Subtitle file. Use it if available.
-With this method you can't check with the preview if the subtitles are being displayed or not.
 
 ## Important Note:
 
