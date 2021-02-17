@@ -21,7 +21,8 @@ NVEnc includes a feature to hardcode (burn in) subtitles.
 In the Encoder's options, look for VPP > Subburn
 In the Subburn field, type : 
 filename="[Path to Subtitle File]\[Subtitle File Name]"
-> Example: if your file is called subtitle.srt and is located in D:\My Files then you must type
+> Example: if your file is called subtitle.srt and is located in D:\My Files then you must type:
+
 > filename="D:\My Files\subtitle.srt"
 
 More information available at the documentation of NVEnc
