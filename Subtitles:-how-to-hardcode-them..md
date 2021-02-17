@@ -15,7 +15,7 @@ Switch to VapourSynth (Click on "AVS Filters" in the main interface, select "Fil
 Press Ctrl+H, browse to the subtitle file.
 You can check the subtitles are displayed in the preview window.
 
-### Method 3 - Nvidia (Rigaya's NVEnc) encoder subburn feature 
+### Method 3 - Nvidia encoder (Rigaya's NVEnc) subburn feature 
 
 NVEnc includes a powerful feature to hardcode (burn in) subtitles.
 In the Encoder's options, look for VPP > Subburn
