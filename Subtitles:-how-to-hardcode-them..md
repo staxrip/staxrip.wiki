@@ -26,7 +26,6 @@ filename="[Path to Subtitle File]\[Subtitle File Name]"
 > filename="D:\My Files\subtitle.srt"
 
 More information available at the documentation of NVEnc, including how to set some additional parameters:
-
 https://github.com/rigaya/NVEnc/blob/master/NVEncC_Options.en.md#--vpp-subburn-param1value1param2value2
 
 Using this method, you can not check if the subtitles are displayed in the preview window, because the hardcoding is done internally to the encoder.
