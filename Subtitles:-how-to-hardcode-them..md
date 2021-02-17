@@ -15,6 +15,19 @@ Switch to VapourSynth (Click on "AVS Filters" in the main interface, select "Fil
 Press Ctrl+H, browse to the subtitle file.
 You can check the subtitles are displayed in the preview window.
 
+### Method 3 - Nvidia (NVEnc) encoders subburn feature 
+
+NVEnc includes a feature to hardcode (burn in) subtitles.
+In the Encoder's options, look for VPP > Subburn
+In the Subburn field, type : 
+filename="[Path to Subtitle File]\[Subtitle File Name]"
+> Example: if your file is called subtitle.srt and is located in D:\My Files then you must type
+> filename="D:\My Files\subtitle.srt"
+
+More information available at the documentation of NVEnc
+https://github.com/rigaya/NVEnc/blob/master/NVEncC_Options.en.md#--vpp-subburn-param1value1param2value2
+
+Using this method, you can not check if the subtitles are displayed in the preview window, because the hardcoding is done internally to the encoder.
 
 ## Important Note:
 
