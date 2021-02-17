@@ -17,7 +17,7 @@ You can check the subtitles are displayed in the preview window.
 
 ### Method 3 - Nvidia (NVEnc) encoders subburn feature 
 
-NVEnc includes a feature to hardcode (burn in) subtitles.
+NVEnc includes a powerful feature to hardcode (burn in) subtitles.
 In the Encoder's options, look for VPP > Subburn
 In the Subburn field, type : 
 filename="[Path to Subtitle File]\[Subtitle File Name]"
@@ -25,7 +25,8 @@ filename="[Path to Subtitle File]\[Subtitle File Name]"
 
 > filename="D:\My Files\subtitle.srt"
 
-More information available at the documentation of NVEnc
+More information available at the documentation of NVEnc, including how to set some additional parameters:
+
 https://github.com/rigaya/NVEnc/blob/master/NVEncC_Options.en.md#--vpp-subburn-param1value1param2value2
 
 Using this method, you can not check if the subtitles are displayed in the preview window, because the hardcoding is done internally to the encoder.
