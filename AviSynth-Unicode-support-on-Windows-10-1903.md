@@ -1,17 +1,20 @@
 The following AviSynth apps have a UTF-8 manifest to enable full Unicode support for AviSynth on Windows 10 1903 or later:
 
-- avs2pipemod.exe StaxRip Mod
+- avs2pipemod.exe (StaxRip Mod)
 - mpv.exe
 - mpvnet.exe
 - NVEnc.exe
 - QSVEnc.exe
 - StaxRip.exe
-- x264.exe Vanilla/Original
-- x265.exe Asuna/DJATOM/Patman Mod
+- VCEEnc.exe
+- x264.exe (Vanilla/Original)
+- x265.exe (Asuna/DJATOM/Patman Mod)
 
-For applications without UTF-8 manifest it's possible to enable UTF-8 support system wide in the administrative language settings of Windows 10 1903.
+On Windows 10 1903 all these apps expect AviSynth scripts to be UTF-8 encoded, ANSI encoded scripts will cause errors.
 
-VCEEnc and ffmpeg are the only AviSynth apps used by StaxRip that don't have a UTF-8 manifest.
+ffmpeg is the only AviSynth app used by StaxRip that doesn't have a UTF-8 manifest, and therefore only supports ANSI encoded scripts.
+
+It is possible however to enable UTF-8 support system wide in the administrative language settings of Windows 10 1903, then even ffmpeg supports UTF-8 encoded AviSynth scripts.
 
 Developers can find the required manifest here:
 
