@@ -11,8 +11,8 @@ console apps like x265, NVEnc, mkvmerge and ffmpeg and uses the scripting
 based frameservers AviSynth and VapourSynth for video processing.
 
 
-Feature Highlights
-------------------
+Features
+--------
 
 - Support for a wide variety of formats and tools
 - All popular and modern video encoders like x265 and nvenc are supported
@@ -26,6 +26,9 @@ Feature Highlights
 - High DPI scaling
 - Portable, nothing has to be installed
 - Parallel Job processing, parallel audio video processing, parallel junk encoding for x265
+
+[[Full list of features]]
+
 
 Setup
 -----
