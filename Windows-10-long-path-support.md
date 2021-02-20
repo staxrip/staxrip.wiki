@@ -26,6 +26,10 @@ https://code.videolan.org/videolan/x264/-/issues/22
 **x265** modded DJATOM and Asuna builds support long path, Vanilla builds don't support long path  
 https://github.com/DJATOM/x265-aMod
 
+**ffmpeg** modded and built by Patman. Vanilla builds don't support it, but it was requested.  
+Patman Builds: https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools  
+Vanilla Request: https://trac.ffmpeg.org/ticket/8885#ticket
+
 **avs2pipemod** StaxRip Mod supports long path.
 
 **fdkaac** supports long paths since v1.0.1.  
@@ -49,7 +53,7 @@ Prefix workaround not working. Only DJATOM and Asuna builds support long path.
 [vspipe](https://github.com/vapoursynth/vapoursynth/issues/629)  
 Prefix workaround not working. Long path support will be available in r53.
 
-[ffmpeg](https://trac.ffmpeg.org/ticket/8885#ticket)  
+[ffmpeg Vanilla](https://trac.ffmpeg.org/ticket/8885#ticket)  
 Prefix workaround not working.
 
 [avsmeter](https://forum.doom9.org/showthread.php?p=1923853#post1923853)  
