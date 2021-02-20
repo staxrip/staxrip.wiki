@@ -5,6 +5,7 @@ The ffmpeg build from Patman has the following features:
 - VapourSynth enabled
 - Manifest to enable AviSynth Unicode support on Windows 10
 - Manifest to enable Long Path support on Windows 10
+- UPX packed to shrink the file size
 
 ### Note for ffmpeg and portability of StaxRip
 
