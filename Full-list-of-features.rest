@@ -150,5 +150,5 @@ Installation
 User Interface
 --------------
 
-- Pixel perfect High DPI scaling.
-- Large amount of customized GUI controls and elements.
+- High DPI scaling.
+- Dark Mode.
