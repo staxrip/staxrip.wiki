@@ -1,16 +1,8 @@
-
-========
-Features
-========
-
-StaxRip is the oldest (since 2002), most feature rich and flexible encoding GUI.
-
-
 General
 -------
 
 - Support for a wide variety of formats and tools.
-- Batch Processing, can not only be used for encoding but for any task like re-muxing,
+- Batch Processing, can not only be used for encoding but for any task like remuxing,
   demuxing or AviSynth/VapourSynth script generation.
 - Cut/Trim feature, for MKV output it works even in Copy/Mux mode, no re-encoding required.
 - Minimal user interaction required due to rich configuration and automation features.
@@ -22,7 +14,7 @@ General
 - Video and multiple audio tracks can be processed in parallel for maximum performance with modern hardware.
 - Support for an unlimited amount of audio and subtitle tracks.
 - Automatic and manual update check.
-- Powerfull media info using the worlds best media info frontend MediaInfo.NET
+- Powerful media info using the world's best media info frontend MediaInfo.NET
   which includes a folder view to show media info for a folder in a grid view.
 - Powerfull media preview using the worlds best media player mpv(.net).
 - Support via forum and issue tracker.
