@@ -30,8 +30,8 @@ Features
 [[Full list of features]]
 
 
-Setup
------
+Installation
+------------
 
 It's important to understand that x64 and x86 can never be mixed, everything StaxRip requires and everything it uses is x64, x86 plugins generally don't work in x64 applications.
 
