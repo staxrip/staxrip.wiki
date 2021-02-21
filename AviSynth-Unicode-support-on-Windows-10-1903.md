@@ -19,6 +19,8 @@ Developers can find the required manifest here:
 
 https://github.com/DJATOM/x265-aMod/blob/aMod-3.4-new/source/x265res.manifest.in
 
+The tool Resource Hacker can display the application manifest.
+
 More resources can be found here:
 
 https://github.com/staxrip/staxrip/wiki/Windows-10-long-path-support
