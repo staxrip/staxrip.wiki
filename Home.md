@@ -46,3 +46,17 @@ StaxRip has portable versions of AviSynth, VapourSynth and Python included, a se
 Hardware encoding works only on newer hardware and up to date drivers.
 
 It's not possible to start StaxRip from a location without full write access.
+
+
+Usage
+-----
+
+[[Usage]]
+
+
+Tools
+-----
+
+[[x264]]
+[[x265]]
+[[ffmpeg]]
