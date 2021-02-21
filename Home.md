@@ -60,3 +60,4 @@ Tools
 - [[x264]]
 - [[x265]]
 - [[ffmpeg]]
+- [[aomenc]]
