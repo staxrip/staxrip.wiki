@@ -154,15 +154,15 @@ Video Encoding
 
 Supported encoders are:
 
-- xvid
 - x264
 - x265
 - nvenc
 - qsvenc
 - vceenc
+- aomenc
 - rav1e
 - SVT-AV1
-- ffmpeg
+- ffmpeg (many encoders including xvid)
 
 
 Parallel Processing
