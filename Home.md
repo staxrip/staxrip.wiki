@@ -48,6 +48,21 @@ Hardware encoding works only on newer hardware and up to date drivers.
 It's not possible to start StaxRip from a location without full write access.
 
 
+Setup
+-----
+
+First setup step is to select a proper scaling value for the User Interface:
+
+- Main Window > Menu Tools > Settings > User Interface: set "UI Scale factor".
+
+Default value is 1, but on FHD displays, some people prefer 1.15 or 1.20.
+
+Also, in this same settings menu, you will be able to select (soon, still in alpha testing
+stage), a dark skin for StaxRip.
+
+Many other settings are available, please do not change any of them unless you are an advanced users.
+
+
 Usage
 -----
 
