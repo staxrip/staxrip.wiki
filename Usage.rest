@@ -193,10 +193,10 @@ into chunks and encodes the chunks in parallel. Only recommended for power users
 that know exactly what their hardware is capable of. This feature can be configured at:
 
 Setting the number of chunks:
-x265 dialog > Input/Output > Chunks
+- x265 dialog > Input/Output > Chunks
 
 Setting the number of allowed parallel processes accordingly:
-Main Menu > Tools > Settings > General > Maximum number of parallel processes
+- Main Menu > Tools > Settings > General > Maximum number of parallel processes
 
 
 Batch Processing
