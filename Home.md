@@ -25,7 +25,7 @@ Features
 - Cut/Trim feature, for MKV output no re-encoding is required
 - High DPI scaling
 - Portable, nothing has to be installed
-- Parallel Job processing, parallel audio video processing, parallel junk encoding for x265
+- Parallel Job processing, parallel audio video processing, parallel chunk encoding for x265
 
 [[Full list of features]]
 
