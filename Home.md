@@ -60,7 +60,7 @@ Default value is 1, but on FHD displays, some people prefer 1.15 or 1.20.
 Also, in this same settings menu, you will be able to select (soon, still in alpha testing
 stage), a dark skin for StaxRip.
 
-Many other settings are available, please do not change any of them unless you are an advanced users.
+Many other settings are available, please do not change any of them unless you are an advanced user.
 
 
 Usage
