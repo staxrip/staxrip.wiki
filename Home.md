@@ -66,11 +66,10 @@ Many other settings are available, please do not change any of them unless you a
 Support
 -------
 
-For bug reports, feature requests and usage questions please use the
-[Issue Tracker](https://github.com/staxrip/staxrip/issues) but before
-making a bug report please try the newest [Beta Version](https://github.com/staxrip/staxrip#download).
+For bug reports and feature requests please use the [Issue Tracker](https://github.com/staxrip/staxrip/issues)
+but before making a bug report please try the newest [Beta Version](https://github.com/staxrip/staxrip#download) first.
 
-Alternatively the [StaxRip thread](https://forum.videohelp.com/threads/369913-StaxRip-support-thread) of the VideoHelp forum can be used.
+Usage questions can be asked on the [StaxRip thread](https://forum.videohelp.com/threads/369913-StaxRip-support-thread) of the VideoHelp forum.
 
 #### User Chat
 
