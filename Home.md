@@ -63,6 +63,20 @@ stage), a dark skin for StaxRip.
 Many other settings are available, please do not change any of them unless you are an advanced user.
 
 
+Support
+-------
+
+For bug reports, feature requests and usage questions please use the
+[Issue Tracker](https://github.com/staxrip/staxrip/issues) but before
+making a bug report please try the newest [Beta Version](https://github.com/staxrip/staxrip#download).
+
+Alternatively the [StaxRip thread](https://forum.videohelp.com/threads/369913-StaxRip-support-thread) of the VideoHelp forum can be used.
+
+#### User Chat
+
+https://discord.gg/rRn7vGU
+
+
 Usage
 -----
 
