@@ -1,5 +1,17 @@
 This page is based on the StaxRip version 2.1.8.2
 
+[Console App](Tools#console-app)
+
+[GUI App](Tools#gui-app)
+
+[AviSynth Plugin](Tools#avisynth-plugin)
+
+[AviSynth Script](Tools#avisynth-script)
+
+[VapourSynth Plugin](Tools#vapoursynth-plugin)
+
+[VapourSynth Script](Tools#vapoursynth-script)
+
 | Name | Type | Filename | Version | Modified Date |
 |------|------|----------|---------|---------------|
 | AddGrainC | AviSynth Plugin | AddGrainC.dll | 1.8.2 | 2020-05-20 |
@@ -1858,3 +1870,5 @@ Plum is a sharpening/blind deconvolution suite with certain advanced features li
 Filters: Vine.Super, Vine.Basic, Vine.Final, Vine.Dilation, Vine.Erosion, Vine.Closing, Vine.Opening, Vine.Gradient, Vine.TopHat, Vine.Blackhat
 
 https://github.com/IFeelBloated/Plum
+
+
