@@ -474,7 +474,7 @@ http://sourceforge.net/projects/guliverkli
 
 ## AviSynth Plugin
 
-### AddGrainC
+### AddGrainC avs
 
 Generate film-like grain or other effects (like rain) by adding random noise to a video clip.
 
@@ -483,7 +483,7 @@ Filters: AddGrainC, AddGrain
 https://github.com/pinterf/AddGrainC
 
 
-### AutoAdjust
+### AutoAdjust avs
 
 Automatic adjustement video filter plugin that calculates statistics of clip, stabilizes them temporally and uses them to adjust luminance gain & color balance.
 
@@ -492,7 +492,7 @@ Filters: AutoAdjust
 http://forum.doom9.org/showthread.php?t=167573
 
 
-### Average
+### Average avs
 
 A simple video filter plugin that calculates a weighted frame-by-frame average from multiple clips.
 
@@ -501,7 +501,7 @@ Filters: Average
 http://avisynth.nl/index.php/Average
 
 
-### AviSynthShader DLL
+### AviSynthShader DLL avs
 
 
 
@@ -510,7 +510,7 @@ Filters: SuperRes, SuperResXBR, SuperXBR, ResizeShader, SuperResPass, SuperXbrMu
 https://github.com/mysteryx93/AviSynthShader
 
 
-### AvsResize
+### AvsResize avs
 
 
 
@@ -519,7 +519,7 @@ Filters: z_ConvertFormat, z_PointResize, z_BilinearResize, z_BicubicResize, z_La
 http://avisynth.nl/index.php/Avsresize
 
 
-### AVSTP
+### AVSTP avs
 
 AVSTP is a programming library for Avisynth plug-in developers. It helps supporting native multi-threading in plug-ins. It works by sharing a thread pool between multiple plug-ins, so the number of threads stays low whatever the number of instantiated plug-ins. This helps saving resources, especially when working in an Avisynth MT environment. This documentation is mostly targeted to plug-ins developpers, but contains installation instructions for Avisynth users too.
 
@@ -528,7 +528,7 @@ Filters: avstp_set_threads
 http://avisynth.nl/index.php/AVSTP
 
 
-### checkmate
+### checkmate avs
 
 Spatial and temporal dot crawl reducer. Checkmate is most effective in static or low motion scenes.
 
@@ -537,7 +537,7 @@ Filters: checkmate
 http://github.com/tp7/checkmate
 
 
-### CNR2
+### CNR2 avs
 
 A fast chroma denoiser. Very effective against stationary rainbows and huge analogic chroma activity. Useful to filter VHS/TV caps.
 
@@ -546,7 +546,7 @@ Filters: cnr2
 http://avisynth.nl/index.php/Cnr2
 
 
-### D2VSource
+### D2VSource avs
 
 Source filter to open D2V index files created with DGIndex or D2V Witch.
 
@@ -555,7 +555,7 @@ Filters: D2VSource
 https://github.com/Asd-g/MPEG2DecPlus
 
 
-### DCTFilter
+### DCTFilter avs
 
 A rewrite of DctFilter for Avisynth+.
 
@@ -564,7 +564,7 @@ Filters: DCTFilter, DCTFilterD, DCTFilter4, DCTFilter4D, DCTFilter8, DCTFilter8D
 https://github.com/Asd-g/DCTFilter
 
 
-### Deblock
+### Deblock avs
 
 Deblocking plugin using the deblocking filter of h264.
 
@@ -573,7 +573,7 @@ Filters: Deblock
 http://avisynth.nl/index.php/DeBlock
 
 
-### Decomb
+### Decomb avs
 
 Video filter plugin that provides the means for removing combing artifacts from telecined progressive streams, interlaced streams, and mixtures thereof.
 
@@ -582,7 +582,7 @@ Filters: Telecide, FieldDeinterlace, Decimate, IsCombed
 http://rationalqm.us/decomb/decombnew.html
 
 
-### DeGrainMedian
+### DeGrainMedian avs
 
 DeGrainMedian is a spatio-temporal limited median filter mainly for film grain removal, but may be used for general denoising.
 
@@ -591,7 +591,7 @@ Filters: DeGrainMedian
 http://avisynth.nl/index.php/DeGrainMedian
 
 
-### DePan
+### DePan avs
 
 
 
@@ -600,7 +600,7 @@ Filters: DePan, DePanInterleave, DePanStabilize, DePanScenes
 https://github.com/pinterf/mvtools
 
 
-### DePanEstimate
+### DePanEstimate avs
 
 
 
@@ -609,7 +609,7 @@ Filters: DePanEstimate
 https://github.com/pinterf/mvtools
 
 
-### DFTTest
+### DFTTest avs
 
 2D/3D frequency domain denoiser using Discrete Fourier transform.
 
@@ -618,7 +618,7 @@ Filters: dfttest
 https://github.com/pinterf/dfttest
 
 
-### DFTTest Neo
+### DFTTest Neo dual
 
 2D/3D frequency domain denoiser using Discrete Fourier transform.
 
@@ -627,7 +627,7 @@ Filters: neo_dfttest
 https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest
 
 
-### DGDecode
+### DGDecode dual
 
 Source filter to open D2V index files created with DGIndex or D2V Witch.
 
@@ -636,7 +636,7 @@ Filters: MPEG2Source
 http://rationalqm.us/dgmpgdec/dgmpgdec.html
 
 
-### Dither DLL
+### Dither DLL avs
 
 This package offers a set of tools to manipulate high-bitdepth (16 bits per plane) video clips. The most proeminent features are color banding artifact removal, dithering to 8 bits, colorspace conversions and resizing.
 
@@ -645,7 +645,7 @@ Filters: Dither_y_gamma_to_linear, Dither_y_linear_to_gamma, Dither_convert_8_to
 http://avisynth.nl/index.php/Dither
 
 
-### DSS2mod
+### DSS2mod avs
 
 Direct Show source filter
 
@@ -654,7 +654,7 @@ Filters: DSS2
 http://code.google.com/p/xvid4psp/downloads/detail?name=DSS2%20mod%20%2B%20LAVFilters.7z&can=2&q=
 
 
-### EEDI2
+### EEDI2 avs
 
 EEDI2 (Enhanced Edge Directed Interpolation) resizes an image by 2x in the vertical direction by copying the existing image to 2*y(n) and interpolating the missing field.
 
@@ -663,7 +663,7 @@ Filters: EEDI2
 http://avisynth.nl/index.php/EEDI2
 
 
-### EEDI3
+### EEDI3 avs
 
 EEDI3 (Enhanced Edge Directed Interpolation) resizes an image by 2x in the vertical direction by copying the existing image to 2*y(n) and interpolating the missing field.
 
@@ -672,7 +672,7 @@ Filters: EEDI3
 http://avisynth.nl/index.php/EEDI3
 
 
-### f3kdb Neo
+### f3kdb Neo dual
 
 Debanding filter forked from flash3kyuu_deband.
 
@@ -681,7 +681,7 @@ Filters: neo_f3kdb
 https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb
 
 
-### ffms2
+### ffms2 dual
 
 AviSynth+ and VapourSynth source filter supporting various input formats.
 
@@ -690,7 +690,7 @@ Filters: FFVideoSource, FFAudioSource, FFMS2
 http://github.com/FFMS/ffms2
 
 
-### FFT3D Neo
+### FFT3D Neo dual
 
 Neo FFT3D is a 3D Frequency Domain filter - strong denoiser and moderate sharpener.
 
@@ -699,7 +699,7 @@ Filters: neo_fft3d
 https://github.com/HomeOfAviSynthPlusEvolution/neo_FFT3D
 
 
-### FFT3DFilter
+### FFT3DFilter avs
 
 FFT3DFilter uses Fast Fourier Transform method for image processing in frequency domain.
 
@@ -708,7 +708,7 @@ Filters: FFT3DFilter
 http://github.com/pinterf/fft3dfilter
 
 
-### FFT3DGPU
+### FFT3DGPU avs
 
 Similar algorithm to FFT3DFilter, but uses graphics hardware for increased speed.
 
@@ -717,7 +717,7 @@ Filters: FFT3DGPU
 https://github.com/pinterf/FFT3dGPU
 
 
-### flash3kyuu_deband
+### flash3kyuu_deband dual
 
 Simple debanding filter that can be quite effective for some anime sources.
 
@@ -726,7 +726,7 @@ Filters: f3kdb
 http://forum.doom9.org/showthread.php?t=161411
 
 
-### FluxSmooth
+### FluxSmooth avs
 
 One of the fundamental properties of noise is that it's random. One of the fundamental properties of motion is that it's not. This is the premise behind FluxSmooth, which examines each pixel and compares it to the corresponding pixel in the previous and last frame. Smoothing occurs if both the previous frame's value and the next frame's value are greater, or if both are less, than the value in the current frame.
 
@@ -735,7 +735,7 @@ Filters: FluxSmoothT, FluxSmoothST
 http://avisynth.nl/index.php/FluxSmooth
 
 
-### FrameRateConverter DLL
+### FrameRateConverter DLL avs
 
 Increases the frame rate with interpolation and fine artifact removal 
 
@@ -744,7 +744,7 @@ Filters: FrameRateConverter
 https://github.com/mysteryx93/FrameRateConverter
 
 
-### GradFun2DB
+### GradFun2DB avs
 
 A simple and fast debanding filter.
 
@@ -753,7 +753,7 @@ Filters: gradfun2db
 http://avisynth.nl/index.php/GradFun2db
 
 
-### HQDN3D
+### HQDN3D avs
 
 
 
@@ -762,7 +762,7 @@ Filters: HQDN3D
 http://avisynth.nl/index.php/Hqdn3d
 
 
-### JincResize
+### JincResize avs
 
 Jinc (EWA Lanczos) resampling plugin for AviSynth 2.6/AviSynth+.
 
@@ -771,7 +771,7 @@ Filters: Jinc36Resize, Jinc64Resize, Jinc144Resize, Jinc256Resize
 http://avisynth.nl/index.php/JincResize
 
 
-### JPSDR
+### JPSDR avs
 
 Merge of AutoYUY2, NNEDI3, HDRTools, aWarpSharpMT and ResampleMT. Included is the W7 AVX variant.
 
@@ -780,7 +780,7 @@ Filters: aBlur, aSobel, AutoYUY2, aWarp, aWarp4, aWarpSharp2, BicubicResizeMT, B
 https://github.com/jpsdr/plugins_JPSDR
 
 
-### KNLMeansCL
+### KNLMeansCL dual
 
 KNLMeansCL is an optimized pixelwise OpenCL implementation of the Non-local means denoising algorithm. Every pixel is restored by the weighted average of all pixels in its search window. The level of averaging is determined by the filtering parameter h.
 
@@ -789,7 +789,7 @@ Filters: KNLMeansCL
 https://github.com/pinterf/KNLMeansCL
 
 
-### L-SMASH-Works
+### L-SMASH-Works dual
 
 AviSynth and VapourSynth source filter based on Libav supporting a wide range of input formats.
 
@@ -798,7 +798,7 @@ Filters: LSMASHVideoSource, LSMASHAudioSource, LWLibavVideoSource, LWLibavAudioS
 https://github.com/HolyWu/L-SMASH-Works
 
 
-### masktools2
+### masktools2 avs
 
 MaskTools2 contain a set of filters designed to create, manipulate and use masks. Masks, in video processing, are a way to give a relative importance to each pixel. You can, for example, create a mask that selects only the green parts of the video, and then replace those parts with another video.
 
@@ -807,7 +807,7 @@ Filters: mt_adddiff, mt_average, mt_binarize, mt_circle, mt_clamp, mt_convolutio
 http://github.com/pinterf/masktools
 
 
-### MedianBlur2
+### MedianBlur2 avs
 
 Constant time median video filter plugin.
 
@@ -816,7 +816,7 @@ Filters: MedianBlur, MedianBlurTemporal
 http://avisynth.nl/index.php/MedianBlur2
 
 
-### MiniDeen
+### MiniDeen dual
 
 MiniDeen is a spatial denoising filter which replaces every pixel with the average of its neighbourhood.
 
@@ -825,7 +825,7 @@ Filters: MiniDeen
 https://github.com/HomeOfAviSynthPlusEvolution/MiniDeen
 
 
-### MipSmooth
+### MipSmooth avs
 
 a reinvention of SmoothHiQ and Convolution3D. MipSmooth was made to enable smoothing of larger pixel areas than 3x3(x3), to remove blocks and smoothing out low-frequency noise.
 
@@ -834,7 +834,7 @@ Filters: MipSmooth
 http://avisynth.org.ru/docs/english/externalfilters/mipsmooth.htm
 
 
-### modPlus
+### modPlus avs
 
 Video filter plugin which modify values of color components to attenuate noise, blur or equalize input.
 
@@ -843,7 +843,7 @@ Filters: GBlur, MBlur, Median, minvar, Morph, SaltPepper, SegAmp, TweakHist, Vee
 http://www.avisynth.nl/users/vcmohan/modPlus/modPlus.html
 
 
-### MSharpen
+### MSharpen avs
 
 
 
@@ -852,7 +852,7 @@ Filters: MSharpen
 http://avisynth.nl/index.php/MSharpen
 
 
-### mvtools2
+### mvtools2 avs
 
 MVTools is collection of functions for estimation and compensation of objects motion in video clips. Motion compensation may be used for strong temporal denoising, advanced framerate conversions, image restoration and other tasks.
 
@@ -861,7 +861,7 @@ Filters: MSuper, MAnalyse, MCompensate, MMask, MDeGrain1, MDeGrain2, MDegrain3
 http://github.com/pinterf/mvtools
 
 
-### NicAudio
+### NicAudio avs
 
 AviSynth audio source filter plugin.
 
@@ -870,7 +870,7 @@ Filters: NicAC3Source, NicDTSSource, NicMPASource, RaWavSource
 http://avisynth.org.ru/docs/english/externalfilters/nicaudio.htm
 
 
-### RgTools
+### RgTools avs
 
 RgTools is a modern rewrite of RemoveGrain, Repair, BackwardClense, Clense, ForwardClense and VerticalCleaner all in a single plugin.
 
@@ -879,7 +879,7 @@ Filters: RemoveGrain, Clense, ForwardClense, BackwardClense, Repair, VerticalCle
 http://github.com/pinterf/RgTools
 
 
-### SangNom2
+### SangNom2 avs
 
 SangNom2 is a reimplementation of MarcFD's old SangNom filter. Originally it's a single field deinterlacer using edge-directed interpolation but nowadays it's mainly used in anti-aliasing scripts. The output is not completely but mostly identical to the original SangNom.
 
@@ -888,7 +888,7 @@ Filters: SangNom2
 http://avisynth.nl/index.php/SangNom2
 
 
-### SmoothAdjust
+### SmoothAdjust avs
 
 SmoothAdjust is a video filter plugin to make YUV adjustements.
 
@@ -897,7 +897,7 @@ Filters: SmoothTweak, SmoothCurve, SmoothCustom, SmoothTools
 http://forum.doom9.org/showthread.php?t=154971
 
 
-### SmoothD2
+### SmoothD2 avs
 
 Deblocking filter. Rewrite of SmoothD. Faster, better detail preservation, optional chroma deblocking.
 
@@ -906,7 +906,7 @@ Filters: SmoothD2
 http://avisynth.nl/index.php/SmoothD2
 
 
-### SVPFlow 1
+### SVPFlow 1 avs
 
 Motion vectors search plugin  is a deeply refactored and modified version of MVTools2 Avisynth plugin
 
@@ -915,7 +915,7 @@ Filters: analyse_params, super_params, SVSuper, SVAnalyse
 http://avisynth.nl/index.php/SVPFlow
 
 
-### SVPFlow 2
+### SVPFlow 2 avs
 
 Motion vectors search plugin is a deeply refactored and modified version of MVTools2 Avisynth plugin
 
@@ -924,7 +924,7 @@ Filters: smoothfps_params, SVConvert, SVSmoothFps
 http://avisynth.nl/index.php/SVPFlow
 
 
-### TDeint
+### TDeint avs
 
 TDeint is a bi-directionally, motion adaptive, sharp deinterlacer.
 
@@ -933,7 +933,7 @@ Filters: TDeint
 https://github.com/pinterf/TIVTC
 
 
-### TEMmod
+### TEMmod avs
 
 TEMmod creates an edge mask using gradient vector magnitude. 
 
@@ -942,7 +942,7 @@ Filters: TEMmod
 http://avisynth.nl/index.php/TEMmod
 
 
-### TIVTC
+### TIVTC avs
 
 TIVTC is a plugin package containing 7 different filters and 3 conditional functions.
 
@@ -951,7 +951,7 @@ Filters: TFM, TDecimate, MergeHints, FrameDiff, FieldDiff, ShowCombedTIVTC, Requ
 http://github.com/pinterf/TIVTC
 
 
-### TMM2
+### TMM2 avs
 
 TMM builds a motion-mask for TDeint, which TDeint uses via its 'emask' parameter.
 
@@ -960,7 +960,7 @@ Filters: TMM2
 https://github.com/Asd-g/TMM2
 
 
-### TNLMeans
+### TNLMeans avs
 
 TNLMeans is an implementation of the NL-means denoising algorithm. Aside from the original method, TNLMeans also supports extension into 3D, a faster, block based approach, and a multiscale version.
 
@@ -969,7 +969,7 @@ Filters: TNLMeans
 http://avisynth.nl/index.php/TNLMeans
 
 
-### UnDot
+### UnDot avs
 
 UnDot is a simple median filter plugin for removing dots, that is stray orphan pixels and mosquito noise.
 
@@ -978,7 +978,7 @@ Filters: UnDot
 http://avisynth.nl/index.php/UnDot
 
 
-### VagueDenoiser
+### VagueDenoiser avs
 
 This is a Wavelet based Denoiser. Basically, it transforms each frame from the video input into the wavelet domain, using various wavelet filters. Then it applies some filtering to the obtained coefficients.
 
@@ -987,7 +987,7 @@ Filters: VagueDenoiser
 http://avisynth.nl/index.php/VagueDenoiser
 
 
-### VapourSource
+### VapourSource avs
 
 VapourSource is a VapourSynth script reader for AviSynth 2.6.
 
@@ -996,7 +996,7 @@ Filters: VSImport, VSEval
 http://avisynth.nl/index.php/VapourSource
 
 
-### vinverse
+### vinverse avs
 
 Simple but effective plugin to remove residual combing.
 
@@ -1005,7 +1005,7 @@ Filters: vinverse, vinverse2
 http://avisynth.nl/index.php/Vinverse
 
 
-### vsCube
+### vsCube avs
 
 Deblocking plugin using the deblocking filter of h264.
 
@@ -1014,7 +1014,7 @@ Filters: Cube
 http://rationalqm.us/mine.html
 
 
-### VSFilterMod
+### VSFilterMod dual
 
 AviSynth and VapourSynth subtitle plugin with support for vobsub srt and ass.
 
@@ -1023,7 +1023,7 @@ Filters: VobSub, TextSubMod
 https://github.com/sorayuki/VSFilterMod
 
 
-### xNLMeans
+### xNLMeans avs
 
 XNLMeans is an AviSynth plugin implementation of the Non Local Means denoising algorithm
 
@@ -1032,7 +1032,7 @@ Filters: xNLMeans
 http://avisynth.nl/index.php/xNLMeans
 
 
-### yadifmod2
+### yadifmod2 avs
 
 Yet Another Deinterlacing Filter mod
 
@@ -1360,7 +1360,7 @@ https://github.com/realfinder/AVS-Stuff
 
 ## VapourSynth Plugin
 
-### AWarpSharp2
+### AWarpSharp2 vs
 
 VapourSynth port of AWarpSharp2
 
@@ -1369,7 +1369,7 @@ Filters: warp.AWarpSharp2
 https://github.com/dubhater/vapoursynth-awarpsharp2
 
 
-### BM3D
+### BM3D vs
 
 BM3D denoising filter for VapourSynth
 
@@ -1378,7 +1378,7 @@ Filters: bm3d.RGB2OPP, bm3d.OPP2RGB, bm3d.Basic, bm3d.Final, bm3d.VBasic, bm3d.V
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-BM3D
 
 
-### Bwdif
+### Bwdif vs
 
 Motion adaptive deinterlacing based on yadif with the use of w3fdif and cubic interpolation algorithms.
 
@@ -1387,7 +1387,7 @@ Filters: bwdif.Bwdif
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Bwdif
 
 
-### CAS
+### CAS vs
 
 Contrast Adaptive Sharpening.
 
@@ -1396,7 +1396,7 @@ Filters: cas.CAS
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-CAS
 
 
-### CNR2
+### CNR2 vs
 
 Cnr2 is a temporal denoiser designed to denoise only the chroma.
 
@@ -1405,7 +1405,7 @@ Filters: cnr2.Cnr2
 https://github.com/dubhater/vapoursynth-cnr2
 
 
-### CTMF
+### CTMF vs
 
 Constant Time Median Filtering.
 
@@ -1414,7 +1414,7 @@ Filters: ctmf.CTMF
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-CTMF
 
 
-### d2vsource
+### d2vsource vs
 
 Source filter to open D2V index files created with DGIndex or D2V Witch.
 
@@ -1423,7 +1423,7 @@ Filters: d2v.Source
 http://github.com/dwbuiten/d2vsource
 
 
-### DCTFilter
+### DCTFilter vs
 
 Renewed VapourSynth port of DCTFilter.
 
@@ -1432,7 +1432,7 @@ Filters: dctf.DCTFilter
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-DCTFilter
 
 
-### DCTFilter-f
+### DCTFilter-f vs
 
 Renewed VapourSynth port of DCTFilter.
 
@@ -1441,7 +1441,7 @@ Filters: dctf.DCTFilter
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-DCTFilter
 
 
-### Deblock
+### Deblock vs
 
 Deblocking plugin using the deblocking filter of h264.
 
@@ -1450,7 +1450,7 @@ Filters: deblock.Deblock
 http://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock
 
 
-### DeblockPP7
+### DeblockPP7 vs
 
 VapourSynth port of pp7 from MPlayer.
 
@@ -1459,7 +1459,7 @@ Filters: pp7.DeblockPP7
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-DeblockPP7
 
 
-### DegrainMedian
+### DegrainMedian vs
 
 VapourSynth port of DegrainMedian
 
@@ -1468,7 +1468,7 @@ Filters: dgm.DegrainMedian
 https://github.com/dubhater/vapoursynth-degrainmedian
 
 
-### DFTTest
+### DFTTest vs
 
 VapourSynth port of dfttest.
 
@@ -1477,7 +1477,7 @@ Filters: dfttest.DFTTest
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-DFTTest
 
 
-### EEDI2
+### EEDI2 vs
 
 EEDI2 works by finding the best non-decreasing (non-crossing) warping between two lines by minimizing a cost functional.
 
@@ -1486,7 +1486,7 @@ Filters: eedi2.EEDI2
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-EEDI2
 
 
-### EEDI3m
+### EEDI3m vs
 
 EEDI3 works by finding the best non-decreasing (non-crossing) warping between two lines by minimizing a cost functional.
 
@@ -1495,7 +1495,7 @@ Filters: eedi3m.EEDI3
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-EEDI3
 
 
-### FFT3DFilter
+### FFT3DFilter vs
 
 FFT3DFilter uses Fast Fourier Transform method for image processing in frequency domain.
 
@@ -1504,7 +1504,7 @@ Filters: fft3dfilter.FFT3DFilter
 http://github.com/VFR-maniac/VapourSynth-FFT3DFilter
 
 
-### FixTelecinedFades
+### FixTelecinedFades vs
 
 InsaneAA Anti-Aliasing Script.
 
@@ -1513,7 +1513,7 @@ Filters: ftf.FixFades
 https://github.com/IFeelBloated/Fix-Telecined-Fades
 
 
-### FluxSmooth
+### FluxSmooth vs
 
 FluxSmooth is a filter for smoothing of fluctuations.
 
@@ -1522,7 +1522,7 @@ Filters: flux.SmoothT, flux.SmoothST
 http://github.com/dubhater/vapoursynth-fluxsmooth
 
 
-### fmtconv
+### fmtconv vs
 
 Fmtconv is a format-conversion plug-in for the Vapoursynth video processing engine. It does resizing, bitdepth conversion with dithering and colorspace conversion.
 
@@ -1531,7 +1531,7 @@ Filters: fmtc.bitdepth, fmtc.convert,  core.fmtc.matrix, fmtc.resample, fmtc.tra
 http://github.com/EleonoreMizo/fmtconv
 
 
-### HQDN3D
+### HQDN3D vs
 
 Avisynth port of hqdn3d from avisynth/mplayer.
 
@@ -1540,7 +1540,7 @@ Filters: hqdn3d.Hqdn3d
 https://github.com/Hinterwaeldlers/vapoursynth-hqdn3d
 
 
-### IT
+### IT vs
 
 VapourSynth Plugin - Inverse Telecine (YV12 Only, IT-0051 base, IT_YV12-0103 base).
 
@@ -1549,7 +1549,7 @@ Filters: it.IT
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-IT
 
 
-### msmoosh
+### msmoosh vs
 
 MSmooth is a spatial smoother that doesn't touch edges.
 MSharpen is a sharpener that tries to sharpen only edges.
@@ -1559,7 +1559,7 @@ Filters: msmoosh.MSmooth, msmoosh.MSharpen
 http://github.com/dubhater/vapoursynth-msmoosh
 
 
-### mvtools
+### mvtools vs
 
 MVTools is a set of filters for motion estimation and compensation.
 
@@ -1568,7 +1568,7 @@ Filters: mv.Super, mv.Analyse, mv.Recalculate, mv.Compensate, mv.Degrain1, mv.De
 http://github.com/dubhater/vapoursynth-mvtools
 
 
-### mvtools-sf
+### mvtools-sf vs
 
 MVTools is a set of filters for motion estimation and compensation.
 
@@ -1577,7 +1577,7 @@ Filters: mvsf.Super, mvsf.Analyse, mvsf.Recalculate, mvsf.Compensate, mvsf.Degra
 http://github.com/dubhater/vapoursynth-mvtools
 
 
-### nnedi3
+### nnedi3 vs
 
 nnedi3 is an intra-field only deinterlacer. It takes in a frame, throws away one field, and then interpolates the missing pixels using only information from the kept field.
 
@@ -1586,7 +1586,7 @@ Filters: nnedi3.nnedi3
 http://github.com/dubhater/vapoursynth-nnedi3
 
 
-### nnedi3cl
+### nnedi3cl vs
 
 nnedi3 is an intra-field only deinterlacer. It takes a frame, throws away one field, and then interpolates the missing pixels using only information from the remaining field. It is also good for enlarging images by powers of two.
 
@@ -1595,7 +1595,7 @@ Filters: nnedi3cl.NNEDI3CL
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-NNEDI3CL
 
 
-### Sangnom
+### Sangnom vs
 
 SangNom is a single field deinterlacer using edge-directed interpolation but nowadays it's mainly used in anti-aliasing scripts.
 
@@ -1604,7 +1604,7 @@ Filters: sangnom.SangNom
 https://bitbucket.org/James1201/vapoursynth-sangnom/overview
 
 
-### scenechange
+### scenechange vs
 
 
 
@@ -1613,7 +1613,7 @@ Filters: scenechange
 
 
 
-### SVPFlow 1
+### SVPFlow 1 vs
 
 Motion vectors search plugin  is a deeply refactored and modified version of MVTools2 Avisynth plugin
 
@@ -1622,7 +1622,7 @@ Filters: svp1.Super, svp1.Analyse, svp1.Convert
 https://www.svp-team.com/wiki/Manual:SVPflow
 
 
-### SVPFlow 2
+### SVPFlow 2 vs
 
 Motion vectors search plugin is a deeply refactored and modified version of MVTools2 Avisynth plugin
 
@@ -1631,7 +1631,7 @@ Filters: svp2.SmoothFps
 https://www.svp-team.com/wiki/Manual:SVPflow
 
 
-### TCanny
+### TCanny vs
 
 Builds an edge map using canny edge detection.
 
@@ -1640,7 +1640,7 @@ Filters: tcanny.TCanny
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny
 
 
-### TDeintMod
+### TDeintMod vs
 
 TDeintMod is a combination of TDeint and TMM, which are both ported from tritical's AviSynth plugin.
 
@@ -1649,7 +1649,7 @@ Filters: tdm.TDeintMod
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TDeintMod
 
 
-### TemporalMedian
+### TemporalMedian vs
 
 TemporalMedian is a temporal denoising filter. It replaces every pixel with the median of its temporal neighbourhood.
 
@@ -1658,7 +1658,7 @@ Filters: tmedian.TemporalMedian
 https://github.com/dubhater/vapoursynth-temporalmedian
 
 
-### temporalsoften
+### temporalsoften vs
 
 
 
@@ -1667,7 +1667,7 @@ Filters: TemporalSoften
 
 
 
-### TimeCube
+### TimeCube vs
 
 Allows Usage of 3DLuts.
 
@@ -1676,7 +1676,7 @@ Filters: timecube.Cube
 https://github.com/sekrit-twc/timecube
 
 
-### TTempSmooth
+### TTempSmooth vs
 
 VapourSynth port of TTempSmooth.
 
@@ -1685,7 +1685,7 @@ Filters: ttmpsm.TTempSmooth
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TTempSmooth
 
 
-### VagueDenoiser
+### VagueDenoiser vs
 
 VapourSynth port of VagueDenoiser.
 
@@ -1694,7 +1694,7 @@ Filters: vd.VagueDenoiser
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-VagueDenoiser
 
 
-### vcfreq
+### vcfreq vs
 
 vcvcfreq plugin for VapourSynth.
 
@@ -1703,7 +1703,7 @@ Filters: vcfreq.F1Quiver, vcfreq.F2Quiver, vcfreq.Blur, vcfreq.Sharp
 http://www.avisynth.nl/users/vcmohan/vcfreq/vcfreq.html
 
 
-### vcmod
+### vcmod vs
 
 vcmod plugin for VapourSynth.
 
@@ -1712,7 +1712,7 @@ Filters: vcmod.Median, vcmod.Variance, vcmod.Amplitude, vcmod.GBlur, vcmod.MBlur
 http://www.avisynth.nl/users/vcmohan/vcmod/vcmod.html
 
 
-### vcmove
+### vcmove vs
 
 vcmove plugin for VapourSynth.
 
@@ -1721,7 +1721,7 @@ Filters: vcmove.Rotate, vcmove.DeBarrel, vcmove.Quad2Rect, vcmove.Rect2Quad
 http://www.avisynth.nl/users/vcmohan/vcmove/vcmove.html
 
 
-### W3FDIF
+### W3FDIF vs
 
 Weston 3 Field Deinterlacing Filter. Ported from FFmpeg's libavfilter.
 
@@ -1730,7 +1730,7 @@ Filters: w3fdif.W3FDIF
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-W3FDIF/releases
 
 
-### Yadifmod
+### Yadifmod vs
 
 Modified version of Fizick's avisynth filter port of yadif from mplayer. This version doesn't internally generate spatial predictions, but takes them from an external clip.
 
@@ -1739,7 +1739,7 @@ Filters: yadifmod.Yadifmod
 http://github.com/HomeOfVapourSynthEvolution/VapourSynth-Yadifmod
 
 
-### znedi3
+### znedi3 vs
 
 znedi3 is a CPU-optimized version of nnedi.
 
@@ -1901,3 +1901,5 @@ Plum is a sharpening/blind deconvolution suite with certain advanced features li
 Filters: Vine.Super, Vine.Basic, Vine.Final, Vine.Dilation, Vine.Erosion, Vine.Closing, Vine.Opening, Vine.Gradient, Vine.TopHat, Vine.Blackhat
 
 https://github.com/IFeelBloated/Plum
+
+
