@@ -72,7 +72,11 @@ Usage
 Tools
 -----
 
+#### Tool Documentation
+
 - [[x264]]
 - [[x265]]
 - [[ffmpeg]]
 - [[aomenc]]
+
+[Full list of supported tools](https://github.com/staxrip/staxrip/wiki/Tools)
