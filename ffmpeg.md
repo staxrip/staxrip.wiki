@@ -1,11 +1,15 @@
-### ffmpeg build Patman
+### Patman ffmpeg build
 
-The ffmpeg build from Patman has the following features:
+#### Features
 
 - VapourSynth enabled
 - Manifest to enable AviSynth Unicode support on Windows 10
 - Manifest to enable Long Path support on Windows 10
 - UPX packed to shrink the file size
+
+#### Download
+
+https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools
 
 ### Note for ffmpeg and portability of StaxRip
 
