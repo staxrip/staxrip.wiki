@@ -124,7 +124,7 @@ Executes a PowerShell PS1 script file.
 
 Exits StaxRip
 
-### -GenerateWikiPages
+### -GenerateWikiContent
 
 Generates various wiki pages.
 
@@ -484,4 +484,3 @@ Writes a log message to the log file.
 | --- | --- |
 | Header \<string\> | Header is optional and may contain macros. |
 | Message \<string\> | Message is optional and may contain macros. |
-
