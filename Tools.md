@@ -1,4 +1,4 @@
-This page is not often updated, it's based on the StaxRip version 2.1.8.2
+This page is based on the StaxRip version 2.1.8.2
 
 | Name | Type | Filename | Version | Modified Date |
 |------|------|----------|---------|---------------|
