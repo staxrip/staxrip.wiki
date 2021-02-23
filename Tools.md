@@ -229,9 +229,6 @@ https://aomedia.org
 
 AutoCrop console app.
 
-
-
-
 ### avs2pipemod
 
 Console app given an AviSynth script as input, avs2pipemod can send video, audio, or information of various types to stdout for consumption by command line encoders or other tools.
@@ -312,9 +309,6 @@ https://github.com/Revan654/Movie-Thumbnailer-mtn
 ### NeroAAC
 
 Non-free AAC audio convertor console app.
-
-
-
 
 ### NVEnc
 
@@ -503,16 +497,12 @@ http://avisynth.nl/index.php/Average
 
 ### AviSynthShader DLL avs
 
-
-
 Filters: SuperRes, SuperResXBR, SuperXBR, ResizeShader, SuperResPass, SuperXbrMulti, ResizeShader
 
 https://github.com/mysteryx93/AviSynthShader
 
 
 ### AvsResize avs
-
-
 
 Filters: z_ConvertFormat, z_PointResize, z_BilinearResize, z_BicubicResize, z_LanczosResize, z_Lanczos4Resize, z_Spline16Resize, z_Spline36Resize, z_Spline64Resize
 
@@ -593,16 +583,12 @@ http://avisynth.nl/index.php/DeGrainMedian
 
 ### DePan avs
 
-
-
 Filters: DePan, DePanInterleave, DePanStabilize, DePanScenes
 
 https://github.com/pinterf/mvtools
 
 
 ### DePanEstimate avs
-
-
 
 Filters: DePanEstimate
 
@@ -755,8 +741,6 @@ http://avisynth.nl/index.php/GradFun2db
 
 ### HQDN3D avs
 
-
-
 Filters: HQDN3D
 
 http://avisynth.nl/index.php/Hqdn3d
@@ -844,8 +828,6 @@ http://www.avisynth.nl/users/vcmohan/modPlus/modPlus.html
 
 
 ### MSharpen avs
-
-
 
 Filters: MSharpen
 
@@ -1045,16 +1027,12 @@ https://github.com/Asd-g/yadifmod2
 
 ### AnimeIVTC
 
-
-
 Filters: AnimeIVTC
 
 http://avisynth.nl/index.php/AnimeIVTC
 
 
 ### AviSynthShader AVSI
-
-
 
 Filters: SuperRes, SuperResXBR, SuperXBR, ResizeShader, SuperResPass, SuperXbrMulti, ResizeShader
 
@@ -1093,9 +1071,6 @@ http://avisynth.nl/index.php/Deblock_QED
 Reduce halo artifacts that can occur when sharpening.
 
 Filters: DeHalo_alpha_mt, DeHalo_alpha_2BD
-
-
-
 
 ### DeNoise Histogram
 
@@ -1265,9 +1240,6 @@ A small but useful Sharpening Function
 
 Filters: MultiSharpen
 
-
-
-
 ### nnedi3 AVSI
 
 nnedi3 is an AviSynth 2.5 plugin, but supports all new planar colorspaces when used with AviSynth 2.6
@@ -1305,8 +1277,6 @@ http://avisynth.nl/index.php/QTGMC
 
 
 ### ResizeX
-
-
 
 Filters: ResizeX
 
@@ -1606,12 +1576,7 @@ https://bitbucket.org/James1201/vapoursynth-sangnom/overview
 
 ### scenechange vs
 
-
-
 Filters: scenechange
-
-
-
 
 ### SVPFlow 1 vs
 
@@ -1660,12 +1625,7 @@ https://github.com/dubhater/vapoursynth-temporalmedian
 
 ### temporalsoften vs
 
-
-
 Filters: TemporalSoften
-
-
-
 
 ### TimeCube vs
 
@@ -1873,9 +1833,6 @@ VapourSynth port of pSharpen
 
 Filters: psharpen.psharpen
 
-
-
-
 ### resamplehq
 
 TemporalMedian is a temporal denoising filter. It replaces every pixel with the median of its temporal neighbourhood.
@@ -1901,5 +1858,3 @@ Plum is a sharpening/blind deconvolution suite with certain advanced features li
 Filters: Vine.Super, Vine.Basic, Vine.Final, Vine.Dilation, Vine.Erosion, Vine.Closing, Vine.Opening, Vine.Gradient, Vine.TopHat, Vine.Blackhat
 
 https://github.com/IFeelBloated/Plum
-
-
