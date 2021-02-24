@@ -1,4 +1,4 @@
-> **Tip:** There are too many options, use Find (Ctrl+F) to find what you are looking for.
+> **Tip:** There are too many commands, use Find (Ctrl+F) to find what you are looking for.
 
 Commands can be used in:
 
