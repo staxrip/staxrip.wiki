@@ -111,6 +111,7 @@ Power User
 - [[Macros]]
 - [[PowerShell Scripting]]
 - [[AviSynth Unicode support on Windows 10 1903]]
+- [[Windows 10 long path support]]
 
 
 Frequently Asked Questions
@@ -119,3 +120,20 @@ Frequently Asked Questions
 [[Frequently Asked Questions]]
 
 
+Guides
+------
+
+- [[How to register DGDecNV(DGSource and DGIndexNV) in StaxRip]]
+- [[How to register DGTonemap & DGHDRtoSDR filters in StaxRip]]
+- [[Subtitles: how to hardcode them]]
+- [[qsvenc bitrate modes]]
+- [[x264 x265 Custom Quality Definitions]]
+- [[Intel OpenCL drivers could be required for some processors (Xeon, ...) to run some filters (KNLMeansCL, QTGMC, ...)]]
+- [[x265 apparent performance drop FIX]]
+
+Todo
+----
+
+[[Usage]] article needs to be converted from rest to markdown.
+
+[[x264 x265 Customized Progress Text Tweaks]] needs to be revised because the feature is no longer needed, Patman builds now have native support.
