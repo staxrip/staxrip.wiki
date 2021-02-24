@@ -3,7 +3,7 @@
 Commands can be used in:
 
 - [Main Menu](#main-menu)
-- Event Command
+- [Event Command](#event-command)
 - [[Command Line Interface]]
 
 
