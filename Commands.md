@@ -2,9 +2,9 @@
 
 Commands can be used in:
 
-- Main Menu
+- [Main Menu](#main-menu)
 - Event Command
-- Command Line Interface
+- [[Command Line Interface]]
 
 
 Main Menu
