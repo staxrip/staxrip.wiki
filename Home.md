@@ -37,6 +37,12 @@ Screenshots
 [[Screenshots]]
 
 
+Download
+--------
+
+[Download](https://github.com/staxrip/staxrip#download)
+
+
 Installation
 ------------
 
