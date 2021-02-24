@@ -9,7 +9,7 @@ https://www.google.com/search?q=enable+long+paths+in+windows+10
 
 List of apps that already support long path:
 
-**StaxRip** and all the important apps used by StaxRip already support long path, there is one exception, nvenc.
+**StaxRip** and all the important apps used by StaxRip already support long path.
 
 **AviSynth** supports it since v3.6.2.  
 https://github.com/AviSynth/AviSynthPlus/issues/187
