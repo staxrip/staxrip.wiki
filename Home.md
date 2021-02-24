@@ -30,6 +30,12 @@ Features
 [[Full list of features]]
 
 
+Screenshots
+-----------
+
+[[Screenshots]]
+
+
 Installation
 ------------
 
@@ -91,5 +97,25 @@ Tools
 - [[x265]]
 - [[ffmpeg]]
 - [[aomenc]]
+- [[qaac]]
 
 [Full list of supported tools](https://github.com/staxrip/staxrip/wiki/Tools)
+
+
+Power User
+----------
+
+- [[Full list of features]]
+- [[Command Line Interface]]
+- [[Commands]]
+- [[Macros]]
+- [[PowerShell Scripting]]
+- [[AviSynth Unicode support on Windows 10 1903]]
+
+
+Frequently Asked Questions
+--------------------------
+
+[[Frequently Asked Questions]]
+
+
