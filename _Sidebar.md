@@ -2,6 +2,7 @@
 [About](Home#about)  
 [Features](Home#features)  
 [[Screenshots]]  
+[Download](https://github.com/staxrip/staxrip#download)  
 [Installation](Home#installation)  
 [Support](Home#support)  
 [[Usage]]  
