@@ -1,4 +1,4 @@
-> **NOTE:** Switches are processed in the order they appear in the command line.
+> **NOTE:** Commands are processed in the order they appear in the command line.
 
 Examples
 --------
