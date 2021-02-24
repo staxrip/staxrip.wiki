@@ -1,15 +1,11 @@
-Apps that already support long path in Windows 10
--------------------------------------------------
+StaxRip and all the important apps used by StaxRip support long path.
 
-Long path support is disabled by default in Windows 10, it can be enabled but will only work for tools that actually support it.
-
-How to enable it:
+Long path support is disabled by default in Windows 10, how to enable it:
 
 https://www.google.com/search?q=enable+long+paths+in+windows+10
 
-List of apps that already support long path:
-
-**StaxRip** and all the important apps used by StaxRip already support long path.
+Apps used by StaxRip that support long path in Windows 10
+---------------------------------------------------------
 
 **AviSynth** supports it since v3.6.2.  
 https://github.com/AviSynth/AviSynthPlus/issues/187
@@ -23,10 +19,10 @@ https://github.com/rigaya/NVEnc/issues/309
 **x264** supports long paths since r3027.  
 https://code.videolan.org/videolan/x264/-/issues/22
 
-**x265** modded DJATOM and Asuna builds support long path, Vanilla builds don't support long path  
+**x265** modded DJATOM and Asuna builds support long path, original builds don't support long path  
 https://github.com/DJATOM/x265-aMod
 
-**ffmpeg** modded and built by Patman. Vanilla builds don't support it, but it was requested.  
+**ffmpeg** modded and built by Patman. Original builds don't support it, but it was requested.  
 Patman Builds: https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools  
 Vanilla Request: https://trac.ffmpeg.org/ticket/8885#ticket
 
@@ -42,8 +38,8 @@ https://github.com/nu774/qaac/issues/71
 https://github.com/gpac/gpac/issues/1589
 
 
-Apps that don't yet support long path but received a feature request from us:
-----------------------------------------------------------------------
+Apps that don't yet support long path but received a feature request from us
+----------------------------------------------------------------------------
 
 Below is a list of issue tracker requests we've made:
 
@@ -66,8 +62,8 @@ Prefix workaround does work.
 Prefix workaround does work but staxrip implements it only for the most important eac3to features, more can be added on request.
 
 
-Code and Manifests
-------------------
+Code and Manifest
+-----------------
 
 fdkaac  
 https://github.com/nu774/fdkaac/blob/master/fdkaac.manifest
