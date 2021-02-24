@@ -1,4 +1,4 @@
-Welcome to the staxrip wiki.
+Welcome to the staxrip wiki!
 
 You will find here various information and documentation about StaxRip.
 
@@ -24,8 +24,9 @@ Features
 - Copy modes for audio and video for plain remuxing
 - Cut/Trim feature, for MKV output no re-encoding is required
 - High DPI scaling
+- Dark Mode, Themes
 - Portable, nothing has to be installed
-- Parallel Job processing, parallel audio video processing, parallel chunk encoding for x265
+- Parallel Job processing, parallel audio video processing, parallel chunk encoding for x265 and aomenc
 
 [[Full list of features]]
 
@@ -59,12 +60,11 @@ Setup
 
 First setup step is to select a proper scaling value for the User Interface:
 
-- Main Window > Menu Tools > Settings > User Interface: set "UI Scale factor".
+- Main Window > Menu Tools > Settings > User Interface: set "Scale factor".
 
 Default value is 1, but on FHD displays, some people prefer 1.15 or 1.20.
 
-Also, in this same settings menu, you will be able to select (soon, still in alpha testing
-stage), a dark skin for StaxRip.
+Also, in this same settings menu, you are able to select a dark theme for StaxRip.
 
 Many other settings are available, please do not change any of them unless you are an advanced user.
 
@@ -72,8 +72,9 @@ Many other settings are available, please do not change any of them unless you a
 Support
 -------
 
-For bug reports and feature requests please use the [Issue Tracker](https://github.com/staxrip/staxrip/issues),
-but before making a bug report please try the newest [Beta Version](https://github.com/staxrip/staxrip#download) first.
+For bug reports and feature requests please use the [Issue Tracker](https://github.com/staxrip/staxrip/issues).
+
+Before making a bug report please try the newest [Beta Version](https://github.com/staxrip/staxrip#download) first.
 
 Usage questions can be asked on the [StaxRip thread](https://forum.videohelp.com/threads/369913-StaxRip-support-thread) of the VideoHelp forum.
 
