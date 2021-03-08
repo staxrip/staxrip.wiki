@@ -13,9 +13,6 @@
 ## Media Info Dialog
 ![Media Info Dialog](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/MediaInfo.png)
 
-## Menus
-![](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Menus.png)
-
 ## Preprocessing Options
 ![Preprocessing Options](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Preprocessing.png)
 
