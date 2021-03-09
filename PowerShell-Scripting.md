@@ -27,4 +27,4 @@ be used by StaxRip maintainers.
 Example Scripts
 ---------------
 
-https://github.com/staxrip/staxrip/tree/master/Scripts
+https://github.com/staxrip/staxrip/tree/master/Source/Scripts
