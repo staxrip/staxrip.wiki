@@ -10,6 +10,9 @@
 ## Media Info Dialog
 ![Media Info Dialog](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/MediaInfo.png)
 
+## Job Processing
+![Job Processing](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Processing.png)
+
 ## Log File Viewer
 ![Log File Viewer](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/LogFileViewer.png)
 
@@ -22,14 +25,32 @@
 ## Audio Options
 ![Audio Menu](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Audio.png)
 
+## Code Editor
+![Code Editor](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/CodeEditor.png)
+
+## Preview and Cut
+![Preview and Cut](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Preview.png)
+
+## Crop
+![Crop](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Crop.png)
+
+## mpv.net
+![mpv.net](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/mpv.net.png)
+
+## Muxing
+![Muxing](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Muxing.png)
+
+## Options
+![Options](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Options.png)
+
+## Settings
+![Settings](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Settings.png)
+
 ## eac3to Demuxing Dialog
 ![eac3to Demuxing Dialog](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/eac3to.png)
 
 ## Event Command Editor
 ![Event Command Editor](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Event_Command_Editor.png)
-
-## Job Processing
-![Job Processing](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Processing.png)
 
 ## Thumbnails Font
 ![Thumbnails Font](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/ThumbnailsFont.png)
