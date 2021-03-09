@@ -10,7 +10,7 @@
 - [Code Editor](#code-editor)
 - [Preview and Cut](#preview-and-cut)
 - [Crop](#crop)
-- [mpv.net](#mpv.net)
+- [mpv.net](#mpvnet)
 - [Muxing](#muxing)
 - [Options](#options)
 - [Settings](#settings)
@@ -59,7 +59,7 @@
 ![Crop](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Crop.png)
 
 ## mpv.net
-![mpv.net](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/mpv.net.png)
+![mpv.net](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/mpv.net.jpg)
 
 ## Muxing
 ![Muxing](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Muxing.png)
