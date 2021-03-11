@@ -1,9 +1,4 @@
-
-.. note:: This document needs a volunteer to convert it from the difficult reStructuredText format to the easy Markdown format because all other pages in the StaxRip Wiki use the popular Markdown format.
-
-=====
-Usage
-=====
+*This document needs a volunteer to convert it from the difficult reStructuredText format to the easy Markdown format because all other pages in the StaxRip Wiki use the popular Markdown format.*
 
 .. contents::
 
