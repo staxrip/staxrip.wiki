@@ -108,6 +108,7 @@ Tools
 
 [Full list of supported tools](https://github.com/staxrip/staxrip/wiki/Tools)
 
+[Tool-Update-Requests](https://github.com/staxrip/staxrip/wiki/Tool-Update-Requests)
 
 Power User
 ----------
