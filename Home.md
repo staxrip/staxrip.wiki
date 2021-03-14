@@ -2,6 +2,7 @@ Welcome to the staxrip wiki!
 
 You will find here various information and documentation about StaxRip.
 
+[Most recent Wiki improvements](https://github.com/staxrip/staxrip/search?o=desc&q=&s=updated&type=wikis)
 
 About
 -----
@@ -139,9 +140,48 @@ Guides
 - [[Intel OpenCL drivers could be required for some processors (Xeon, ...) to run some filters (KNLMeansCL, QTGMC, ...)]]
 - [[x265 apparent performance drop FIX]]
 
-Todo
-----
 
-[[Usage]] article needs to be converted from rest to markdown.
+Contributions
+-------------
 
-[[x264 x265 Customized Progress Text Tweaks]] needs to be revised because the feature is no longer needed, Patman builds now have native support.
+### Todo Wiki
+
+Converting the [[Usage]] article from Restructured Text (reST) to Markdown, all other pages use Markdown.
+
+Improving the [[Usage]] article.
+
+Translating the [StaxRip tutorial at encodingwissen.de](https://encodingwissen.de/praxis/staxrip) from German to English using the deepl.com translator. The tutorial is licensed under Creative Commons:
+
+https://creativecommons.org/licenses/by-nc-sa/3.0
+
+https://encodingwissen.de/info
+
+Generally improving the Wiki.
+
+Wiki Docs: https://docs.github.com/en/github/building-a-strong-community/documenting-your-project-with-wikis
+
+Wiki Docs Example: https://github.com/gpac/gpac/wiki
+
+### Todo Website
+
+Building a website with mobile support hosted on [GitHub pages](https://pages.github.com/).
+
+### Development
+
+VB.NET and the StaxRip codebase are suitable for learning how to program. VB.NET has an intuitive syntax, it's very similar to C#, only the syntax is different.
+
+### Tool Maintenance and Releases
+
+This is a boring but important task suitable for somebody learning to program.
+
+### Linux and macOS port
+
+This is an extremely ambitious goal but generally not impossibly using:
+
+- C#
+- Avalonia which is a mature and popular XAML based UI framework
+- .NET Core also known as .NET 5
+
+https://avaloniaui.net
+
+https://github.com/AvaloniaUI/Avalonia
