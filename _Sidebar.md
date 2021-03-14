@@ -10,3 +10,4 @@
 [Power User](Home#power-user)  
 [Frequently Asked Questions](Home#frequently-asked-questions)  
 [Guides](Home#guides)  
+[Contributions](Home#contributions)  
