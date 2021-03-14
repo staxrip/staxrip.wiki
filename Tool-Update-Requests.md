@@ -1,3 +1,12 @@
 This Wiki page can be used to request tool updates.
 
 MP4Box build from Patman: https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools
+
+AVSMeter 3.0.8.0: https://forum.doom9.org/showthread.php?t=174797
+
+chapterEditor 1.27: https://forum.doom9.org/showthread.php?t=169984
+
+CropResize 2021-02-01: https://forum.videohelp.com/threads/393752-CropResize-Cropping-resizing-script
+
+xy-VSFilter 3.2.0.804: https://github.com/pinterf/xy-VSFilter/releases
+
