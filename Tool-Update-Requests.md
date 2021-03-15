@@ -10,3 +10,4 @@ CropResize 2021-02-01: https://forum.videohelp.com/threads/393752-CropResize-Cro
 
 xy-VSFilter 3.2.0.804: https://github.com/pinterf/xy-VSFilter/releases
 
+SangNom2 0.6.0: https://github.com/Asd-g/AviSynth-SangNom2/releases
