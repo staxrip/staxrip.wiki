@@ -27,7 +27,7 @@ You may decide to change both entries:
 
 You may decide to disable those two Preprocessing handlers by removing the check-mark, that would enable StaxRip to read directly in the file, without demuxing, and it could work in many cases, however some sync issues and crashes have been reported in the past with this method.
 
-## Method 5 - using DGIndexNV (advanced users, non-free tool)
+## Method 5 - using DGIndexNV (advanced users, non-free tool DGDecNV)
 
 DGIndexNV is a very powerful tool that is not free, this is why it cannot be included in StaxRip.
 If you own a copy of this tool, that will allow you to demux completely and without error all your ts and m2ts files, then you can use it.
