@@ -135,6 +135,7 @@ Guides
 - [[How to register DGDecNV(DGSource and DGIndexNV) in StaxRip]]
 - [How to register DGTonemap & DGHDRtoSDR filters in StaxRip](How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip)
 - [[Subtitles: how to hardcode them]]
+- [[How to handle .ts and .m2ts files in StaxRip]]
 - [[qsvenc bitrate modes]]
 - [[x264 x265 Custom Quality Definitions]]
 - [[Intel OpenCL drivers could be required for some processors (Xeon, ...) to run some filters (KNLMeansCL, QTGMC, ...)]]
