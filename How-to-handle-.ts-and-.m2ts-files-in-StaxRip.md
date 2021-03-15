@@ -32,3 +32,5 @@ You may decide to disable those two Preprocessing handlers by removing the check
 DGDecNV is known for having reliable .ts/.m2ts support, but it's not free, this is why it cannot be included in StaxRip. Also, it requires an NVIDIA graphics card.
 If you own a copy of this tool, that will allow you to demux completely and without error all your ts and m2ts files, then you can use it.
 Here is a complete guide of how to do so: https://github.com/staxrip/staxrip/wiki/How-to-register-DGDecNV%28DGSource-and-DGIndexNV%29-in-StaxRip
+
+Remuxing with tsMuxeR or TS-Doctor (non free) might help as well in certain cases.
