@@ -23,4 +23,15 @@ You may decide to change both entries:
 - ffmpeg: Re-mux TS to MKV. Edit it so it becomes "Remux **M2TS** to MKV" and edit the Input File Types so it becomes `m2ts` instead of `ts`.
 - eac3to: Demux (m2ts -> h264, mkv, m2v). Edit it so it becomes "Demux (**ts** -> h264, mkv, m2v)", and edit the Input File Types so it becomes `ts` instead of `m2ts`.
 
+## Method 4 - Disable the handlers in StaxRip's settings (advanced users)
+
+You may decide to disable those two Preprocessing handlers by removing the check-mark, that would enable StaxRip to read directly in the file, without demuxing, and it could work in many cases, however some sync issues and crashes have been reported in the past with this method.
+
+## Method 5 - using DGIndexNV (advanced users, non-free tool)
+
+DGIndexNV is a very powerful tool that is not free, this is why it cannot be included in StaxRip.
+If you own a copy of this tool, that will allow you to demux completely and without error all your ts and m2ts files, then you can use it.
+Here is a complete guide of how to do so: https://github.com/staxrip/staxrip/wiki/How-to-register-DGDecNV%28DGSource-and-DGIndexNV%29-in-StaxRip
+
+
 
