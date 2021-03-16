@@ -15,3 +15,5 @@ SangNom2 0.6.0: https://github.com/Asd-g/AviSynth-SangNom2/releases
 AnimeIVTC 2.34 mod: https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/AnimeIVTC.avsi
 
 AddGrainC 1.8.3: https://github.com/pinterf/AddGrainC/releases
+
+MediaInfo.NET 7.0.0.0: https://github.com/stax76/MediaInfo.NET/releases
