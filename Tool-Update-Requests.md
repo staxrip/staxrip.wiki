@@ -17,3 +17,5 @@ AnimeIVTC 2.34 mod: https://github.com/realfinder/AVS-Stuff/blob/Community/avs%2
 AddGrainC 1.8.3: https://github.com/pinterf/AddGrainC/releases
 
 MediaInfo.NET 7.0.0.0: https://github.com/stax76/MediaInfo.NET/releases
+
+MTN Thumbnailer 3.4 https://gitlab.com/movie_thumbnailer/mtn/-/wikis/home
