@@ -18,6 +18,6 @@ AddGrainC 1.8.3: https://github.com/pinterf/AddGrainC/releases
 
 MediaInfo.NET 7.0.0.0: https://github.com/stax76/MediaInfo.NET/releases
 
-MTN Thumbnailer 3.4: https://gitlab.com/movie_thumbnailer/mtn/-/wikis/home
+MTN Thumbnailer 3.4: https://gitlab.com/movie_thumbnailer/mtn/-/releases
 
 x265 3.5 @DJATOM's aMod: https://github.com/DJATOM/x265-aMod/releases/tag/3.5%2B20
