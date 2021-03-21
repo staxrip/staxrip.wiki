@@ -1,5 +1,5 @@
 Editing and Encoding a video source that has Variable Frame Rate (VFR), such as videos filmed by smartphones, will cause serious Audio/Video sync issues.
-This can be avoided by converting the to Constant Frame Rate (CFR) during the processing. Here is a small guide that explains how to do it with AviSynth in Staxrip:
+This can be avoided by converting the VIDEO to Constant Frame Rate (CFR) during the processing. Here is a small guide that explains how to do it with AviSynth in Staxrip:
 
 ## 1 - Using FFVideoSource
 
