@@ -27,9 +27,9 @@ Here is how the source filter would look after the addition, for a frame rate va
 
 Alternatively, you may simply right click on the command and select the desired value from the fpsnum,fpsden menu.
 
-Note: LSMASHSource, which is related to LWLibavVideoSource supports FPSnum,FPSden but has usually some problems with VFR videos.
+Note: LSMASHSource, which is related to LWLibavVideoSource, also supports FPSnum,FPSden but has usually some problems with VFR videos.
 
 ## 3 - Using DSS2
 
-If for some reason, the video cannot load with the previous sources, you may use DSS2 source.
+If for some reason, the video cannot be loaded with the previous sources, you may use DSS2 source.
 This is not a recommended method, it's a fallback in case you experience problems.
