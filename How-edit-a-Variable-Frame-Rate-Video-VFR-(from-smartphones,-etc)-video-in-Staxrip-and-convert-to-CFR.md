@@ -31,5 +31,5 @@ Note: LSMASHSource, which is related to LWLibavVideoSource, also supports FPSnum
 
 ## 3 - Using DSS2
 
-If for some reason, the video cannot be loaded with the previous sources, you may use DSS2 source.
+If for some reason, the video cannot be loaded with the previous sources, you may use DSS2 source. It will automatically convert to CFR, but requires DirectShow filters to be installed on you system.
 This is not a recommended method, it's a fallback in case you experience problems.
