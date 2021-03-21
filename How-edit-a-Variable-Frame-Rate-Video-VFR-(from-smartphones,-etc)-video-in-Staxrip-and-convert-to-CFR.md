@@ -23,7 +23,7 @@ As seen previously, you'll simply need to add the FPSnum and FPSden in the param
 
 Here is how the source filter would look after the addition, for a frame rate value of 30000/1001 (NTSC 29.97):
 
-LWLibavVideoSource("%source_file%", cachefile="%source_temp_file%.lwi", FPSnum = 30000, FPSden = 1001)
+`LWLibavVideoSource("%source_file%", cachefile="%source_temp_file%.lwi", FPSnum = 30000, FPSden = 1001)`
 
 Alternatively, you may simply right click on the command and select the desired value from the fpsnum,fpsden menu.
 
