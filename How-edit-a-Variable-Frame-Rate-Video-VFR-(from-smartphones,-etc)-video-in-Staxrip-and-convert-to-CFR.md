@@ -8,7 +8,7 @@ Edit the source filter (in Code Editor), add to it the FPSnum = 30 parameter (or
 
 `FFVideoSource("%source_file%", cachefile="%source_temp_file%.ffindex", FPSnum = 30)`
 
-You can also use the num,den format for non-integer frame rates, let's say 30000/1001 for the NTSC 29.97 fps:
+You can also use the "num,den" format for non-integer frame rates, let's say 30000/1001 for the NTSC 29.97 fps:
 
 `FFVideoSource("%source_file%", cachefile="%source_temp_file%.ffindex", FPSnum = 30000, FPSden = 1001)`
 
