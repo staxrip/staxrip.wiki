@@ -1,3 +1,16 @@
-### Add tool updates or new tools you would like to request below:
+In this Wiki page you can request tool updates or new tools you would like to be included in StaxRip.
 
-x265 3.5 DJATOM's aMod: https://github.com/DJATOM/x265-aMod/releases/tag/3.5%2B20
+You can also request new filter profiles for the filter menu, only requests with script code 
+will be accepted.
+
+
+### Update requests for already included tools
+
+- x265 3.5 DJATOM's aMod: https://github.com/DJATOM/x265-aMod/releases/tag/3.5%2B20
+
+
+### AviSynth filter profile requests
+
+
+### VapourSynth filter profile requests
+
