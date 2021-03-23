@@ -139,6 +139,7 @@ Guides
 - [[qsvenc bitrate modes]]
 - [[x264 x265 Custom Quality Definitions]]
 - [[How edit a Variable Frame Rate Video VFR (from smartphones, etc) video in Staxrip and convert to CFR]]
+- [[Setting StaxRip to ignore Chapters automatically]]
 - [[Intel OpenCL drivers could be required for some processors (Xeon, ...) to run some filters (KNLMeansCL, QTGMC, ...)]]
 - [[x265 apparent performance drop FIX]]
 - [German tutorial at encodingwissen.de](https://encodingwissen.de/praxis/staxrip)
