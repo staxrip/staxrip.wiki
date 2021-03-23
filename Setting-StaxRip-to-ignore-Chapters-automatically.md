@@ -19,7 +19,7 @@ This is how you can do it:
 2. Browse to Pre-processing
 3. Select the handler that corresponds to the file type (extension) for which you want this to apply. In the example shown in the screenshot, the file type considered is mkv.
 4. Click on Edit
-5. Remove the tick from "Demux Chapter", Click on OK to close all the windows
+5. Remove the tick from "Chapters Demuxing", Click on OK to close all the windows
 
 As a result, chapters for this file type will no longer be extracted and used.
 
