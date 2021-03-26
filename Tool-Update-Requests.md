@@ -11,7 +11,7 @@ will be accepted.
 
 ### AviSynth filter profile requests
 
-- currently none
+- Possible SangNom2 regression: https://forum.doom9.org/showthread.php?p=1939076#post1939076
 
 
 ### VapourSynth filter profile requests
