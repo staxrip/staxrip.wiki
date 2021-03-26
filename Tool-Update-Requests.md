@@ -12,6 +12,7 @@ will be accepted.
 ### AviSynth requests
 
 - Possible SangNom2 regression: https://forum.doom9.org/showthread.php?p=1939076#post1939076
+Please download the package here: https://github.com/Asd-g/AviSynth-SangNom2/releases and make sure you use the x64 version, not the other. Thanks @JJKylee for pointing that out
 
 
 ### VapourSynth requests
