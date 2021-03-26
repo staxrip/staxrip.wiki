@@ -9,11 +9,11 @@ will be accepted.
 - x265 3.5 DJATOM's aMod: https://github.com/DJATOM/x265-aMod/releases/tag/3.5%2B20
 
 
-### AviSynth filter profile requests
+### AviSynth requests
 
 - Possible SangNom2 regression: https://forum.doom9.org/showthread.php?p=1939076#post1939076
 
 
-### VapourSynth filter profile requests
+### VapourSynth requests
 
 - currently none
