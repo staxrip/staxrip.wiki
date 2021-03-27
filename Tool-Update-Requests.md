@@ -1,18 +1,17 @@
 In this Wiki page you can request tool updates or new tools you would like to be included in StaxRip.
 
-You can also request new video filter profiles for the filter menu, only requests with script code 
+You can also request new video filter profiles for the filter menu. Only requests with script code 
 will be accepted.
 
 
 ### Update requests for already included tools
 
-- ~~x265 3.5 DJATOM's aMod: https://github.com/DJATOM/x265-aMod/releases/tag/3.5%2B20~~  
-Patman build is used
+- aomenc, rav1e, SVT-AV1, MP4Box, ffmpeg: Patman builds
 
 
 ### AviSynth requests
 
-- currently none
+- yadifmod2 0.2.7: https://github.com/Asd-g/yadifmod2/releases/tag/0.2.7
 
 
 ### VapourSynth requests
