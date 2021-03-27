@@ -12,6 +12,7 @@ will be accepted.
 ### AviSynth requests
 
 - yadifmod2 0.2.7: https://github.com/Asd-g/yadifmod2/releases/tag/0.2.7
+- JincResize 2.0.1: https://github.com/Asd-g/AviSynth-JincResize/releases/tag/2.0.1
 
 
 ### VapourSynth requests
