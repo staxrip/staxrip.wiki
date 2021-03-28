@@ -1,4 +1,4 @@
-> **Tip:** There are too many commands, use Find (Ctrl+F) to find what you are looking for.
+> **Tip:** This is a extremely long page, use Find (Ctrl+F) to find what you are looking for.
 
 Commands can be used in:
 
@@ -14,6 +14,7 @@ The main menu can be customized at:
 
 Main Menu > Tools > Edit Menu
 
+
 Event Command
 -------------
 
@@ -22,6 +23,7 @@ The Event Command feature allows to define a command to be executed on a defined
 Find it at:
 
 Main Menu > Tools > Advanced > Event Command
+
 
 Commands
 --------
@@ -65,7 +67,7 @@ Adds tags to the container (works only with mkvmerge).
 
 ### CheckForUpdate
 
-Checks if a update is available.
+Checks if an update is available.
 
 ### ClearJobs
 
@@ -108,22 +110,23 @@ Executes a command line. If Shell Execute is disabled then macros are passed in 
 | Use Shell Execute \<boolean\> | Executes the command line using the shell. Available when the Show Process Window option is disabled. |
 | Working Directory \<string\> | Working directory the process will use. |
 
-### ExecutePowerShellScript
+### ExecutePowerShellCode
 
-Executes PowerShell script code.
+Executes PowerShell code.
 
 | Parameter | Description |
 | --- | --- |
 | Script Code \<string\> | PowerShell script code to be executed. Macros are expanded. |
 | Use External Shell \<boolean\> | Execute in StaxRip to automate StaxRip or use external shell. |
 
-### ExecuteScriptFile
+### ExecutePowerShellFile
 
-Executes a PowerShell PS1 script file.
+Executes a PowerShell script file.
 
 | Parameter | Description |
 | --- | --- |
 | File Path \<string\> | Filepath to a PowerShell PS1 script file. May contain macros. |
+| Arguments \<string\> | Semicolon separated arguments passed to the script host. May contain macros. |
 
 ### Exit
 
@@ -131,7 +134,7 @@ Exits StaxRip
 
 ### GenerateWikiContent
 
-Generates various wiki pages.
+Generates various wiki content.
 
 ### ImportVideoEncoderCommandLine
 
@@ -169,11 +172,11 @@ Loads a template.
 
 ### OpenHelpTopic
 
-Opens a given help topic In the help browser.
+Opens a given help topic in the help browser.
 
 | Parameter | Description |
 | --- | --- |
-| Help Topic \<string\> | Name Of the help topic To be opened. |
+| Help Topic \<string\> | Name of the help topic to be opened. |
 
 ### PlaySound
 
@@ -291,6 +294,10 @@ Sets the target image size by pixels (width x height).
 | --- |
 | pixel \<integer\> |
 
+### ShowAdvancedScriptInfo
+
+Shows advanced AviSynth/VapourSynth output script info using various tools.
+
 ### ShowAppsDialog
 
 Dialog to manage external tools.
@@ -387,7 +394,7 @@ Shows a message box.
 | --- | --- |
 | Main Instruction \<string\> | Main instruction may contain macros. |
 | Content \<string\> | May contain macros. |
-| Icon \<msgicon\> | None, Error, Question, Warning, Info |
+| Icon \<taskicon\> | None, Info, Warning, Question, Error, Shield |
 
 ### ShowMkvInfo
 
@@ -427,7 +434,7 @@ Dialog to preview or cut the video.
 
 ### ShowScriptInfo
 
-Shows script info using various console tools.
+Shows info about the output AviSynth/VapourSynth script.
 
 ### ShowSettingsDialog
 
@@ -477,9 +484,9 @@ Starts a tool by name as shown in the app manage dialog.
 | --- | --- |
 | Tool Name \<string\> | Tool name as shown in the app manage dialog. |
 
-### TestAndDynamicFileCreation
+### Test
 
-Development tests and creation of doc files.
+Development tests.
 
 ### WriteLog
 
