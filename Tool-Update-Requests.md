@@ -6,13 +6,13 @@ will be accepted.
 
 ### Update requests for already included tools
 
-- aomenc, rav1e, SVT-AV1, MP4Box, ffmpeg: Patman builds
+- ~~aomenc, rav1e, SVT-AV1, MP4Box, ffmpeg: Patman builds~~ » v2.3.0
 
 
 ### AviSynth requests
 
-- yadifmod2 0.2.7: https://github.com/Asd-g/yadifmod2/releases/tag/0.2.7
-- JincResize 2.0.1: https://github.com/Asd-g/AviSynth-JincResize/releases/tag/2.0.1
+- ~~yadifmod2 0.2.7: https://github.com/Asd-g/yadifmod2/releases/tag/0.2.7~~ » v2.3.0
+- ~~JincResize 2.0.1: https://github.com/Asd-g/AviSynth-JincResize/releases/tag/2.0.1~~ » v2.3.0
 
 
 ### VapourSynth requests
