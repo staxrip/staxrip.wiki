@@ -16,7 +16,7 @@ will be accepted.
 
 ### VapourSynth requests
 
-- Currently none
+- mvtools v23: https://github.com/dubhater/vapoursynth-mvtools/releases/tag/v23
 
 
 ### Dual plug-in requests
