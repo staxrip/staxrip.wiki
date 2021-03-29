@@ -133,12 +133,12 @@ Guides
 ------
 
 - [[How to register DGDecNV(DGSource and DGIndexNV) in StaxRip]]
-- [How to register DGTonemap & DGHDRtoSDR filters in StaxRip](How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip)
+- [How to register DGTonemap & DGHDRtoSDR filters in StaxRip](https://github.com/staxrip/staxrip/wiki/How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip)
 - [[Subtitles: how to hardcode them]]
 - [[How to handle .ts and .m2ts files in StaxRip]]
 - [[qsvenc bitrate modes]]
 - [[x264 x265 Custom Quality Definitions]]
-- [[How edit a Variable Frame Rate Video VFR (from smartphones, etc) video in Staxrip and convert to CFR]]
+- [How to edit a VFR(Variable Frame Rate) video (from smartphones, etc) avoiding audio sync issues in StaxRip](https://github.com/staxrip/staxrip/wiki/How-to-edit-a-VFR(Variable-Frame-Rate)-video-(from-smartphones,-etc)-avoiding-audio-sync-issues-in-StaxRip)
 - [[Setting StaxRip to ignore Chapters automatically]]
 - [[Intel OpenCL drivers could be required for some processors (Xeon, ...) to run some filters (KNLMeansCL, QTGMC, ...)]]
 - [[x265 apparent performance drop FIX]]
