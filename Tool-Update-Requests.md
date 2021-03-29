@@ -16,7 +16,7 @@ will be accepted.
 
 ### VapourSynth requests
 
-- Yadifmod r10.1: https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Yadifmod/releases/tag/r10.1
+- Currently none
 
 
 ### Dual plug-in requests
