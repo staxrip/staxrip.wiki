@@ -6,20 +6,19 @@ will be accepted.
 
 ### Update requests for already included tools
 
-- ~~aomenc, rav1e, SVT-AV1, MP4Box, ffmpeg: Patman builds~~ » v2.3.0
+- Currently none
 
 
 ### AviSynth requests
 
-- ~~yadifmod2 0.2.7: https://github.com/Asd-g/yadifmod2/releases/tag/0.2.7~~ » v2.3.0
-- ~~JincResize 2.0.1: https://github.com/Asd-g/AviSynth-JincResize/releases/tag/2.0.1~~ » v2.3.0
+- Currently none
 
 
 ### VapourSynth requests
 
-- Currently none
+- Yadifmod r10.1: https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Yadifmod/releases/tag/r10.1
 
 
 ### Dual plug-in requests
 
-- ~~VSFilterMod r5.2.4: https://github.com/sorayuki/VSFilterMod/releases/tag/r5.2.4~~ » v2.3.0
+- Currently none
