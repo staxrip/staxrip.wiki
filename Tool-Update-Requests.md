@@ -16,6 +16,7 @@ will be accepted.
 
 ### VapourSynth requests
 
+- CTMF r5: https://github.com/HomeOfVapourSynthEvolution/VapourSynth-CTMF/releases/tag/r5
 - finesharp 2020-11-03: https://gist.github.com/4re/8676fd350d4b5b223ab9
 - fmtconv r22: http://ldesoras.free.fr/prod.html#src_fmtconv
 - fvsfunc 2020-10-11: https://github.com/Irrational-Encoding-Wizardry/fvsfunc/blob/master/fvsfunc.py
