@@ -16,6 +16,7 @@ will be accepted.
 
 ### VapourSynth requests
 
+- fvsfunc 2020-10-11: https://github.com/Irrational-Encoding-Wizardry/fvsfunc/blob/master/fvsfunc.py
 - muvsfunc v0.3.0: https://github.com/WolframRhodium/muvsfunc/releases/tag/v0.3.0
 - mvtools v23: https://github.com/dubhater/vapoursynth-mvtools/releases/tag/v23
 
