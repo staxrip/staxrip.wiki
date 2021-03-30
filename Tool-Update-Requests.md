@@ -7,7 +7,7 @@ will be accepted.
 ### Update requests for already included tools
 
 - MTN 3.4.1: https://bitbucket.org/wahibre/mtn/downloads/mtn-3.4.1-win64.zip
-
+- MediaInfo 21.03: https://mediaarea.net/en/MediaInfo/Download/Windows
 
 ### AviSynth requests
 
