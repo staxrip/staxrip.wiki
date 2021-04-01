@@ -17,7 +17,7 @@ If your CPU is relatively modern and supports `AVX2` as well, you can optimize t
 
 ## STEP 1: Check if your CPU supports `AVX2`
 
-Download CPU-Z from [here](https://www.cpuid.com/softwares/cpu-z.html).
+Download _CPU-Z_ from [here](https://www.cpuid.com/softwares/cpu-z.html).
 
 Download the portable ZIP·ENGLISH version and unzip it to any place where you have write permission.
 
