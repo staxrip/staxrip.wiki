@@ -8,7 +8,7 @@ You will find various information and documentation about StaxRip here.
 About
 -----
 
-StaxRip is a video encoding GUI for Windows, it executes and controls console apps like x265, NVEnc, mkvmerge, ffmpeg, etc. and uses the scripting based frameservers, AviSynth+ and VapourSynth, for video processing.
+StaxRip is a versatile video encoding GUI for Windows. It executes and controls console apps like x265, NVEnc, mkvmerge, ffmpeg, etc. and uses the scripting based frameservers, AviSynth+ and VapourSynth, for video processing.
 
 
 Features
