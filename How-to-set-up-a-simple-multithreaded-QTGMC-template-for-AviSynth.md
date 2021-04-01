@@ -45,7 +45,7 @@ Click `Edit Code...` and customize `QTGMC` for multi-threading.
 At this stage, it is _**strongly** recommended_ to refer to the [`QTGMC` manual in AviSynth Wiki](http://avisynth.nl/index.php/QTGMC) for other customizable options.
 
 
-## Step 5: Preview script code for double check
+## Step 5: Preview script code for double check (optional)
 
 ![](https://i.imgur.com/nYSWNCo.jpg)
 
@@ -61,6 +61,7 @@ This is the actual script that will be used by AviSynth+ (with the source filter
 ![](https://i.imgur.com/WypBTGd.jpg)
 
 ![](https://i.imgur.com/rRyUIQP.jpg)
+
 (For example, `Multi-threaded QTGMC`)
 
 Now whenever you need to do a `QTGMC` job, you can load this template and work based on it.
