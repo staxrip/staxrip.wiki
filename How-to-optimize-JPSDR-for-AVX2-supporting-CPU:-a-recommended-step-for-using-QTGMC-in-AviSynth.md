@@ -43,10 +43,10 @@ Extract `plugins_JPSDR.dll` in `\x64\Release_clang_W7_AVX2\` and replace the old
 
 ## STEP 3: Update `JPSDR` version info in `Apps Manager`
 
-Go to `Apps Manager(F9)` and update `JPSDR` version as follows:
+Go to `Apps Manager(F9)` and update `JPSDR` version info as follows:
 
 ```
-3.2.5 Clang W7 AVX2
+<JPSDR-version-number> Clang W7 AVX2
 ```
 
 ![Update JPSDR info](https://i.imgur.com/ITEYxRR.jpg)
