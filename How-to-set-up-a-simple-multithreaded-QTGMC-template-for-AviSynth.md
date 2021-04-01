@@ -10,6 +10,9 @@ Since StaxRip does not allow users to put a filter _before_ the source filter, w
 
 ![](https://i.imgur.com/X7LuOcq.jpg)
 
+```
+SetFilterMTMode("DEFAULT_MT_MODE", 2)
+```
 
 ## Step 2: Activate `QTGMC`
 
