@@ -1,25 +1,24 @@
-Welcome to the staxrip wiki!
+Welcome to the StaxRip wiki!
 
-You will find here various information and documentation about StaxRip.
+You will find various information and documentation about StaxRip here.
 
 [Most recent Wiki improvements](https://github.com/staxrip/staxrip/search?o=desc&q=&s=updated&type=wikis)
+
 
 About
 -----
 
-StaxRip is a video encoding GUI for Windows, it executes and controls
-console apps like x265, NVEnc, mkvmerge and ffmpeg and uses the scripting
-based frameservers AviSynth and VapourSynth for video processing.
+StaxRip is a video encoding GUI for Windows, it executes and controls console apps like x265, NVEnc, mkvmerge, ffmpeg, etc. and uses the scripting based frameservers, AviSynth+ and VapourSynth, for video processing.
 
 
 Features
 --------
 
 - Support for a wide variety of formats and tools
-- All popular and modern video encoders like x265 and nvenc are supported
-- Hardware encoding for AMD, Intel and NVIDIA
+- All popular and modern video encoders like x265 and NVEnc are supported
+- Hardware encoding for AMD, Intel, and Nvidia
 - Batch Processing
-- Video editing using AviSynth and VapourSynth, direct control of the script and popular filters like QTGMC included
+- Video editing using AviSynth+ and VapourSynth, direct control of the script and popular filters like QTGMC included
 - Scriptable via PowerShell
 - Minimal user interaction required due to rich configuration and automation features
 - Copy modes for audio and video for plain remuxing
@@ -47,17 +46,17 @@ Download
 Installation
 ------------
 
-It's important to understand that x64 and x86 can never be mixed, everything StaxRip requires and everything it uses is x64, x86 plugins generally don't work in x64 applications.
+It's important to understand that x64 and x86 can never be mixed. Everything StaxRip requires and everything it uses is x64. x86 plugins generally don't work in x64 applications.
 
-Windows 7 x64 is the minimum required Windows version.
+**Windows 7 x64** is the _minimum_ required Windows version.
 
 [.NET Framework](https://www.microsoft.com/net/download/dotnet-framework-runtime) is required in version 4.8.
 
 Another requirement is [Visual C++ 2019 x64](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) with minimum version 14.25.28508.
 
-StaxRip has portable versions of AviSynth, VapourSynth and Python included, a setup is not required.
+StaxRip has _portable_ versions of AviSynth+, VapourSynth, and Python included. Installation is not required.
 
-Hardware encoding works only on newer hardware and up to date drivers.
+Hardware encoding works only on newer hardware and up-to-date drivers.
 
 It's not possible to start StaxRip from a location without full write access.
 
@@ -67,13 +66,13 @@ Setup
 
 First setup step is to select a proper scaling value for the User Interface:
 
-- Main Window > Menu Tools > Settings > User Interface: set "Scale factor".
+- Main Window > Menu `Tools` > `Settings` > `User Interface`: set `Scale Factor`.
 
 Default value is 1, but on FHD displays, some people prefer 1.15 or 1.20.
 
-Also, in this same settings menu, you are able to select a dark theme for StaxRip.
+Also, in this same settings menu, you are able to select a variety of dark themes for StaxRip.
 
-Many other settings are available, please do not change any of them unless you are an advanced user.
+Many other settings are available. However, please do not change any of them unless you are an advanced user.
 
 
 Support
@@ -81,9 +80,12 @@ Support
 
 For bug reports and feature requests please use the [Issue Tracker](https://github.com/staxrip/staxrip/issues).
 
-Before making a bug report please try the newest [Beta Version](https://github.com/staxrip/staxrip#download) first.
+Before making a bug report, please try the most recent [Release Version](https://github.com/staxrip/staxrip#download) first.
 
-Usage questions can be asked on the [StaxRip thread](https://forum.videohelp.com/threads/369913-StaxRip-support-thread) of the VideoHelp forum.
+Usage questions can be asked on the following StaxRip threads.
+
+- [Doom9's Forum](https://forum.doom9.org/showthread.php?t=172068)
+- [VideoHelp Forum](https://forum.videohelp.com/threads/369913-StaxRip-support-thread)
 
 #### User Chat
 
@@ -110,6 +112,7 @@ Tools
 [Full list of supported tools](https://github.com/staxrip/staxrip/wiki/Tools)
 
 [Tool Update Requests](https://github.com/staxrip/staxrip/wiki/Tool-Update-Requests)
+
 
 Power User
 ----------
@@ -138,13 +141,14 @@ Guides
 - [[How to handle .ts and .m2ts files in StaxRip]]
 - [[qsvenc bitrate modes]]
 - [[x264 x265 Custom Quality Definitions]]
-- [How to edit a VFR(Variable Frame Rate) video (from smartphones, etc) avoiding audio sync issues in StaxRip](https://github.com/staxrip/staxrip/wiki/How-to-edit-a-VFR(Variable-Frame-Rate)-video-(from-smartphones,-etc)-avoiding-audio-sync-issues-in-StaxRip)
+- [[How to edit a VFR(Variable Frame Rate) video (from smartphones, etc) avoiding audio sync issues in StaxRip]]
 - [[Setting StaxRip to ignore Chapters automatically]]
 - [[Intel OpenCL drivers could be required for some processors (Xeon, ...) to run some filters (KNLMeansCL, QTGMC, ...)]]
 - [[How to optimize JPSDR for AVX2 supporting CPU: a recommended step for using QTGMC in AviSynth]]
 - [[How to set up a simple multithreaded QTGMC template for AviSynth]]
 - [[x265 apparent performance drop FIX]]
 - [German tutorial at encodingwissen.de](https://encodingwissen.de/praxis/staxrip)
+
 
 Contributions
 -------------
