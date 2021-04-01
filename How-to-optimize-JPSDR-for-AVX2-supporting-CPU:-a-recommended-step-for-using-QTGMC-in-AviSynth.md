@@ -8,7 +8,7 @@ aWarSharpMT
 HDRTools
 ```
 
-`**QTGMC**` is one of the filters that depend heavily on `JPSDR` for video processing in StaxRip.
+**`QTGMC`** is one of the filters that depend heavily on `JPSDR` for video processing in StaxRip.
 
 However, StaxRip ships with a `JPSDR` build that supports up to `AVX` instructions for CPU considering backward compatibility for old CPU architectures.
 
