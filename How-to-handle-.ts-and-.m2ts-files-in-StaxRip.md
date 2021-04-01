@@ -40,7 +40,7 @@ This is why it is not shipped with StaxRip by default.
 
 If you own a licensed copy of this tool, it will allow you to demux your `ts` and `m2ts` files without errors in almost all cases. And if an error occurs, you can visit the developer's forum for assistance.
 
-Here is a complete guide on setting up StaxRip to make use of DGDecNV: https://github.com/staxrip/staxrip/wiki/How-to-register-DGDecNV%28DGSource-and-DGIndexNV%29-in-StaxRip
+Here is a complete guide on setting up StaxRip to make use of DGDecNV: [[How to register DGDecNV(DGSource and DGIndexNV) in StaxRip]]
 
 
 ## Other Methods
