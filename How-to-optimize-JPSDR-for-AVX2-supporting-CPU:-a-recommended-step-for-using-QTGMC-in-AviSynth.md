@@ -1,4 +1,4 @@
-`JPSDR` is a merged collection of the following AviSynth+ plugin libraries, and thus a prerequisite for a lot of AviSynth+ filters.
+`JPSDR` is a merged collection of the following AviSynth+ plugin libraries, and thus a prerequisite for many AviSynth+ filters.
 
 ```
 AutoYUY2
