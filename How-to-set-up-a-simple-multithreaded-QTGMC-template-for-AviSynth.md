@@ -52,7 +52,8 @@ At this stage, it is _**strongly** recommended_ to refer to the [`QTGMC` manual 
 ![](https://i.imgur.com/jFbfN6S.jpg)
 
 You will see all the prerequisite plug-ins are automatically loaded by StaxRip.
-(This is the actual script that will be used AviSynth+ for serving the video stream data to the encoder.)
+
+This is the actual script that will be used by AviSynth+ (with the source filter replaced by the one set in `Settings` after a source file is loaded) for serving the video stream data to the encoder.
 
 
 ## Step 6: Save as a template for later use
