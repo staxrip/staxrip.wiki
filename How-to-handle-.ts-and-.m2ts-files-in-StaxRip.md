@@ -7,6 +7,11 @@ Some methods could lead to a crash on your source file because there are so many
 
 Drag and drop your file in StaxRip, then this will use the default preprocessor, `ffmpeg: Re-mux (M2)TS to MKV`.
 
+If `ffmpeg: Re-mux (M2)TS to MKV` is not activated, turn it on as follows:
+
+1. Open `Settings`, go to `Preprocessing`.
+2. Turn on `ffmpeg: Re-mux (M2)TS to MKV` handler by toggling on the checkbox.
+
 Your `.ts`/`.m2ts` file will be _remuxed_ (preserving original video/audio/subtitle codecs and qualities) to a single `mkv` file, and StaxRip works on this `mkv` file.
 
 If this works and the converted `mkv` file is loaded successfully, then you may continue. However, if StaxRip throws an error and fails to load the file, then you can consider one of the following methods.
