@@ -9,7 +9,7 @@ However in case you experience a crash when a source file is loaded, or Audio/Vi
 
 This method is the default one, it requires no changes to the settings. 
 In case this method makes StaxRip crash, then you need to try one of the next methods.
-In case your problem is only an A/V sync issue, then before trying one of the next methods, try changing the Video Source filter to FFVideoSource, it is knows to fix A/V sync issues in many cases.
+In case your problem is only an A/V sync issue, then before trying one of the next methods, **try changing the Video Source filter to FFVideoSource**, it is knows to fix A/V sync issues in many cases.
 
 
 ## Method 2 - Use the Re-mux handler, `ffmpeg: Re-mux (M2)TS to MKV`
