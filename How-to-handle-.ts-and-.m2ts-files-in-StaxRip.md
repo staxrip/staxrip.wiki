@@ -2,7 +2,7 @@ StaxRip provides several ways to load and handle transport stream files (`.ts` a
 
 The default settings in StaxRip will work in most cases, and most users should stick to this default (de-muxing with FFMPEG).
 
-However in the case you experience a crash when a source file is loaded, or Audio/Video sync issues, there are other possible approaches that will work for you. Namely, DVB captures are notoriously difficult to handle because they often contain corrupted stream data. There can be other peculiar cases as well. In case you encounter a problem, you can take one of the following actions:
+However in case you experience a crash when a source file is loaded, or Audio/Video sync issues, there are other possible approaches that will work for you. Namely, DVB captures are notoriously difficult to handle because they often contain corrupted stream data. There can be other peculiar cases as well. In case you encounter a problem, you can take one of the following actions:
 
 
 ## Method 1 - Use the default settings. De-mux only with `ffmpeg: Demux`
