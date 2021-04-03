@@ -1,7 +1,6 @@
 In this Wiki page you can request tool updates or new tools you would like to be included in StaxRip.
 
-You can also request new video filter profiles for the filter menu. Only requests with script code 
-will be accepted.
+You can also request new video filter profiles for the filter menu. However, only requests with script code will be accepted.
 
 
 ### Update requests for already included tools
@@ -9,9 +8,11 @@ will be accepted.
 - MTN 3.4.1: https://bitbucket.org/wahibre/mtn/downloads/mtn-3.4.1-win64.zip
 - MediaInfo.NET 7.1.0.0: https://github.com/stax76/MediaInfo.NET/releases/tag/7.1.0.0
 
+
 ### AviSynth requests
 
-- Currently none
+- edi_rpow2 v1.0 mod 84: https://raw.githubusercontent.com/realfinder/AVS-Stuff/Community/avs%202.6%20and%20up/edi_rpow2.avsi (See [#649](https://github.com/staxrip/staxrip/issues/649) for detail.)
+- nnedi3_resize16 v3.3 2020-10-13: https://raw.githubusercontent.com/realfinder/AVS-Stuff/Community/avs%202.6%20and%20up/nnedi3_resize16.avsi (See [#649](https://github.com/staxrip/staxrip/issues/649) for detail.)
 
 
 ### VapourSynth requests
