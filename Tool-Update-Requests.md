@@ -7,6 +7,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 - MTN 3.4.1: https://bitbucket.org/wahibre/mtn/downloads/mtn-3.4.1-win64.zip
 - MediaInfo.NET 7.1.0.0: https://github.com/stax76/MediaInfo.NET/releases/tag/7.1.0.0
+- MKVToolNix 56.0.0: https://www.fosshub.com/MKVToolNix.html
 
 
 ### AviSynth requests
