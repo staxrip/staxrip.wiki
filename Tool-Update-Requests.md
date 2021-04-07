@@ -12,8 +12,8 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### AviSynth requests
 
-- edi_rpow2 v1.0 mod 84: https://raw.githubusercontent.com/realfinder/AVS-Stuff/Community/avs%202.6%20and%20up/edi_rpow2.avsi (See [#649](https://github.com/staxrip/staxrip/issues/649) for detail.)
-- nnedi3_resize16 v3.3 2020-10-13: https://raw.githubusercontent.com/realfinder/AVS-Stuff/Community/avs%202.6%20and%20up/nnedi3_resize16.avsi (See [#649](https://github.com/staxrip/staxrip/issues/649) for detail.)
+- ~~edi_rpow2 v1.0 mod 84: https://raw.githubusercontent.com/realfinder/AVS-Stuff/Community/avs%202.6%20and%20up/edi_rpow2.avsi (See [#649](https://github.com/staxrip/staxrip/issues/649) for detail.)~~ » v2.4.0
+- ~~nnedi3_resize16 v3.3 2020-10-13: https://raw.githubusercontent.com/realfinder/AVS-Stuff/Community/avs%202.6%20and%20up/nnedi3_resize16.avsi (See [#649](https://github.com/staxrip/staxrip/issues/649) for detail.)~~ » v2.4.0
 
 
 ### VapourSynth requests
