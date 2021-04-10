@@ -135,6 +135,7 @@ Frequently Asked Questions
 Guides
 ------
 
+- [[If QTGMC raises errors right after the fresh install...]]
 - [[How to register DGDecNV(DGSource and DGIndexNV) in StaxRip]]
 - [How to register DGTonemap & DGHDRtoSDR filters in StaxRip](https://github.com/staxrip/staxrip/wiki/How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip)
 - [[Subtitles: how to hardcode them]]
