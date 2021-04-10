@@ -4,11 +4,11 @@ If your hardware or video renderer cannot handle HDR videos, you need to tonemap
 
 Three tonemapping methods are available in StaxRip.
 
-For all methods, you need to disable `Import VUI metadata` in `Options` > `Video` (for template/project) in order to prevent the source VUI metadata from getting its way into the encoder settings.
+For all methods, you need to disable `Import VUI metadata` in `Options` > `Video` (for template/project) in order to prevent the source VUI metadata from getting into the encoder settings.
 
 ![](https://i.imgur.com/L9QTlTz.jpg)
 
-For Methods 1 & 2, you need to refer to [this how-to](https://github.com/staxrip/staxrip/wiki/How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip) and have `DGTonemap` or `DGHDRtoSDR` ready. And it helps to enable default MT(multi-thread) mode to `2`(`MT_MULTI_INSTANCE`).
+For Methods 1 & 2, you need to refer to [this how-to](https://github.com/staxrip/staxrip/wiki/How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip) and have `DGTonemap` or `DGHDRtoSDR` ready. And it helps to enable default MT(multi-thread) mode to `2`(`MT_MULTI_INSTANCE`) (AVS only).
 
 ![](https://i.imgur.com/1Hqf1tV.jpg)
 
