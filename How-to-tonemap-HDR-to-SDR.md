@@ -1,6 +1,6 @@
 If your hardware or video renderer cannot handle HDR videos, you need to tonemap the source HDR video in order to prevent color wash-out as follows:
 
-![HDR video not properly tonemapped](https://i.imgur.com/inZ56ug.png)
+![HDR video not properly tonemapped](https://i.imgur.com/HDjmPtv.jpg)
 
 Three tonemapping methods are available in StaxRip.
 
@@ -86,7 +86,7 @@ DGHDRtoSDR(mode="pq", white=50)
 
 Select a proper transfer function (`pq` or `hlg`) and a level of brightness based on the source.
 
-- FYI, pq(Perceptual Quantizer)=st2084=SMPTE ST 2084, and hlg(Hybrid Log-Gamma)=std-b67=arib-std-b67
+> FYI, pq(Perceptual Quantizer)=st2084=SMPTE ST 2084, and hlg(Hybrid Log-Gamma)=std-b67=arib-std-b67
 
 Add `fulldepth=true` option if you want the output pixel format to be `YUV420P16` instead of `YV12`.
 
