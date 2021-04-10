@@ -39,6 +39,8 @@ The script code is as follows:
 z_ConvertFormat(pixel_type="RGBPS", colorspace_op="2020ncl:st2084:2020:l=>rgb:linear:2020:l", dither_type="none")
 ```
 
+(If the source video is HLG10, then choose `std-b67`(=hlg) instead of `st2084`(=pq) for transfer function.)
+
 - Tonemap via `DGHable`
 
 ```
@@ -51,6 +53,8 @@ DGHable()
 ```
 z_ConvertFormat(pixel_type="YV12", colorspace_op="rgb:linear:2020:l=>709:709:709:l", dither_type="ordered")
 ```
+
+(Here you can choose other pixel formats, but in such case you need to consider what pixel formats are allowed for the video encoder of your choice.)
 
 For more info on `z_ConvertFormat` filter, see [here](http://avisynth.nl/index.php/Avsresize).
 
@@ -67,7 +71,7 @@ The script code is as follows:
 
 ![](https://i.imgur.com/xPoFNuv.jpg)
 
-- Convert bit depth to 16 since the input pixel format must be `YUV420P16`
+- Convert bit depth to 16 since the input pixel format must be `YUV420P16` for `DGHDRtoSDR`.
 
 ```
 ConvertBits(16)
@@ -81,6 +85,9 @@ DGHDRtoSDR(mode="pq", white=50)
 ```
 
 Select a proper transfer function (`pq` or `hlg`) and a level of brightness based on the source.
+
+- FYI, pq(Perceptual Quantizer)=st2084=SMPTE ST 2084, and hlg(Hybrid Log-Gamma)=std-b67=arib-std-b67
+
 Add `fulldepth=true` option if you want the output pixel format to be `YUV420P16` instead of `YV12`.
 
 
@@ -105,3 +112,10 @@ The crucial part is in the red box.
 ```
 --vpp-colorspace matrix=bt2020nc:bt709,colorprim=bt2020:bt709,transfer=smpte2084:bt709,range=auto:auto,hdr2sdr=hable
 ```
+
+
+### References
+
+- HDR(high dynamic range) video: https://en.wikipedia.org/wiki/High-dynamic-range_video
+- Colorspace and WCG(wide color gamut): https://en.wikipedia.org/wiki/Gamut#Wide_color_gamut
+- Pixel format conversion in AviSynth+: http://avisynth.nl/index.php/Convert
