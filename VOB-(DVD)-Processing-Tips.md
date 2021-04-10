@@ -12,7 +12,7 @@ Those rippers will perform three kind of operations:
 
 ### 2 - In the options, uncheck "Extract Forced Subtitles"
 
-Due to faulty vob files, and a bit old extraction modules (since vob files are old technology), it appears that in some cases, seeking for forced subtitles, Staxrip can freeze and the process is blocked.
+Due to faulty vob files, and a bit old extraction modules (since vob files are old technology), it appears that in some cases, when seeking for forced subtitles, Staxrip can freeze and the process is blocked.
 
 To avoid that, uncheck "Extract forced subtitles from IDX files" in Options > Video as shown in this screenshot:
 
