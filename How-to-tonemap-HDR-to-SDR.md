@@ -8,7 +8,7 @@ For all methods, you need to disable `Import VUI metadata` in `Options` > `Video
 
 ![](https://i.imgur.com/L9QTlTz.jpg)
 
-For Methods 1 & 2, you need to refer to this how-to and have `DGTonemap` or `DGHDRtoSDR` ready. And it helps to enable default MT(multi-thread) mode to `2`(`MT_MULTI_INSTANCE`).
+For Methods 1 & 2, you need to refer to [this how-to](https://github.com/staxrip/staxrip/wiki/How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip) and have `DGTonemap` or `DGHDRtoSDR` ready. And it helps to enable default MT(multi-thread) mode to `2`(`MT_MULTI_INSTANCE`).
 
 ![](https://i.imgur.com/1Hqf1tV.jpg)
 
