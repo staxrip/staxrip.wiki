@@ -148,6 +148,7 @@ Guides
 - [[Intel OpenCL drivers could be required for some processors (Xeon, ...) to run some filters (KNLMeansCL, QTGMC, ...)]]
 - [[How to optimize JPSDR for AVX2 supporting CPU: a recommended step for using QTGMC in AviSynth]]
 - [[How to set up a simple multithreaded QTGMC template for AviSynth]]
+- [[VOB (DVD) Processing Tips]]
 - [[x265 apparent performance drop FIX]]
 - [German tutorial at encodingwissen.de](https://encodingwissen.de/praxis/staxrip)
 
