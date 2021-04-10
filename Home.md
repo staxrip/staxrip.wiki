@@ -138,6 +138,7 @@ Guides
 - [[If QTGMC raises errors right after the fresh install...]]
 - [[How to register DGDecNV(DGSource and DGIndexNV) in StaxRip]]
 - [How to register DGTonemap & DGHDRtoSDR filters in StaxRip](https://github.com/staxrip/staxrip/wiki/How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip)
+- [[How to tonemap HDR to SDR]]
 - [[Subtitles: how to hardcode them]]
 - [[How to handle .ts and .m2ts files in StaxRip]]
 - [[qsvenc bitrate modes]]
