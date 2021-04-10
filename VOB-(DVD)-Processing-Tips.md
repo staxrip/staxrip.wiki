@@ -7,7 +7,7 @@ StaxRip will not extract data directly from a DVD. There are many DVD Rippers av
 Those rippers will perform three kind of operations:
 
 1. DVD ripping and encoding: in this case you do not need StaxRip, because the app will extract and encode the audio/video.
-2. DVD ripping and muxing: in this case, the app will provide you with a muxed file, usually a mkv file, where audio and video have been re-muxed but not re-encoded. You may drop the resulting (mkv) file in Staxrip and process it as any video
+2. DVD ripping and muxing: in this case, the app will provide you with a muxed file, usually a mkv file, where audio and video have been re-muxed but not re-encoded. You may drop the resulting (mkv) file in Staxrip and process it as any video.
 3. DVD ripping and copying vob files to a folder: this is the case discussed in this small guide. See below what to do.
 
 ### 2 - In the options, uncheck "Extract Forced Subtitles"
