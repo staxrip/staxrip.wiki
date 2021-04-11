@@ -6,6 +6,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 ### Update requests for already included tools
 
 - MKVToolNix 56.1.0: https://www.fosshub.com/MKVToolNix.html
+- NVEnc 5.30: https://github.com/rigaya/NVEnc/releases/tag/5.30
 
 
 ### AviSynth requests
