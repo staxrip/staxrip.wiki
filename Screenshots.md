@@ -16,10 +16,10 @@
 - [Settings](#settings)
 - [eac3to Demuxing Dialog](#eac3to-demuxing-dialog)
 - [Event Command Editor](#event-command-editor)
-- [Thumbnails Font](#thumbnails-font)
-- [Thumbnails StaxRip](#thumbnails-staxrip)
+- [StaxRip Thumbnailer](#staxrip-thumbnailer)
+- [StaxRip Thumbnailer Sample](#staxrip-thumbnailer-sample)
 - [Animated PNG](#animated-png)
-- [Animation GIF](#animation-gif)
+- [Animated GIF](#animated-gif)
 
 ## Main Dialog
 ![Main Dialog](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Main.png)
@@ -73,16 +73,20 @@
 ![eac3to Demuxing Dialog](https://i.imgur.com/jZoUyZG.jpg)
 
 ## Event Command Editor
-![Event Command Editor](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Event_Command_Editor.png)
+![Event Command Editor](https://i.imgur.com/1MIYRvE.jpg)
 
-## Thumbnails Font
-![Thumbnails Font](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/ThumbnailsFont.png)
+## StaxRip Thumbnailer
+![StaxRip Thumbnailer 1](https://i.imgur.com/vP1IfKA.jpg)
 
-## Thumbnails StaxRip
-![Thumbnails StaxRip](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/ThumbnailsStaxRip.png)
+![StaxRip Thumbnailer 2](https://i.imgur.com/eLBXLYs.jpg)
+
+![StaxRip Thumbnailer 3](https://i.imgur.com/tNv3Snk.jpg)
+
+## StaxRip Thumbnailer Sample
+![StaxRip Thumbnailer Sample](https://i.imgur.com/alozyyC.jpg)
 
 ## Animated PNG
-![Animated PNG](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/AnimatedPNG.png)
+![Animated PNG](https://i.imgur.com/TNHG7WJ.jpg)
 
-## Animation GIF
-![Animation GIF](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/AnimationGIF.png)
+## Animated GIF
+![Animated GIF](https://i.imgur.com/2vru1DW.jpg)
