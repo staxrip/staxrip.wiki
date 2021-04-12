@@ -12,7 +12,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 ### AviSynth requests
 
 - HQDN3D 1.0.0: https://github.com/Asd-g/hqdn3d/releases/tag/1.0.0
-
+> Web: https://github.com/Asd-g/hqdn3d
 
 
 ### VapourSynth requests
