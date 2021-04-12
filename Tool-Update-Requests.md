@@ -18,7 +18,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - [FineDehalo 1.1 mod8.79](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/FineDehalo.avsi)
 - [QTGMC 3.379](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi)
 - [Zs_RF_Shared 1.151](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
-- [xy-VSFilter 3.2.0.805 pfmod](https://github.com/pinterf/xy-VSFilter/releases/tag/3.2.0.805)
+- [xy-VSFilter 3.2.0.806 pfmod](https://github.com/pinterf/xy-VSFilter/releases/tag/3.2.0.806)
 
 
 ### VapourSynth requests
