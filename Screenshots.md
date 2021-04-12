@@ -17,7 +17,6 @@
 - [eac3to Demuxing Dialog](#eac3to-demuxing-dialog)
 - [Event Command Editor](#event-command-editor)
 - [Thumbnails Font](#thumbnails-font)
-- [Thumbnails MTN](#thumbnails-mtn)
 - [Thumbnails StaxRip](#thumbnails-staxrip)
 - [Animated PNG](#animated-png)
 - [Animation GIF](#animation-gif)
@@ -78,9 +77,6 @@
 
 ## Thumbnails Font
 ![Thumbnails Font](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/ThumbnailsFont.png)
-
-## Thumbnails MTN
-![Thumbnails MTN](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/ThumbnailsMTN.png)
 
 ## Thumbnails StaxRip
 ![Thumbnails StaxRip](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/ThumbnailsStaxRip.png)
