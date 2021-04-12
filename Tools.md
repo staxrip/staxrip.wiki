@@ -87,7 +87,7 @@ This page is based on the StaxRip version 2.1.8.2
 | DeNoiseMD | AviSynth Script | DeNoiseMD.avsi | 2018-05-15 | 2019-01-01 |
 | DeNoiseMF | AviSynth Script | DeNoiseMF.avsi | 2018-05-15 | 2019-01-01 |
 | Dither AVSI | AviSynth Script | dither.avsi | 1.27.2 | 2019-01-01 |
-| edi_rpow2 AVSI | AviSynth Script | edi_rpow2.avsi | 0.9.2.0 | 2019-01-01 |
+| edi_rpow2 AVSI | AviSynth Script | edi_rpow2.avsi | 1.0 mod 84 | 2021-04-07 |
 | eedi3_resize | AviSynth Script | eedi3_resize.avsi | 0.11 | 2019-01-01 |
 | FineDehalo | AviSynth Script | FineDehalo.avsi | 1.1 | 2019-01-01 |
 | FineSharp | AviSynth Script | FineSharp.avsi | 2012-04-12 | 2019-01-01 |
@@ -102,7 +102,7 @@ This page is based on the StaxRip version 2.1.8.2
 | MCTemporalDenoise | AviSynth Script | MCTemporalDenoise.avsi | 1.4.20 | 2010-07-02 |
 | MT Expand Multi | AviSynth Script | mt_xxpand_multi.avsi | 2018-05-19 | 2019-01-01 |
 | MultiSharpen | AviSynth Script | MultiSharpen.avsi | 1.0 | 2019-01-01 |
-| nnedi3 AVSI | AviSynth Script | nnedi3_16.avsi | 3.0 | 2019-01-01 |
+| nnedi3_resize16 AVSI | AviSynth Script | nnedi3_resize16.avsi | 3.3 | 2020-10-13 |
 | nnedi3x AVSI | AviSynth Script | nnedi3x.avsi | 3.0 | 2019-01-01 |
 | pSharpen | AviSynth Script | pSharpen.avsi | 2016-03-16 | 2019-01-01 |
 | QTGMC | AviSynth Script | QTGMC.avsi | 3.368s | 2020-08-09 |
@@ -765,7 +765,7 @@ http://avisynth.nl/index.php/JincResize
 
 Merge of AutoYUY2, NNEDI3, HDRTools, aWarpSharpMT and ResampleMT. Included is the W7 AVX variant.
 
-Filters: aBlur, aSobel, AutoYUY2, aWarp, aWarp4, aWarpSharp2, BicubicResizeMT, BilinearResizeMT, BlackmanResizeMT, ConvertLinearRGBtoYUV, ConvertRGB_Hable_HDRtoSDR, ConvertRGB_Mobius_HDRtoSDR, ConvertRGB_Reinhard_HDRtoSDR, ConvertRGBtoXYZ, ConvertXYZ_Hable_HDRtoSDR, ConvertXYZ_Mobius_HDRtoSDR, ConvertXYZ_Reinhard_HDRtoSDR, ConvertXYZ_Scale_HDRtoSDR, ConvertXYZ_Scale_SDRtoHDR, ConvertXYZtoRGB, ConvertXYZtoYUV, ConvertYUVtoLinearRGB, ConvertYUVtoXYZ, DeBicubicResizeMT, DeBilinearResizeMT, DeBlackmanResizeMT, DeGaussResizeMT, DeLanczos4ResizeMT, DeLanczosResizeMT, DeSincResizeMT, DeSpline16ResizeMT, DeSpline36ResizeMT, DeSpline64ResizeMT, GaussResizeMT, Lanczos4ResizeMT, LanczosResizeMT, nnedi3, PointResizeMT, SincResizeMT, Spline16ResizeMT, Spline36ResizeMT, Spline64ResizeMT
+Filters: aBlur, aSobel, AutoYUY2, aWarp, aWarp4, aWarpSharp2, BicubicResizeMT, BilinearResizeMT, BlackmanResizeMT, ConvertLinearRGBtoYUV, ConvertRGB_Hable_HDRtoSDR, ConvertRGB_Mobius_HDRtoSDR, ConvertRGB_Reinhard_HDRtoSDR, ConvertRGBtoXYZ, ConvertXYZ_Hable_HDRtoSDR, ConvertXYZ_Mobius_HDRtoSDR, ConvertXYZ_Reinhard_HDRtoSDR, ConvertXYZ_Scale_HDRtoSDR, ConvertXYZ_Scale_SDRtoHDR, ConvertXYZtoRGB, ConvertXYZtoYUV, ConvertYUVtoLinearRGB, ConvertYUVtoXYZ, DeBicubicResizeMT, DeBilinearResizeMT, DeBlackmanResizeMT, DeGaussResizeMT, DeLanczos4ResizeMT, DeLanczosResizeMT, DeSincResizeMT, DeSpline16ResizeMT, DeSpline36ResizeMT, DeSpline64ResizeMT, GaussResizeMT, Lanczos4ResizeMT, LanczosResizeMT, nnedi3, nnedi3_rpow2, PointResizeMT, SincResizeMT, Spline16ResizeMT, Spline36ResizeMT, Spline64ResizeMT
 
 https://github.com/jpsdr/plugins_JPSDR
 
@@ -1118,9 +1118,9 @@ http://avisynth.nl/index.php/Dither
 
 An improved rpow2 function for nnedi3, nnedi3ocl, eedi3, and eedi2.
 
-Filters: nnedi3_rpow2
+Filters: edi_rpow2
 
-http://avisynth.nl/index.php/nnedi3
+https://github.com/realfinder/AVS-Stuff/tree/Community/avs%202.6%20and%20up
 
 
 ### eedi3_resize
@@ -1246,22 +1246,22 @@ A small but useful Sharpening Function
 
 Filters: MultiSharpen
 
-### nnedi3 AVSI
+### nnedi3_resize16 AVSI
 
-nnedi3 is an AviSynth 2.5 plugin, but supports all new planar colorspaces when used with AviSynth 2.6
+nnedi3_resize16 is an advanced script for image resizing and colorspace conversion.
 
 Filters: nnedi3_resize16
 
-http://avisynth.nl/index.php/nnedi3
+http://avisynth.nl/index.php/Nnedi3_resize16
 
 
 ### nnedi3x AVSI
 
-nnedi3x is an AviSynth 2.5 plugin, but supports all new planar colorspaces when used with AviSynth 2.6
+nnedi3x script function is the same as nnedi3ocl but supports RGB24 and YUY2; it also doesn't complain if you feed it with the now removed parameters from the original nnedi3.
 
 Filters: nnedi3x
 
-http://avisynth.nl/index.php/nnedi3
+http://avisynth.nl/index.php/Nnedi3ocl/nnedi3x
 
 
 ### pSharpen
