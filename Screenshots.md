@@ -41,7 +41,7 @@
 ![Log File Viewer](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/LogFileViewer.png)
 
 ## Preprocessing Options
-![Preprocessing Options](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Preprocessing.png)
+![Preprocessing Options](https://i.imgur.com/AFD2TDn.jpg)
 
 ## App Management
 ![App Management](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/AppsDialog.png)
@@ -71,7 +71,7 @@
 ![Settings](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Settings.png)
 
 ## eac3to Demuxing Dialog
-![eac3to Demuxing Dialog](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/eac3to.png)
+![eac3to Demuxing Dialog](https://i.imgur.com/jZoUyZG.jpg)
 
 ## Event Command Editor
 ![Event Command Editor](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/Event_Command_Editor.png)
