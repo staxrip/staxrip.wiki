@@ -54,7 +54,9 @@ It's important to understand that x64 and x86 can never be mixed. Everything Sta
 
 Another requirement is [Visual C++ 2019 x64](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) with minimum version 14.25.28508.
 
-StaxRip has _portable_ versions of AviSynth+, VapourSynth, and Python included. Installation is not required.
+Staxrip is a portable application, meaning that it has no installer. You only need to extract Staxrip's folder from the downloaded archive, using 7-zip or any archiver compatible with the 7-zip `7z` format. Once the folder is extracted, run the Staxrip.exe file.
+
+StaxRip includes _portable_ versions of AviSynth+, VapourSynth, and Python. Therefore Installation of those is not required.
 
 Hardware encoding works only on newer hardware and up-to-date drivers.
 
