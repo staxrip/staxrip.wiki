@@ -116,6 +116,7 @@ The crucial part is in the red box.
 
 ### References
 
-- HDR(high dynamic range) video: https://en.wikipedia.org/wiki/High-dynamic-range_video
-- Colorspace and WCG(wide color gamut): https://en.wikipedia.org/wiki/Gamut#Wide_color_gamut
-- Pixel format conversion in AviSynth+: http://avisynth.nl/index.php/Convert
+- [HDR(high dynamic range) video](https://en.wikipedia.org/wiki/High-dynamic-range_video)
+- [Colorspace and WCG(wide color gamut)](https://en.wikipedia.org/wiki/Gamut#Wide_color_gamut)
+- [AviSynth+ color formats](http://avisynth.nl/index.php/Avisynthplus_color_formats)
+- [Pixel format conversion in AviSynth+](http://avisynth.nl/index.php/Convert)
