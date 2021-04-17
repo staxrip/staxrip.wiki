@@ -26,6 +26,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 ### New
 
 - [CAS 1.0.1](https://github.com/Asd-g/AviSynth-CAS/releases/tag/1.0.1)
+> [See this commit](https://github.com/staxrip/staxrip/pull/665/commits/72e67572b6b693a56dc9f68e10ed99acc5e48b2a)
 
 
 ## VapourSynth requests
