@@ -3,13 +3,13 @@ In this Wiki page you can request tool updates or new tools you would like to be
 You can also request new video filter profiles for the filter menu. However, only requests with script code will be accepted.
 
 
-### Update requests for already included tools
+## Update requests for already included tools
 
 - ~~MKVToolNix 56.1.0: https://www.fosshub.com/MKVToolNix.html~~ » v2.5.0
 - ~~NVEnc 5.30: https://github.com/rigaya/NVEnc/releases/tag/5.30~~ » v2.5.0
 - VCEEnc 6.10: https://github.com/rigaya/VCEEnc/releases/tag/6.10
 
-### AviSynth requests
+## AviSynth requests
 
 - [HQDN3D 1.0.1](https://github.com/Asd-g/hqdn3d/releases/tag/1.0.1)
 > Web/Help: https://github.com/Asd-g/hqdn3d
@@ -24,12 +24,12 @@ You can also request new video filter profiles for the filter menu. However, onl
 - [CAS 1.0.1](https://github.com/Asd-g/AviSynth-CAS/releases/tag/1.0.1)
 
 
-### VapourSynth requests
+## VapourSynth requests
 
 - Currently none
 
 
-### Dual plug-in requests
+## Dual plug-in requests
 
 - Currently none
 
