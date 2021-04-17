@@ -20,6 +20,8 @@ You can also request new video filter profiles for the filter menu. However, onl
 - [Zs_RF_Shared 1.151](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
 - [xy-VSFilter 3.2.0.806 pfmod](https://github.com/pinterf/xy-VSFilter/releases/tag/3.2.0.806)
 - [D2VSource 1.2.3](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.2.3)
+---
+- [CAS 1.0.1](https://github.com/Asd-g/AviSynth-CAS/releases/tag/1.0.1)
 
 
 ### VapourSynth requests
@@ -30,3 +32,4 @@ You can also request new video filter profiles for the filter menu. However, onl
 ### Dual plug-in requests
 
 - Currently none
+
