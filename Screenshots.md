@@ -40,7 +40,7 @@
 ![Log File Viewer](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/LogFileViewer.png)
 
 ## Preprocessing Options
-![Preprocessing Options](https://i.imgur.com/AFD2TDn.jpg)
+![Preprocessing Options](https://github.com/staxrip/staxrip/blob/master/Image/Screenshots/Preprocessing.png)
 
 ## App Management
 ![App Management](https://raw.githubusercontent.com/staxrip/staxrip/master/Image/Screenshots/AppsDialog.png)
