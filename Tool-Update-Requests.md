@@ -8,7 +8,6 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[MKVToolNix 56.1.0](https://www.fosshub.com/MKVToolNix.html)~~ » v2.5.0
 - ~~[NVEnc 5.30](https://github.com/rigaya/NVEnc/releases/tag/5.30)~~ » v2.5.0
 - ~~[VCEEnc 6.10](https://github.com/rigaya/VCEEnc/releases/tag/6.10)~~ » v2.5.0
-- [Python 3.9.4](https://www.python.org/downloads/windows/)
 - [VapourSynth R53](https://github.com/vapoursynth/vapoursynth/releases/tag/R53)
 
 
