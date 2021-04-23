@@ -25,7 +25,8 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[xy-VSFilter 3.2.0.806 pfmod](https://github.com/pinterf/xy-VSFilter/releases/tag/3.2.0.806)~~ » v2.5.0
 - ~~[D2VSource 1.2.3](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.2.3)~~ » v2.5.0
 - [GradFun2DBmod v1.5 2020.06.27 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/GradFun2DBmod.avsi)
-> `GradFun2DB3` function is added. It's required for the following `MCTemporalDenoise` filter.
+> `GradFun2DB3` function is added.
+> The following `MCTemporalDenoise` filter script update will raise an error without this filter script update.
 - [MCTemporalDenoise v1.4.21](https://github.com/realfinder/AVS-Stuff/blob/master/avs%202.5%20and%20up/MCTemporalDenoise.avsi)
 
 
