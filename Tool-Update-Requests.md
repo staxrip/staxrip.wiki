@@ -25,6 +25,9 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[xy-VSFilter 3.2.0.806 pfmod](https://github.com/pinterf/xy-VSFilter/releases/tag/3.2.0.806)~~ » v2.5.0
 - ~~[D2VSource 1.2.3](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.2.3)~~ » v2.5.0
 - [MCTemporalDenoise v1.4.21](https://github.com/realfinder/AVS-Stuff/blob/master/avs%202.5%20and%20up/MCTemporalDenoise.avsi)
+> **Warning!**: The function name `gradfun2db3` in the script should be modified to `gradfun2db` in order to prevent errors.
+
+
 ### New
 
 - ~~[CAS 1.0.1](https://github.com/Asd-g/AviSynth-CAS/releases/tag/1.0.1)~~ » v2.5.0
