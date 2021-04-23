@@ -43,5 +43,5 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ## Dual plug-in requests
 
-- [L-SMASH-Works 20210421 HolyWu](https://github.com/HolyWu/L-SMASH-Works/releases/tag/20210421)
+- [L-SMASH-Works 20210423 HolyWu](https://github.com/HolyWu/L-SMASH-Works/releases/tag/20210423)
 
