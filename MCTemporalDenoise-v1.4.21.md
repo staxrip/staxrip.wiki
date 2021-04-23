@@ -1,0 +1,1 @@
+[MCTemporalDenoise v1.4.21](https://github.com/realfinder/AVS-Stuff/blob/master/avs%202.5%20and%20up/MCTemporalDenoise.avsi)
