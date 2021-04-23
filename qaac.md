@@ -8,8 +8,8 @@ https://www.apple.com/itunes/download/win64
 
 2. Download `makeportable2.cmd` from:
 
-https://sites.google.com/site/qaacpage/cabinet/makeportable2.zip?attredirects=0&d=1
-
+https://drive.google.com/drive/folders/196aPmuqmyHZrRQJF6cpDiQ9T4DFYaeET?usp=sharing
+(Unzip `makeportable2.zip`)
 
 3. Put `iTunes64Setup.exe` and `makeportable2.cmd` in the same folder and run `makeportable2.cmd` in the Command Prompt.
 
