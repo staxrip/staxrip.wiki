@@ -8,7 +8,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[MKVToolNix 56.1.0](https://www.fosshub.com/MKVToolNix.html)~~ » v2.5.0
 - ~~[NVEnc 5.30](https://github.com/rigaya/NVEnc/releases/tag/5.30)~~ » v2.5.0
 - ~~[VCEEnc 6.10](https://github.com/rigaya/VCEEnc/releases/tag/6.10)~~ » v2.5.0
-- [VapourSynth R53](https://github.com/vapoursynth/vapoursynth/releases/tag/R53)
+- ~~[VapourSynth R53](https://github.com/vapoursynth/vapoursynth/releases/tag/R53)~~ » v2.5.0
 
 
 ## AviSynth requests
@@ -24,10 +24,10 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[Zs_RF_Shared 1.151](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)~~ » v2.5.0
 - ~~[xy-VSFilter 3.2.0.806 pfmod](https://github.com/pinterf/xy-VSFilter/releases/tag/3.2.0.806)~~ » v2.5.0
 - ~~[D2VSource 1.2.3](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.2.3)~~ » v2.5.0
-- [GradFun2DBmod v1.5 2020.06.27 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/GradFun2DBmod.avsi)
-> `GradFun2DB3` function is added.
-> The following `MCTemporalDenoise` filter script will raise an error without this filter script update.
-- [MCTemporalDenoise v1.4.21](https://github.com/realfinder/AVS-Stuff/blob/master/avs%202.5%20and%20up/MCTemporalDenoise.avsi)
+- ~~[GradFun2DBmod v1.5 2020.06.27 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/GradFun2DBmod.avsi)~~ » v2.5.0
+> ~~`GradFun2DB3` function is added.~~ » v2.5.0
+> ~~The following `MCTemporalDenoise` filter script will raise an error without this filter script update.~~ » v2.5.0
+- ~~[MCTemporalDenoise v1.4.21](https://github.com/realfinder/AVS-Stuff/blob/master/avs%202.5%20and%20up/MCTemporalDenoise.avsi)~~ » v2.5.0
 
 
 ### New
@@ -43,5 +43,5 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ## Dual plug-in requests
 
-- [L-SMASH-Works 20210423 HolyWu](https://github.com/HolyWu/L-SMASH-Works/releases/tag/20210423)
+- ~~[L-SMASH-Works 20210423 HolyWu](https://github.com/HolyWu/L-SMASH-Works/releases/tag/20210423)~~ » v2.5.0
 
