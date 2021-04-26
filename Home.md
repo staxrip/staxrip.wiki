@@ -42,9 +42,8 @@ Installation
 
 It's important to understand that x64 and x86 can never be mixed. Everything StaxRip requires and everything it uses is x64. x86 plugins generally don't work in x64 applications.
 
-**Windows 7 x64** is the _minimum_ required Windows version.
-
-**Windows 10 x64** is RECOMMENDED, and necessary since version 2.5.0 if you are using Vapoursynth.
+- **Windows 7 x64** is the _minimum_ required Windows version.
+- **Windows 10 x64** is _RECOMMENDED_, and **necessary since version 2.5.0 if you are using Vapoursynth**.
 
 
 [.NET Framework](https://www.microsoft.com/net/download/dotnet-framework-runtime) is required in version 4.8.
