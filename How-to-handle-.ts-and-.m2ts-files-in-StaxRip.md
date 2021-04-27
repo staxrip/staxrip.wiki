@@ -34,12 +34,11 @@ The video/audio/subtitle streams in your `.ts`/`.m2ts` file will be _demuxed_ to
 
 If this method does not succeed, Try next one.
 
-## Method 4 - Using DGIndexNV (advanced users, non-free tool DGDecNV)
+## Method 4 - Using DGIndexNV (advanced users, DGDecNV)
 
-DGDecNV is known for having reliable `.ts`/`.m2ts` support, but it's not free. And it requires an Nvidia graphics card, too.
-This is why it is not shipped with StaxRip by default.
+DGDecNV is known for having reliable `.ts`/`.m2ts` support, and it's available for free starting on April 26, 2021. (But it requires an Nvidia graphics card.)
 
-If you own a licensed copy of this tool, it will allow you to demux your `ts` and `m2ts` files without errors in almost all cases. And if an error occurs, you can visit the developer's forum for assistance.
+If you use this tool, it will allow you to demux your `ts` and `m2ts` files without errors in almost all cases. And if an error occurs, you can visit the developer's forum for assistance.
 
 Here is a complete guide on setting up StaxRip to make use of DGDecNV: [[How to register DGDecNV(DGSource and DGIndexNV) in StaxRip]]
 
