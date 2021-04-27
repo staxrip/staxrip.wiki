@@ -15,7 +15,7 @@ This page shows how to register DGDecNV in StaxRip using the macro `%settings_di
 
 So your DGDecNV folder becomes `%settings_dir%Plugins\Dual\DGDecNV`.
 
-Use the default x64 build and don't forget to rename `DGIndexNV.exe.manifest~` to `DGIndexNV.exe.manifest` if your system code page is UTF-8.
+Use the default x64 build and don't forget to rename `DGIndexNV.exe.manifest~` to `DGIndexNV.exe.manifest`. This makes the generated `dgi` file encoded in UTF-8.
 
 # Register DGSource as a source filter
 
