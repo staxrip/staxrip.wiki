@@ -1,18 +1,24 @@
-DGIndexNV and DGSource are packaged as DGDecNV, and it is a _non-free_ program you need to buy for $15.
+`DGIndexNV` and `DGSource` are packaged as `DGDecNV`, and ~~it is a _non-free_ program you need to buy for $15~~ it is available for free as of April 26, 2021.
+You can download the package from [here](http://rationalqm.us/dgdecnv/binaries/dgdecnv2053.zip).
+
 This page shows how to register DGDecNV in StaxRip using the macro `%settings_dir%` to keep the original program app structure intact.
 
 # Unzip your licensed copy of DGDecNV
+
 1. Click on `Tools` > `Folders` > `Settings` and go to `Plugins` > `Dual`.
 
 ![](https://i.imgur.com/zBu4acB.jpg)
 
-2. Unzip your _licensed_ copy of DGDecNV folder there.
+2. Unzip your copy of DGDecNV folder there.
 
 ![](https://i.imgur.com/FaD1pb1.jpg)
 
 So your DGDecNV folder becomes `%settings_dir%Plugins\Dual\DGDecNV`.
 
+Use the default x64 build and don't forget to rename `DGIndexNV.exe.manifest~` to `DGIndexNV.exe.manifest` if your system code page is UTF-8.
+
 # Register DGSource as a source filter
+
 1. Add `DGSource` in `AVS Filters` > `Profiles`
 
 ![](https://i.imgur.com/TR3XRNV.jpg)
@@ -48,6 +54,7 @@ DGSource =
 ![](https://i.imgur.com/52qgr1y.jpg)
 
 # Register DGIndexNV as a preprocessor
+
 Under **Preprocessing** in Settings, register DGIndexNV as a _command line demuxer_.
 
 ![](https://i.imgur.com/6hpt6xQ.jpg)
@@ -82,6 +89,7 @@ Depending on your situation, you may want to add _additional input file types_. 
 
 
 # Register DGIndexNV GUI as a menu (optional)
+
 In order to launch DGIndexNV GUI (separately) from within StaxRip, you need to register it as a menu.
 
 1. Click on `Tools` > `Edit Menu...`.
