@@ -1,18 +1,19 @@
 StaxRip provides several ways to load and handle transport stream files (`.ts` and `.m2ts`).
 
-The default settings in StaxRip will work in most cases, and most users should stick to this default (de-muxing with FFMPEG).
+The default settings in StaxRip will work in most cases, and most users are recommended to stick to this default (de-muxing with FFmpeg).
 
-However in case you experience a crash when a source file is loaded, or Audio/Video sync issues, there are other possible approaches that will work for you. Namely, DVB captures are notoriously difficult to handle because they often contain corrupted stream data. There can be other peculiar cases as well. In case you encounter a problem, you can take one of the following actions:
+However in case you experience a crash when a source file is loaded, or Audio/Video sync issues, there are other possible approaches that will work for you. For example, DVB captures are known to be notoriously difficult to handle because they often contain corrupted stream data. There can be other peculiar cases as well. In case you encounter a problem, you can take one of the following actions.
 
 
-## Method 1 - Use the default settings. De-mux only with `ffmpeg: Demux`
+## Method 1 - Use the default settings: De-mux only with `ffmpeg: Demux`
 
-This method is the default one, it requires no changes to the settings. 
+This method is the default one, it requires no changes to the settings.
+
 In case this method makes StaxRip crash, then you need to try one of the next methods.
-In case your problem is only an A/V sync issue, then before trying one of the next methods, **try changing the Video Source filter to FFVideoSource**, it is knows to fix A/V sync issues in many cases.
+In case your problem is only an A/V sync issue, then before trying one of the next methods, **try changing the Video Source filter to FFVideoSource**. It is known to be able to fix A/V sync issues in many cases.
 
 
-## Method 2 - Use the Re-mux handler, `ffmpeg: Re-mux (M2)TS to MKV`
+## Method 2 - Use the Re-mux handler: `ffmpeg: Re-mux (M2)TS to MKV`
 
 1. Open `Settings`, go to `Preprocessing`.
 2. Turn on `ffmpeg: Re-mux (M2)TS to MKV` handler by toggling on the checkbox. Validate (OK).
@@ -26,13 +27,13 @@ Still, if StaxRip throws an error and fails to load the file, then you can consi
 ## Method 3 - Use the de-mux handler `eac3to: Demux` in `Settings`
 
 1. Open `Settings`, go to `Preprocessing`.
-2. Turn on  `eac3to: Demux (m2ts->h264,mkv,m2v)` by ticking on the checkbox.
+2. Turn on `eac3to: Demux (m2ts -> h264, mkv, m2v)` by ticking on the checkbox.
 3. Click `Edit...` and add `ts` as one of the Supported Input File Types, so the textbox will enclose the string `m2ts ts`. validate (OK), (OK).
 4. Drop or open your `.ts`/`.m2ts` file.
 
 The video/audio/subtitle streams in your `.ts`/`.m2ts` file will be _demuxed_ to separate _files_.
 
-If this method does not succeed, Try next one.
+If this method does not succeed, try the next one.
 
 ## Method 4 - Using DGIndexNV (advanced users, DGDecNV)
 
