@@ -3,7 +3,7 @@ You can download the package from [here](http://rationalqm.us/dgdecnv/binaries/d
 
 This page shows how to register DGDecNV in StaxRip using the macro `%settings_dir%` to keep the original program app structure intact.
 
-# Unzip your licensed copy of DGDecNV
+# Unzip your copy of DGDecNV
 
 1. Click on `Tools` > `Folders` > `Settings` and go to `Plugins` > `Dual`.
 
