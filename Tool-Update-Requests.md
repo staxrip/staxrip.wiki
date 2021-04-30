@@ -28,6 +28,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 > ~~`GradFun2DB3` function is added.~~ » v2.5.0
 > ~~The following `MCTemporalDenoise` filter script will raise an error without this filter script update.~~ » v2.5.0
 - ~~[MCTemporalDenoise v1.4.21](https://github.com/realfinder/AVS-Stuff/blob/master/avs%202.5%20and%20up/MCTemporalDenoise.avsi)~~ » v2.5.0
+- [JPSDR 3.2.6](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.6)
 
 
 ### New
