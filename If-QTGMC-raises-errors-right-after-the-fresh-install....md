@@ -8,7 +8,7 @@ Starting in v2.5.0, StaxRip ships with a `JPSDR` build that requires your CPU to
 
 In that case, you need to check what kind of `AVX` related instructions your CPU is capable of processing with the help of [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html). (The portable ZIP·ENGLISH version is recommended.)
 
-If your CPU supports up to `AVX`, then replace the original `plugins_JPSDR.dll` in `<StaxRip-Folder>\Apps\Plugins\AVS\JPSDR\` with an `AVX` version as follows.
+If your CPU supports up to `AVX`, then replace the original `plugins_JPSDR.dll` with an `AVX` version as follows.
 
 1. Download `plugins_JPSDR_vX_X_X.7z` from [here](https://github.com/jpsdr/plugins_JPSDR/releases).
 
