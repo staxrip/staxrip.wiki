@@ -144,7 +144,6 @@ Guides
 - [[How to edit a VFR(Variable Frame Rate) video (from smartphones, etc) avoiding audio sync issues in StaxRip]]
 - [[Setting StaxRip to ignore Chapters automatically]]
 - [[Intel OpenCL drivers could be required for some processors (Xeon, ...) to run some filters (KNLMeansCL, QTGMC, ...)]]
-- [[How to optimize JPSDR for AVX2 supporting CPU: a recommended step for using QTGMC in AviSynth]]
 - [[How to set up a simple multithreaded QTGMC template for AviSynth]]
 - [[VOB (DVD) Processing Tips]]
 - [[x265 apparent performance drop FIX]]
