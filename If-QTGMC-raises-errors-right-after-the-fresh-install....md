@@ -1,4 +1,4 @@
-If you run into these errors when you try to apply `QTGMC` in StaxRip right out of the box,
+If you run into this kind of errors when you try to apply `QTGMC` in StaxRip right out of the box,
 
 ![QTGMC errors](https://user-images.githubusercontent.com/7032941/114224279-438d6600-9947-11eb-8199-0f0781afca79.jpg)
 
