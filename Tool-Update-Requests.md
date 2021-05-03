@@ -16,6 +16,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### Existing
 
+- [FFT3DFilter v2.9](https://github.com/pinterf/fft3dfilter/releases)
 - ~~[HQDN3D 1.0.1](https://github.com/Asd-g/hqdn3d/releases/tag/1.0.1)~~ » v2.5.0
 > ~~Web/Help: https://github.com/Asd-g/hqdn3d~~ » v2.5.0
 - ~~[AnimeIVTC 2.381 2021-03-30 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/AnimeIVTC.avsi)~~ » v2.5.0
