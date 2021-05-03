@@ -9,6 +9,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[NVEnc 5.30](https://github.com/rigaya/NVEnc/releases/tag/5.30)~~ » v2.5.0
 - ~~[VCEEnc 6.10](https://github.com/rigaya/VCEEnc/releases/tag/6.10)~~ » v2.5.0
 - ~~[VapourSynth R53](https://github.com/vapoursynth/vapoursynth/releases/tag/R53)~~ » v2.5.0
+- [chapterEditor 1.28](https://forum.doom9.org/showthread.php?t=169984)
 
 
 ## AviSynth requests
