@@ -34,7 +34,7 @@ But, if you want to select a stream different from the one pre-selected for you,
 
 ### 5 - The remainder of the encoding process is the same as for any other video
 
-- set your video encoder parameters (WARNING: due to a current limitation with vob files in staxrip, copy/mux video won't work correctly. Only encode. So chose your encoder x265, x264, aomenc, NVEnc etc...) 
+- set your video encoder parameters (WARNING: due to a current limitation with vob files in StaxRip, copy/mux video won't work correctly. Only encode will work. So chose your encoder x265, x264, aomenc, NVEnc etc...) 
 - set your audio encoder parameters
 - create job (`Next`)
 - launch job(s)
