@@ -7,7 +7,7 @@ Basically, the syntax is:
 
 This will extract the RPU data from your source `.hevc` stream to a file called `RPU.bin`
 
-Once you get this file, drop the source video in StaxRip, then open x265 encoder options and go to the section `Bistream` where you will find the setting for `Dolby Vision Profile`, and the entry `Dolby Vision RPU` which allows you to browse to the newly extracted file `RPU.bin`, as shown below:
+Once you get this file, drop the source video in StaxRip, then open x265 encoder options and go to the section `Bitstream` where you will find the setting for `Dolby Vision Profile`, and the entry `Dolby Vision RPU` which allows you to browse to the newly extracted file `RPU.bin`, as shown below:
 
 ![Image showing where to set the Dolby Vision dynamic metadata file](https://i.imgur.com/o995bMz.png)
 
