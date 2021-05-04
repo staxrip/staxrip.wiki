@@ -12,7 +12,7 @@ You can get this tool and read its documentation [here](https://github.com/quiet
 Basically, the syntax is:
 - `hdr10plus_parser.exe "path/to/source.hevc" -o metadata.json`
 
-This will extract the dynamic metadata content to the file `metadata.json` file.
+This will extract the dynamic metadata content from your source `.hevc` stream to the file `metadata.json` file.
 
 Once you have that file, you can drop your source video in StaxRip, open the x265 encoder's options, then inside the VUI section, you'll find the entry for `HDR10 Info File`. There you browse to your newly extracted file `metadata.json`.
 
