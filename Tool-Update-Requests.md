@@ -28,6 +28,8 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### New
 
+- [CASm 2021-04-22](https://github.com/staxrip/staxrip/files/6422672/CASm.zip)
+> refer to [this commit](https://github.com/staxrip/staxrip/pull/689/commits/89c2f82981d424a50e20526174f9b0f7c0131abe).
 - [vsTTempSmooth 1.1.3](https://github.com/Asd-g/AviSynth-vsTTempSmooth/releases/tag/1.1.3)
 > refer to [this commit](https://github.com/staxrip/staxrip/pull/689/commits/1e9ffa213c93045c363d098f81db99000d9c08cd) and [this issue thread](https://github.com/staxrip/staxrip/issues/690).
 
