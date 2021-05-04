@@ -11,6 +11,7 @@ Prior to encoding in Staxrip, you need to extract the dynamic metadata file, usi
 You can get this tool and read its documentation [here](https://github.com/quietvoid/hdr10plus_parser).
 Basically, the syntax is:
 - `hdr10plus_parser.exe "path/to/source.hevc" -o metadata.json`
+
 This will extract the dynamic metadata content to the file `metadata.json` file.
 
 Once you have that file, you can drop your source video in StaxRip, open the x265 encoder's options, then inside the VUI section, you'll find the entry for `HDR10 Info File`. There you browse to your `metadata.json` newly extracted file.
