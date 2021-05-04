@@ -8,7 +8,7 @@ You have two solutions in StaxRip:
 ## Using x265
 
 Prior to encoding in Staxrip, you need to extract the dynamic metadata file, using the CLI tool **hdr10plus_parser** by Quietvoid.
-You can get this tool read its documentation [here](https://github.com/quietvoid/hdr10plus_parser).
+You can get this tool and read its documentation [here](https://github.com/quietvoid/hdr10plus_parser).
 Basically, the syntax is:
 `hdr10plus_parser.exe "path/to/source.hevc" -o metadata.json`
 This extracts the dynamic metadata content to the file `metadata.json` file.
