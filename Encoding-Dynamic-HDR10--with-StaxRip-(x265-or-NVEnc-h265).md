@@ -13,7 +13,7 @@ Basically, the syntax is:
 `hdr10plus_parser.exe "path/to/source.hevc" -o metadata.json`
 This extracts the dynamic metadata content to the file `metadata.json` file.
 
-Once you have that file, you can drop your source video in StaxRip, open the x265 encoder's options, then inside the VUI section, you'll find the entry for `HDR10 info file`. There you browse to your `metadata.json` newly extracted file.
+Once you have that file, you can drop your source video in StaxRip, open the x265 encoder's options, then inside the VUI section, you'll find the entry for `HDR10 Info File`. There you browse to your `metadata.json` newly extracted file.
 
 ![Image showing where to locate HDR10+ Info File in StaxRip](https://user-images.githubusercontent.com/17828567/117060820-12c40500-ad2a-11eb-8713-c506a57ad51e.jpg)
 
@@ -25,6 +25,8 @@ NVEnc includes a feature to directly use dynamic metadata from the source, so th
 Very simply, in the NVEnc.H265 VUI section, at the `HDR10 Info File` entry, instead of browsing to any file, type-in the word `copy` as shown below.
 
 ![How to use copy in HDR10 Info File, in the NVENC options](https://user-images.githubusercontent.com/3157518/116915945-89b1ae80-ac01-11eb-86f1-5a72a3be584d.png)
+
+This will indicate to NVEnc to use directly dynamic metadata from the source video stream.
 
 Validate the options, and you're ready to encode.
 
