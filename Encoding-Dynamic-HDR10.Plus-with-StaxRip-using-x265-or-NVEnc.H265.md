@@ -14,7 +14,7 @@ Basically, the syntax is:
 
 This will extract the dynamic metadata content to the file `metadata.json` file.
 
-Once you have that file, you can drop your source video in StaxRip, open the x265 encoder's options, then inside the VUI section, you'll find the entry for `HDR10 Info File`. There you browse to your `metadata.json` newly extracted file.
+Once you have that file, you can drop your source video in StaxRip, open the x265 encoder's options, then inside the VUI section, you'll find the entry for `HDR10 Info File`. There you browse to your newly extracted file `metadata.json`.
 
 ![Image showing where to locate HDR10+ Info File in StaxRip](https://user-images.githubusercontent.com/17828567/117060820-12c40500-ad2a-11eb-8713-c506a57ad51e.jpg)
 
