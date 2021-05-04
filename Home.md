@@ -138,7 +138,7 @@ Guides
 - [How to register DGTonemap & DGHDRtoSDR filters in StaxRip](https://github.com/staxrip/staxrip/wiki/How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip)
 - [[How to tonemap HDR to SDR]]
 - [[Encoding Dynamic HDR10.Plus with StaxRip using x265 or NVEnc.H265]]
-- [[Encoding Dolby Vision with StaxRip using x265]
+- [[Encoding Dolby Vision with StaxRip using x265]]
 - [[Subtitles: how to hardcode them]]
 - [[How to handle .ts and .m2ts files in StaxRip]]
 - [[qsvenc bitrate modes]]
