@@ -5,7 +5,7 @@ Get dovi_tool and its documentation [here](https://github.com/quietvoid/dovi_too
 Basically, the syntax is:
 - `dovi_tool extract-rpu video.hevc`
 
-This will extract the RPU data to a file called `RPU.bin`
+This will extract the RPU data from your source `.hevs` stream to a file called `RPU.bin`
 
 Once you get this file, drop the source video in StaxRip, then open x265 encoder options, go to the section `Bistream`, where you will find the setting for `Dolby Vision Profile`, and the entry `Dolby Vision RPU` which allows you to browse to the newly extracted file `RPU.bin`, as shown below.
 
