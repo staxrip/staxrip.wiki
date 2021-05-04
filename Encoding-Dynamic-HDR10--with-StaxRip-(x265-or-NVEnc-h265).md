@@ -3,7 +3,7 @@ In order to re-encode HDR10+ streams in StaxRip, this dynamic metadata is requir
 You have two solutions in StaxRip:
 
 1. Using x265, requires prior extraction of the dynamic metadata `.json` file
-2. Using NVEnc, can copy directly the dynamic metadata content and requires no prior operation
+2. Using NVEnc, you can copy directly the dynamic metadata content and requires no prior operation
 
 ## Using x265
 
