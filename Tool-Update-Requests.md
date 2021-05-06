@@ -3,7 +3,14 @@ In this Wiki page you can request tool updates or new tools you would like to be
 You can also request new video filter profiles for the filter menu. However, only requests with script code will be accepted.
 
 
-## Update requests for already included tools
+## App requests
+
+### Existing
+
+- [aomenc 3.1.0-176 Patman build](https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools)
+
+
+### New
 
 - Currently none
 
