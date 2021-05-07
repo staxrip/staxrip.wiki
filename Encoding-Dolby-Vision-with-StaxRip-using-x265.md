@@ -13,7 +13,7 @@ Basically, the syntax is:
 dovi_tool extract-rpu video.hevc
 ```
 
-If you want to pipe the source file via ffmpeg, the command line will be like:
+If you want to pipe the source file via `ffmpeg`, the command line will be like:
 
 ```
 ffmpeg.exe -hide_banner -i INPUT -bsf:v hevc_mp4toannexb -c:v copy -f hevc - | dovi_tool extract-rpu -
@@ -21,15 +21,25 @@ ffmpeg.exe -hide_banner -i INPUT -bsf:v hevc_mp4toannexb -c:v copy -f hevc - | d
 
 where `INPUT` needs to be altered according to the source file name.
 
-This will extract the RPU data from your source `hevc` stream to a file called `RPU.bin`
+This will extract the RPU data from your source `hevc` stream to a file called `RPU.bin`.
 
-Once you get this file, drop the source video in StaxRip, then open x265 encoder options and go to the section `Bitstream` where you will find the setting for `Dolby Vision Profile`, and the entry `Dolby Vision RPU` which allows you to browse to the newly extracted file `RPU.bin`, as shown below:
+Once you get this file, drop the source video in StaxRip, then open `x265` encoder options and go to the section `Bitstream` where you will find the setting for `Dolby Vision Profile` and the entry `Dolby Vision RPU` which allows you to browse to the newly extracted file `RPU.bin`, as shown below:
 
-![Image showing where to set the Dolby Vision dynamic metadata file (Profile 5)](https://i.imgur.com/gPknBZq.png)
+▼ Profile 5 `x265` settings example
+![](https://i.imgur.com/gPknBZq.png)
+
+▼ Profile 8.1 `x265` settings example
+![](https://i.imgur.com/a6rb9Gx.png)
 
 Once you have browsed to the file `RPU.bin`, and set the correct value of `Dolby Vision Profile`, validate and begin your encoding.
 
-There's one BIG **_catch_**: you need to _manually_ mux the output `hevc` video stream with audio files using [`tsMuxeR`](https://www.videohelp.com/software/tsMuxeR) (nightly portable). Currently, other muxers like `mkvmerge`, `MP4Box`, or `ffmpeg` do not seem to be able to preserve Dolby Vision info in the video stream.
+★ There's one BIG **_catch_**: you need to _manually_ mux the output `hevc` video stream with audio files using [`tsMuxeR`](https://www.videohelp.com/software/tsMuxeR) (nightly portable). Currently, other muxers like `mkvmerge`, `MP4Box`, or `ffmpeg` do not seem to be able to preserve Dolby Vision info in the video stream.
+
+▼ Muxing Dolby Vision hevc with audio in `tsMuxeR GUI` nightly build
+![](https://i.imgur.com/G1GDGxU.png)
+
+▼ Dolby Vision info preserved in the `ts` file muxed via `tsMuxeR GUI` nightly build
+![](https://i.imgur.com/2lJXMIh.png)
 
 
 ### External Informative Links
