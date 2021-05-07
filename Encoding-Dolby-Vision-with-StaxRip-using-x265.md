@@ -19,3 +19,7 @@ Once you get this file, drop the source video in StaxRip, then open x265 encoder
 ![Image showing where to set the Dolby Vision dynamic metadata file](https://i.imgur.com/o995bMz.png)
 
 Once you have browsed to the file `RPU.bin`, and set the correct value of `Dolby Vision Profile`, validate and begin your encoding.
+
+### External Informative Links
+- https://codecalamity.com/encoding-uhd-4k-hdr10-videos-with-ffmpeg/
+- https://avdisco.com/t/demystifying-dolby-vision-profile-levels-dolby-vision-levels-mel-fel/95
