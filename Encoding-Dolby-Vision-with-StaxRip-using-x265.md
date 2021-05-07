@@ -31,9 +31,6 @@ Once you have browsed to the file `RPU.bin`, and set the correct value of `Dolby
 
 There's one BIG **_catch_**: you need to _manually_ mux the output `hevc` video stream with audio files using [`tsMuxeR`](https://www.videohelp.com/software/tsMuxeR) (nightly portable). Currently, other muxers like `mkvmerge`, `MP4Box`, or `ffmpeg` do not seem to be able to preserve Dolby Vision info in the video stream.
 
-If the stream uses HDR10+ data as well (Profile 8.1), then you can also extract and inject the HDR10+ Info File as explained in this guide:
-[[Encoding Dynamic HDR10plus­ with StaxRip using x265 or NVEnc.H265]] 
-
 
 ### External Informative Links
 - https://codecalamity.com/encoding-uhd-4k-hdr10-videos-with-ffmpeg/
