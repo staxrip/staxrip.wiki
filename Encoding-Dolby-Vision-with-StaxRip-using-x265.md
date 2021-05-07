@@ -1,6 +1,6 @@
 First, Dolby Vision has two major type of profiles. The Single-Layer profiles and the Double-Layer profiles.
 
-The Single-Layer profiles are the most popular, they are used in the profiles 5, 8.1 and 8.2.
+The Single-Layer profiles are: profiles 5, 8.1 and 8.2.
 
 Other profiles are Dual-Layer profiles. They are composed of a _Base-layer_ (UHD), and _Enhancement-Layer_ (FHD).
 We still have poor knowledge of those profiles.
