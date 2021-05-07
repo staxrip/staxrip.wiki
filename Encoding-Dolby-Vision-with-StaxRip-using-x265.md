@@ -1,11 +1,9 @@
 First, Dolby Vision has two major type of profiles. The Single-Layer profiles and the Double-Layer profiles.
 
-The Single-Layer profiles are base on a single video stream, therefore it can make sense to re-encode them (usually to reduce the size).
-The currently known Single Layer profiles are 5, 8.1 and 8.2.
+The Single-Layer profiles are the most popular, they are used in the profiles 5, 8.1 and 8.2.
 
-Other profiles are Dual-Layer profiles where there are two complementary video streams: _Base-layer_ (UHD), and _Enhancement-Layer_ (FHD).
-Re-encoding Dual Layer material makes less sense.
-
+Other profiles are Dual-Layer profiles. They are composed of a _Base-layer_ (UHD), and _Enhancement-Layer_ (FHD).
+We still have poor knowledge of those profiles.
 
 Dolby Vision video streams use dynamic metadata, which you will need to extract from the source video prior to encoding. This data must be extracted to a file known as the RPU file, using dovi_tool by Quietvoid. Get dovi_tool and its documentation [here](https://github.com/quietvoid/dovi_tool).
 
