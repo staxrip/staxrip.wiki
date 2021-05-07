@@ -1,4 +1,11 @@
-Dolby Vision video streams can sometimes use dynamic metadata, which you will need to extract from the source video prior to encoding.
+First, Dolby Vision relies on multiple video streams to display its final content. The Dolby Vision material is not supposed to be re-encoded. It is not a simple format.
+
+The usual configuration is:
+- two video streams (one is the _Base layer_ UHD, and one is the _Enhancement Layer_ FHD): they are BOTH required for playback
+- several audio tracks
+- others
+
+Dolby Vision video streams use dynamic metadata, which you will need to extract from the source video prior to encoding.
 This data must be extracted to a file known as the **RPU** file, using dovi_tool by Quietvoid.
 Get dovi_tool and its documentation [here](https://github.com/quietvoid/dovi_tool).
 
