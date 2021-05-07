@@ -1,26 +1,37 @@
-First, Dolby Vision has two major type of profiles. The Single-Layer profiles and the Double-Layer profiles.
+First, Dolby Vision has two major types of profiles. The Single-Layer profiles and the Double-Layer profiles.
 
 The Single-Layer profiles are: profiles 5, 8.1 and 8.2.
 
-Other profiles are Dual-Layer profiles. They are composed of a _Base-layer_ (UHD), and _Enhancement-Layer_ (FHD).
-We still have poor knowledge of those profiles.
+Other profiles are Dual-Layer profiles. They are composed of a _Base-layer_ (usually UHD), and _Enhancement-Layer_ (FHD).
+We still have poor knowledge about those profiles, though.
 
-Dolby Vision video streams use dynamic metadata, which you will need to extract from the source video prior to encoding. This data must be extracted to a file known as the RPU file, using dovi_tool by Quietvoid. Get dovi_tool and its documentation [here](https://github.com/quietvoid/dovi_tool).
+Dolby Vision video streams use dynamic metadata, a metadata 'stream' that depends on scenes and frames. You need to extract the dynamic metadata embedded in the source video stream prior to encoding. This data must be extracted to a file known as the RPU(Reference Processing Unit) file, using `dovi_tool` by Quietvoid. Get `dovi_tool` and its documentation [here](https://github.com/quietvoid/dovi_tool).
 
 Basically, the syntax is:
 
-    dovi_tool extract-rpu video.hevc
+```
+dovi_tool extract-rpu video.hevc
+```
 
+If you want to pipe the source file via ffmpeg, the command line will be like:
 
-This will extract the RPU data from your source `.hevc` stream to a file called `RPU.bin`
+```
+ffmpeg.exe -hide_banner -i INPUT -bsf:v hevc_mp4toannexb -c:v copy -f hevc - | dovi_tool extract-rpu -
+```
+
+where `INPUT` needs to be altered according to the source file name.
+
+This will extract the RPU data from your source `hevc` stream to a file called `RPU.bin`
 
 Once you get this file, drop the source video in StaxRip, then open x265 encoder options and go to the section `Bitstream` where you will find the setting for `Dolby Vision Profile`, and the entry `Dolby Vision RPU` which allows you to browse to the newly extracted file `RPU.bin`, as shown below:
 
-![Image showing where to set the Dolby Vision dynamic metadata file](https://i.imgur.com/o995bMz.png)
+![Image showing where to set the Dolby Vision dynamic metadata file (Profile 5)](https://i.imgur.com/gPknBZq.png)
 
 Once you have browsed to the file `RPU.bin`, and set the correct value of `Dolby Vision Profile`, validate and begin your encoding.
 
-If the stream uses also HDR10+ data (usually profile 8.1), then you need to also extract and inject the HDR10+ Info File as explained in this guide:
+There's one BIG **_catch_**: you need to _manually_ mux the output `hevc` video stream with audio files using [`tsMuxeR`](https://www.videohelp.com/software/tsMuxeR) (nightly portable). Currently, other muxers like `mkvmerge`, `MP4Box`, or `ffmpeg` do not seem to be able to preserve Dolby Vision info in the video stream.
+
+If the stream uses HDR10+ data as well (Profile 8.1), then you can also extract and inject the HDR10+ Info File as explained in this guide:
 [[Encoding Dynamic HDR10plus­ with StaxRip using x265 or NVEnc.H265]] 
 
 
