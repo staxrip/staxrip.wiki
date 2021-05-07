@@ -1,4 +1,4 @@
-First, Dolby Vision has two major types of profiles. The Single-Layer profiles and the Double-Layer profiles.
+Dolby Vision has two major types of profiles. The Single-Layer profiles and the Double-Layer profiles.
 
 The Single-Layer profiles are: profiles 5, 8.1 and 8.2.
 
@@ -33,7 +33,11 @@ Once you get this file, drop the source video in StaxRip, then open `x265` encod
 
 Once you have browsed to the file `RPU.bin`, and set the correct value of `Dolby Vision Profile`, validate and begin your encoding.
 
-★ There's one BIG **_catch_**: you need to _manually_ mux the output `hevc` video stream with audio files using [`tsMuxeR`](https://www.videohelp.com/software/tsMuxeR) (nightly portable). Currently, other muxers like `mkvmerge`, `MP4Box`, or `ffmpeg` do not seem to be able to preserve Dolby Vision info in the video stream.
+
+★★★★★ There's one BIG **_catch_** ★★★★★
+
+> You need to _manually_ mux the output `hevc` video stream with audio files using [`tsMuxeR`](https://www.videohelp.com/software/tsMuxeR) (nightly portable). Currently, other muxers like `mkvmerge`, `MP4Box`, or `ffmpeg` do not seem to be able to preserve Dolby Vision info in the video stream.
+
 
 ▼ Muxing Dolby Vision hevc with audio in `tsMuxeR GUI` nightly build
 ![](https://i.imgur.com/G1GDGxU.png)
