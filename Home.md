@@ -44,7 +44,7 @@ It's important to understand that x64 and x86 can never be mixed. Everything Sta
 
 - **Windows 7 x64** is the _minimum_ required Windows version.
 - **Windows 10 x64** is _RECOMMENDED_, and **necessary since version 2.5.0 if you are using Vapoursynth**.
-- A Processor with at least AVX2 instruction set for some plugins to function correctly (can be backwards-extended to AVX-only processors with a workaround, see in the Guides section)
+- A Processor with at least **AVX2** instruction set for some plugins to work (can be backwards-extended to **AVX-only** processors with a workaround, see in the Guides section)
 
 
 [.NET Framework](https://www.microsoft.com/net/download/dotnet-framework-runtime) is required in version 4.8.
