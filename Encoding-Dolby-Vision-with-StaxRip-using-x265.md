@@ -54,7 +54,7 @@ or
 
 - _manually_ mux the output `hevc` video stream in the `temp` folder with audio files
 
-using [`tsMuxeR`](https://www.videohelp.com/software/tsMuxeR) (nightly portable), in order to preserve the Dolby Vision info in the video stream mediainfo metadata.
+using [`tsMuxeR`](https://github.com/justdan96/tsMuxer/releases) (nightly portable), in order to preserve the Dolby Vision info in the video stream mediainfo metadata.
 
 Currently, other muxers like `mkvmerge`, `MP4Box`, or `ffmpeg` do not seem to be able to show Dolby Vision info in the video stream mediainfo metadata.
 
