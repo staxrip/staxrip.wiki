@@ -45,22 +45,23 @@ Once you correctly set the path to the file `RPU.bin` and set the correct value 
 
 ★★★★★ BIG **_CATCH_** ★★★★★
 
--  You need to either
+1. You need to either
 
-1. remux the output `mkv` or `mp4` to `ts`
+- _remux_ the output `mkv` or `mp4` to `ts`
 
 or
 
-2. _manually_ mux the output `hevc` video stream with audio files
+- _manually_ mux the output `hevc` video stream in the `temp` folder with audio files
 
 using [`tsMuxeR`](https://www.videohelp.com/software/tsMuxeR) (nightly portable).
 
 Currently, other muxers like `mkvmerge`, `MP4Box`, or `ffmpeg` do not seem to be able to show Dolby Vision info in the video stream mediainfo metadata.
 
-- `MP4Box` shows the Dolby Vision info in the video stream mediainfo metadata _only when the video stream is copied from the source_. It doesn't work for re-encoded video streams.
+
+2. `MP4Box` shows the Dolby Vision info in the video stream mediainfo metadata _only when the video stream is copied from the source_. It doesn't work for re-encoded video streams.
 
 
-▼ Muxing Dolby Vision hevc with audio in `tsMuxeR GUI` nightly build
+▼ Muxing Dolby Vision `hevc` with audio in `tsMuxeR GUI` nightly build
 ![](https://i.imgur.com/G1GDGxU.png)
 
 ▼ Dolby Vision info preserved in the `ts` file muxed via `tsMuxeR GUI` nightly build
