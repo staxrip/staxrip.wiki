@@ -18,4 +18,4 @@ If your CPU supports up to `AVX` only, then replace the original `plugins_JPSDR.
 
 And if your CPU does not support `AVX` at all, take the above steps with a no-`AVX` version, i.e., `Release_W7`.
 
-For a related issue thread, see [this](https://github.com/staxrip/staxrip/issues/654).
+For related issue threads, see [this](https://github.com/staxrip/staxrip/issues/654) or [this](https://github.com/staxrip/staxrip/issues/695).
