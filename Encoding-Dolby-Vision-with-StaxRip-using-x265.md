@@ -43,7 +43,7 @@ Once you correctly set the path to the file `RPU.bin` and set the correct value 
 3. Profile 5 is playable on _only_ Dolby Vision enabled devices. So it cannot be played properly on open source players like mpv, mpc, etc. The tonemapping is really weird if the Dolby Vision dynamic metadata is not properly parsed and applied by the player. This is true even if you force-put HDR10-like metadata (SMPTE 2086) in the video stream by re-encoding or if you [tonemap the Profile 5 source video down to SDR following the standard methods](https://github.com/staxrip/staxrip/wiki/How-to-tonemap-HDR-to-SDR).
 
 
-★★★★★ BIG **_CATCH_** ★★★★★
+### ★★★★★ BIG **_CATCH_** ★★★★★
 
 1. You need to either
 
@@ -53,7 +53,7 @@ or
 
 - _manually_ mux the output `hevc` video stream in the `temp` folder with audio files
 
-using [`tsMuxeR`](https://www.videohelp.com/software/tsMuxeR) (nightly portable).
+using [`tsMuxeR`](https://www.videohelp.com/software/tsMuxeR) (nightly portable), in order to preserve the Dolby Vision info in the video stream mediainfo metadata.
 
 Currently, other muxers like `mkvmerge`, `MP4Box`, or `ffmpeg` do not seem to be able to show Dolby Vision info in the video stream mediainfo metadata.
 
