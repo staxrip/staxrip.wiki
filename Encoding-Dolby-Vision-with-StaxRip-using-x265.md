@@ -1,11 +1,12 @@
-Dolby Vision has two major types of profiles. The Single-Layer profiles and the Double-Layer profiles.
+Dolby Vision has two major types of profiles: single-layer profiles and dual-layer profiles.
 
-The Single-Layer profiles are: profiles 5, 8.1 and 8.2.
+Most popular single-layer profiles are 5(Dolby Vision only), 8.1(HDR10 compatible) and 8.2(SDR compatible).
 
-Other profiles are Dual-Layer profiles. They are composed of a _Base-layer_ (usually UHD), and _Enhancement-Layer_ (FHD).
-We still have poor knowledge about those profiles, though.
+![](https://avdisco.com/uploads/default/original/1X/34572c0b9749856ee22c4a19032f55dc72e2604e.png)
 
-Dolby Vision video streams use dynamic metadata, a metadata 'stream' that depends on scenes and frames. You need to extract the dynamic metadata embedded in the source video stream prior to encoding. This data must be extracted to a file known as the RPU(Reference Processing Unit) file, using `dovi_tool` by Quietvoid. Get `dovi_tool` and its documentation [here](https://github.com/quietvoid/dovi_tool).
+Profile 7 is a typical dual-layer profile that is used in Dolby Vision 4K UHD Blu-ray content. It is composed of a _base layer_ (BL, usually UHD), and an _enhancement layer_ (EL, FHD). Dealing with profile 7 content using open source software is tricky and sometimes challenging. Since `x265` can encode only to profiles 5, 8.1, and 8.2, we will focus on these single-layer profiles.
+
+Dolby Vision video streams use dynamic metadata, a metadata 'stream' that depends on scenes and frames. You need to extract the dynamic metadata embedded in the source video stream prior to encoding. This data can be extracted to a file known as the RPU(Reference Processing Unit) file using `dovi_tool` by Quietvoid. Get `dovi_tool` and its documentation [here](https://github.com/quietvoid/dovi_tool).
 
 Basically, the syntax is:
 
@@ -43,11 +44,11 @@ Once you correctly set the path to the file `RPU.bin` and set the correct value 
 3. Profile 5 is playable on _only_ Dolby Vision enabled devices. So it cannot be played properly on open source players like mpv, mpc, etc. The tonemapping is really weird if the Dolby Vision dynamic metadata is not properly parsed and applied by the player. This is true even if you force-put HDR10-like metadata (SMPTE 2086) in the video stream by re-encoding or if you [tonemap the Profile 5 source video down to SDR following the standard methods](https://github.com/staxrip/staxrip/wiki/How-to-tonemap-HDR-to-SDR).
 
 
-### ★★★★★ BIG **_CATCH_** ★★★★★
+### ★★★ BIG **_CATCH_** ★★★
 
 1. You need to either
 
-- _remux_ the output `mkv` or `mp4` to `ts`
+- _**remux**_ the output `mkv` or `mp4` to `ts`
 
 or
 
