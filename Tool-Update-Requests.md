@@ -8,6 +8,8 @@ You can also request new video filter profiles for the filter menu. However, onl
 ### Existing
 
 - [aomenc 3.1.0-176 Patman build](https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools)
+- [NVEnc 5.31](https://github.com/rigaya/NVEnc/releases/tag/5.31)
+- [QSVEnc 5.01](https://github.com/rigaya/QSVEnc/releases/tag/5.01)
 
 
 ### New
