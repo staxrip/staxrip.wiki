@@ -38,12 +38,16 @@ Once you correctly set the path to the file `RPU.bin` and set the correct value 
 
 1. `LSMASHVideoSource` (20210423 HolyWu) seems to have an issue with opening the Dolby Vision hevc streams (both Profile 5 and Profile 8.1): the frame rate is totally wrong. Therefore, use another source filter like `FFVideoSource`.
 
-2. Profile 5 is playable on _only_ Dolby Vision enabled devices. So it cannot be played properly on open source players like mpv, mpc, etc. The tonemapping is really weird if the Dolby Vision dynamic metadata is not properly parsed and applied by the player. This is true even if you force-put HDR10-like metadata (SMPTE 2086) in the video stream by re-encoding or if you [tonemap the Profile 5 source video down to SDR following the standard methods](https://github.com/staxrip/staxrip/wiki/How-to-tonemap-HDR-to-SDR).
+2. Do _not_ enable _chunk encoding_. Since the dynamic metadata (RPU) is dependent on scenes/frames, splitting only frames by enabling chunk encoding is definitely not going to work well.
+
+3. Profile 5 is playable on _only_ Dolby Vision enabled devices. So it cannot be played properly on open source players like mpv, mpc, etc. The tonemapping is really weird if the Dolby Vision dynamic metadata is not properly parsed and applied by the player. This is true even if you force-put HDR10-like metadata (SMPTE 2086) in the video stream by re-encoding or if you [tonemap the Profile 5 source video down to SDR following the standard methods](https://github.com/staxrip/staxrip/wiki/How-to-tonemap-HDR-to-SDR).
 
 
 ★★★★★ BIG **_CATCH_** ★★★★★
 
 > You need to _manually_ mux the output `hevc` video stream with audio files using [`tsMuxeR`](https://www.videohelp.com/software/tsMuxeR) (nightly portable). Currently, other muxers like `mkvmerge`, `MP4Box`, or `ffmpeg` do not seem to be able to preserve Dolby Vision info in the video stream.
+
+> `MP4Box` preserves the Dolby Vision info in the video stream _only when the video stream is copied from the source_. It doesn't work for re-encoded video streams.
 
 
 ▼ Muxing Dolby Vision hevc with audio in `tsMuxeR GUI` nightly build
