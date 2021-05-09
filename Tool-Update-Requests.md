@@ -7,10 +7,10 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### Existing
 
-- [AVSMeter 3.0.9.0](https://forum.doom9.org/showthread.php?t=174797)
-- [aomenc 3.1.0-176 Patman build](https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools)
-- [NVEnc 5.31](https://github.com/rigaya/NVEnc/releases/tag/5.31)
-- [QSVEnc 5.01](https://github.com/rigaya/QSVEnc/releases/tag/5.01)
+- ~~[AVSMeter 3.0.9.0](https://forum.doom9.org/showthread.php?t=174797)~~ » updated
+- ~~[aomenc 3.1.0-176 Patman build](https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools)~~ » updated
+- ~~[NVEnc 5.31](https://github.com/rigaya/NVEnc/releases/tag/5.31)~~ » updated
+- ~~[QSVEnc 5.01](https://github.com/rigaya/QSVEnc/releases/tag/5.01)~~ » updated
 
 
 ### New
@@ -38,9 +38,9 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### New
 
-- [CASm 2021-04-22](https://github.com/staxrip/staxrip/files/6422672/CASm.zip)
+- ~~[CASm 2021-04-22](https://github.com/staxrip/staxrip/files/6422672/CASm.zip)~~ » Added
 > refer to [this commit](https://github.com/staxrip/staxrip/pull/689/commits/89c2f82981d424a50e20526174f9b0f7c0131abe).
-- [vsTTempSmooth 1.1.3](https://github.com/Asd-g/AviSynth-vsTTempSmooth/releases/tag/1.1.3)
+- ~~[vsTTempSmooth 1.1.3](https://github.com/Asd-g/AviSynth-vsTTempSmooth/releases/tag/1.1.3)~~ » Added
 > refer to [this commit](https://github.com/staxrip/staxrip/pull/689/commits/1e9ffa213c93045c363d098f81db99000d9c08cd) and [this issue thread](https://github.com/staxrip/staxrip/issues/690).
 
 
