@@ -7,6 +7,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### Existing
 
+- [AVSMeter 3.0.9.0](https://forum.doom9.org/showthread.php?t=174797)
 - [aomenc 3.1.0-176 Patman build](https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools)
 - [NVEnc 5.31](https://github.com/rigaya/NVEnc/releases/tag/5.31)
 - [QSVEnc 5.01](https://github.com/rigaya/QSVEnc/releases/tag/5.01)
