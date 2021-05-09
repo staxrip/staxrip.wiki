@@ -43,19 +43,19 @@ Installation
 It's important to understand that x64 and x86 can never be mixed. Everything StaxRip requires and everything it uses is x64. x86 plugins generally don't work in x64 applications.
 
 - **Windows 7 x64** is the _minimum_ required Windows version.
-- **Windows 10 x64** is _RECOMMENDED_, and **necessary since version 2.5.0 if you are using Vapoursynth**.
-- A CPU with at least **AVX2** instruction set for some plugins to work (can be backwards-extended to **AVX-only** processors with a workaround, see in the Guides section, [this page](https://github.com/staxrip/staxrip/wiki/If-QTGMC-raises-errors-right-after-the-fresh-install...)).
+- **Windows 10 x64** is _RECOMMENDED_, and **necessary since version 2.5.0 if you are using VapourSynth**.
+- A CPU supporting at least **AVX2** instruction set for some plugins to work: However, StaxRip can be _manually_ backwards-extended to **non-AVX2** processors with a workaround. See [this page](https://github.com/staxrip/staxrip/wiki/If-QTGMC-raises-errors-right-after-the-fresh-install...) in the Guides section.
 
 
 [.NET Framework](https://www.microsoft.com/net/download/dotnet-framework-runtime) is required in version 4.8.
 
 Another requirement is [Visual C++ 2019 x64](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) with minimum version 14.25.28508.
 
-Staxrip is a _portable_ application, meaning that it has no installer. You only need to extract Staxrip's folder from the downloaded archive, using 7-zip or any archiver compatible with the 7-zip `7z` format. Once the folder is extracted, run the Staxrip.exe file.
+StaxRip is a _portable_ application, meaning that it has no installer. You only need to extract StaxRip's folder from the downloaded archive, using 7-zip or any archiver compatible with the 7-zip `7z` format. Once the folder is extracted, run the StaxRip.exe file.
 
-StaxRip includes _portable_ versions of AviSynth+, VapourSynth, and Python. Therefore Installation of those is not required.
+StaxRip includes _portable_ versions of AviSynth+, VapourSynth, and Python. Therefore, installation of these tools is not required.
 
-Hardware encoding works only on newer hardware and up-to-date drivers.
+Hardware encoding works only on relatively recent hardware and up-to-date drivers.
 
 It's not possible to start StaxRip from a location without full write access.
 
@@ -69,7 +69,7 @@ First setup step is to select a proper scaling value for the User Interface:
 
 Default value is 1, but on FHD displays, some people prefer 1.15 or 1.20.
 
-Also, in this same settings menu, you are able to select a variety of dark themes for StaxRip.
+Also, in this same `Settings` menu, you are able to select a variety of dark themes for StaxRip.
 
 Many other settings are available. However, please do not change any of them unless you are an advanced user.
 
@@ -77,14 +77,15 @@ Many other settings are available. However, please do not change any of them unl
 Support
 -------
 
-For bug reports and feature requests please use the [Issue Tracker](https://github.com/staxrip/staxrip/issues).
+For bug reports and feature requests, please use the [Issue Tracker](https://github.com/staxrip/staxrip/issues).
 
-Before making a bug report, please try the most recent [Release Version](https://github.com/staxrip/staxrip#download) first.
+Before posting a bug report, please try the most recent [Release Version](https://github.com/staxrip/staxrip#download) first.
 
 Usage questions can be asked on the following StaxRip threads.
 
 - [Doom9's Forum](https://forum.doom9.org/showthread.php?t=172068)
 - [VideoHelp Forum](https://forum.videohelp.com/threads/369913-StaxRip-support-thread)
+
 
 #### User Chat
 
@@ -136,7 +137,7 @@ Guides
 
 - [[If QTGMC raises errors right after the fresh install...]]
 - [[How to register DGDecNV(DGSource and DGIndexNV) in StaxRip]]
-- [How to register DGTonemap & DGHDRtoSDR filters in StaxRip](https://github.com/staxrip/staxrip/wiki/How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip)
+- [[How to register DGTonemap & DGHDRtoSDR filters in StaxRip]]
 - [[How to tonemap HDR to SDR]]
 - [[Encoding Dynamic HDR10plus with StaxRip using x265 or NVEnc.H265]]
 - [[Encoding Dolby Vision with StaxRip using x265]]
@@ -174,6 +175,7 @@ Wiki Docs: https://docs.github.com/en/github/building-a-strong-community/documen
 
 Wiki Docs Example: https://github.com/gpac/gpac/wiki
 
+
 ### Todo Website
 
 Building a website with mobile support hosted on [GitHub pages](https://pages.github.com/).
@@ -181,6 +183,7 @@ Building a website with mobile support hosted on [GitHub pages](https://pages.gi
 ### Development
 
 VB.NET and the StaxRip codebase are suitable for learning how to program. VB.NET has an intuitive syntax, it's very similar to C#, only the syntax is different.
+
 
 ### Tool Maintenance and Releases
 
