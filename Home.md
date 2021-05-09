@@ -137,7 +137,7 @@ Guides
 
 - [[If QTGMC raises errors right after the fresh install...]]
 - [[How to register DGDecNV(DGSource and DGIndexNV) in StaxRip]]
-- [[How to register DGTonemap & DGHDRtoSDR filters in StaxRip]]
+- [How to register DGTonemap & DGHDRtoSDR filters in StaxRip](https://github.com/staxrip/staxrip/wiki/How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip)
 - [[How to tonemap HDR to SDR]]
 - [[Encoding Dynamic HDR10plus with StaxRip using x265 or NVEnc.H265]]
 - [[Encoding Dolby Vision with StaxRip using x265]]
