@@ -1,3 +1,5 @@
+Dolby Vision is a _proprietary_ HDR format, and thus only limited information is released to the public. Therefore, you need to be aware that dealing with Dolby Vision format using _open source_ tools can be limited because of its property.
+
 Dolby Vision has two major types of profiles: single-layer profiles and dual-layer profiles.
 
 Most popular single-layer profiles are 5(Dolby Vision only), 8.1(HDR10 compatible) and 8.2(SDR compatible).
