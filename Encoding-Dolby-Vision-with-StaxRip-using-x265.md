@@ -59,7 +59,7 @@ using [`tsMuxeR`](https://github.com/justdan96/tsMuxer/releases) (nightly portab
 Currently, other muxers like `mkvmerge`, `MP4Box`, or `ffmpeg` do not seem to be able to show Dolby Vision info in the video stream mediainfo metadata.
 
 
-2. `MP4Box` shows the Dolby Vision info in the video stream mediainfo metadata _only when the video stream is copied from the source_. It doesn't work for re-encoded video streams. For more detailed explanation on the intricacy of muxing Dolby Vision video streams, see [this post in Doom9's forum](https://forum.doom9.org/showthread.php?p=1942518#post1942518).
+2. `MP4Box` shows the Dolby Vision info in the video stream mediainfo metadata _only when the video stream is copied from the source_. It doesn't work for re-encoded video streams. For more detailed explanation on the intricacies of muxing Dolby Vision video streams, see [this post in Doom9's forum](https://forum.doom9.org/showthread.php?p=1942518#post1942518).
 
 
 ▼ Muxing Dolby Vision `hevc` with audio in `tsMuxeR GUI` nightly build
