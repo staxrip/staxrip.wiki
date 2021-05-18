@@ -27,9 +27,9 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 - ~~[AVSTP 1.0.4](http://avisynth.nl/index.php/AVSTP)~~ » updated
 - ~~[DAA3Mod 3.63](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/daa3MOD.avsi)~~ » updated
-- [Dither AVSI, Dither DLL 1.28.1](https://forum.doom9.org/showpost.php?p=1386559&postcount=3)
-- [FineSharp mod 2020.04.12 HBD](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/FineSharp.avsi)
-- [FrameRateConverter AVSI, FrameRateConverter DLL 1.3](https://github.com/mysteryx93/FrameRateConverter/releases/tag/v1.3)
+- ~~[Dither AVSI, Dither DLL 1.28.1](https://forum.doom9.org/showpost.php?p=1386559&postcount=3)~~ » updated
+- ~~[FineSharp mod 2020.04.12 HBD](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/FineSharp.avsi)~~ » updated
+- ~~[FrameRateConverter AVSI, FrameRateConverter DLL 1.3](https://github.com/mysteryx93/FrameRateConverter/releases/tag/v1.3)~~ » updated
 - [HQDeringmod 1.8](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/HQDeringmod.avsi)
 - [LSFmod 2.192](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/LSFmod.avsi)
 - [MAA2Mod 0.435](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/maa2.avsi)
