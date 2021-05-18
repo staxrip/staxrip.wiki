@@ -12,7 +12,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[NVEnc 5.31](https://github.com/rigaya/NVEnc/releases/tag/5.31)~~ » updated
 - ~~[QSVEnc 5.01](https://github.com/rigaya/QSVEnc/releases/tag/5.01)~~ » updated
 - [QSVEnc 5.02](https://github.com/rigaya/QSVEnc/releases/tag/5.02)
-- [aomenc, ffmpeg, Mp4Box, rav1e, SvtAv1EncApp new builds by Patman](https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools)
+- [aomenc, ffmpeg, Mp4Box, rav1e, SvtAv1EncApp, x264 new builds by Patman](https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools)
 
 
 ### New
