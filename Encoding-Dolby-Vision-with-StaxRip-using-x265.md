@@ -39,7 +39,7 @@ Once you correctly set the path to the file `RPU.bin` and set the correct value 
 
 ### Side notes
 
-1. `LSMASHVideoSource` (20210423 HolyWu) seems to have an issue with opening the Dolby Vision hevc streams (both Profile 5 and Profile 8.1): the frame rate is totally wrong. Therefore, use another source filter like `FFVideoSource`.
+1. `LSMASHVideoSource` (20210423 HolyWu) seems to have an issue with opening the Dolby Vision hevc streams (both Profile 5 and Profile 8.1): the frame rate (or playback duration) is totally wrong. It seems that the problem is due to L-SMASH itself (upstream issue). See [here](https://github.com/HolyWu/L-SMASH-Works/issues/21) for detail. Therefore, use another source filter like `FFVideoSource` or `LWLibavVideoSource`.
 
 2. Do _not_ enable _chunk encoding_. Since the dynamic metadata (RPU) is dependent on scenes/frames, splitting only frames by enabling chunk encoding is definitely not going to work well.
 
