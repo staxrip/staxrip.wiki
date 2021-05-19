@@ -30,12 +30,12 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[Dither AVSI, Dither DLL 1.28.1](https://forum.doom9.org/showpost.php?p=1386559&postcount=3)~~ » updated
 - ~~[FineSharp mod 2020.04.12 HBD](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/FineSharp.avsi)~~ » updated
 - ~~[FrameRateConverter AVSI, FrameRateConverter DLL 1.3](https://github.com/mysteryx93/FrameRateConverter/releases/tag/v1.3)~~ » updated
-- [HQDeringmod 1.8](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/HQDeringmod.avsi)
-- [LSFmod 2.192](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/LSFmod.avsi)
-- [MAA2Mod 0.435](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/maa2.avsi)
+- ~~[HQDeringmod 1.8](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/HQDeringmod.avsi)~~ » updated
+- ~~[LSFmod 2.192](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/LSFmod.avsi)~~ » updated
+- ~~[MAA2Mod 0.435](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/maa2.avsi)~~ » updated
     > need to rename the script to `maa2mod.avsi`
-- [mClean 3.2 Jmod 4](https://forum.doom9.org/showthread.php?p=1942879#post1942879)
-- [ResizeX 1.0.1 mod 9.39](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/ResizeX.avsi)
+- ~~[mClean 3.2 Jmod 4](https://forum.doom9.org/showthread.php?p=1942879#post1942879)~~ » updated
+- ~~[ResizeX 1.0.1 mod 9.39](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/ResizeX.avsi)~~ » updated
 - [TTempSmooth 0.9.4 (x64)](http://avisynth.nl/index.php/TTempSmooth)
     > refer to [this commit](https://github.com/staxrip/staxrip/pull/689/commits/9105a0d4b3409300fbd221644762e00bc93c6a7d) and [this issue thread](https://github.com/staxrip/staxrip/issues/690).
 
