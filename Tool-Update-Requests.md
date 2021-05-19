@@ -36,7 +36,7 @@ You can also request new video filter profiles for the filter menu. However, onl
     > need to rename the script to `maa2mod.avsi`
 - ~~[mClean 3.2 Jmod 4](https://forum.doom9.org/showthread.php?p=1942879#post1942879)~~ » updated
 - ~~[ResizeX 1.0.1 mod 9.39](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/ResizeX.avsi)~~ » updated
-- [TTempSmooth 0.9.4 (x64)](http://avisynth.nl/index.php/TTempSmooth)
+- ~~[TTempSmooth 0.9.4 (x64)](http://avisynth.nl/index.php/TTempSmooth)~~ » updated
     > refer to [this commit](https://github.com/staxrip/staxrip/pull/689/commits/9105a0d4b3409300fbd221644762e00bc93c6a7d) and [this issue thread](https://github.com/staxrip/staxrip/issues/690).
 
 
