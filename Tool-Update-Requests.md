@@ -11,7 +11,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[NVEnc 5.32](https://github.com/rigaya/NVEnc/releases/tag/5.32)~~ » updated
 - ~~[QSVEnc 5.02](https://github.com/rigaya/QSVEnc/releases/tag/5.02)~~ » updated
 - ~~[aomenc, ffmpeg, Mp4Box, rav1e, SvtAv1EncApp, x264 new builds by Patman](https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools)~~ » updated
-- [Subtitle Edit 3.6.1](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.1)
+- ~~[Subtitle Edit 3.6.1](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.1)~~ » updated
 
 
 ### New
