@@ -17,7 +17,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### Existing
 
-- [FFT3DFilter v2.9](https://github.com/pinterf/fft3dfilter/releases)
+- ~~[FFT3DFilter v2.9](https://github.com/pinterf/fft3dfilter/releases)~~ » updated
 
 
 ### New
