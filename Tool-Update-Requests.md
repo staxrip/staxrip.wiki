@@ -23,6 +23,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### Existing
 
+- [FFT3DFilter v2.9](https://github.com/pinterf/fft3dfilter/releases)
 - ~~[AVSTP 1.0.4](http://avisynth.nl/index.php/AVSTP)~~ » updated
 - ~~[DAA3Mod 3.63](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/daa3MOD.avsi)~~ » updated
 - ~~[Dither AVSI, Dither DLL 1.28.1](https://forum.doom9.org/showpost.php?p=1386559&postcount=3)~~ » updated
