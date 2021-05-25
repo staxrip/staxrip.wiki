@@ -1,4 +1,4 @@
-StaxRip employs _mod_ versions of some tools in order to meet the need for advanced features such as Unicode(UTF-8)/long file path support, additional option for external script `dll` files, etc.
+StaxRip employs _mod_ versions of some tools in order to meet the need for advanced features such as Unicode(UTF-8)/long file path support, additional option for external frameserver `dll` files, etc.
 
 In this course, some of the mod tools are released as compressed by the open source exe compression tool [UPX](https://upx.github.io/) in order to save drive space drastically, and this may result in _false_ virus detection warnings with some anti-virus software engines.
 
