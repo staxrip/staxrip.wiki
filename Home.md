@@ -135,6 +135,7 @@ Frequently Asked Questions
 Guides
 ------
 
+- [[How to use VapourSynth on Windows 7 in StaxRip 2.5.0 and later]]
 - [[If QTGMC raises errors right after the fresh install...]]
 - [[How to register DGDecNV(DGSource and DGIndexNV) in StaxRip]]
 - [How to register DGTonemap & DGHDRtoSDR filters in StaxRip](https://github.com/staxrip/staxrip/wiki/How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip)
