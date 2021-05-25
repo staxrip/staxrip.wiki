@@ -135,6 +135,7 @@ Frequently Asked Questions
 Guides
 ------
 
+- [[About False Virus Detection Warnings]]
 - [[How to use VapourSynth on Windows 7 in StaxRip 2.5.0 and later]]
 - [[If QTGMC raises errors right after the fresh install...]]
 - [[How to register DGDecNV(DGSource and DGIndexNV) in StaxRip]]
