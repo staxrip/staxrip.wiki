@@ -22,6 +22,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 ### Existing
 
 - ~~[FFT3DFilter v2.9](https://github.com/pinterf/fft3dfilter/releases)~~ » updated
+- [RgTools 1.2](https://github.com/pinterf/RgTools/releases/tag/1.2)
 
 
 ### New
