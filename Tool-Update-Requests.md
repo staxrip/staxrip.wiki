@@ -8,8 +8,9 @@ You can also request new video filter profiles for the filter menu. However, onl
 ### Existing
 
 - ~~[MKVToolNix 57.0.0](https://www.fosshub.com/MKVToolNix.html)~~ » updated
+- [mpv.net 5.4.9.0](https://github.com/stax76/mpv.net/releases/tag/5.4.9.0)
 - [NVEnc 5.33](https://github.com/rigaya/NVEnc/releases/tag/5.33)
-- [QSVEnc 5.03](https://github.com/rigaya/QSVEnc/releases/tag/5.03)
+- [QSVEnc 5.04](https://github.com/rigaya/QSVEnc/releases/tag/5.04)
 
 
 ### New
