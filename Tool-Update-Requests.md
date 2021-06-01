@@ -43,7 +43,6 @@ You can also request new video filter profiles for the filter menu. However, onl
 ### New
 
 - [AddGrain r8](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-AddGrain/releases/tag/r8)
-    > See [this related commit](https://github.com/staxrip/staxrip/pull/722/commits/90d9851a2ed6483ab879639d025e85aaf9064cb7).
 
 
 ## Dual plug-in requests
