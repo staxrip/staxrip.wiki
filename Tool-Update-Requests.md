@@ -30,7 +30,10 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### New
 
-- Currently none
+- [Bwdif 1.2.1](https://github.com/Asd-g/AviSynth-BWDIF/releases/tag/1.2.1)
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/4a67af997ed578a9840d82ab1ca9e93573898e8b).
+- [FillBorders 1.2.1](https://github.com/Asd-g/AviSynth-FillBorders/releases/tag/1.2.1)
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/1bd80d6efb4279df82783c4c371f361ceee58701).
 
 
 ## VapourSynth requests
@@ -43,6 +46,9 @@ You can also request new video filter profiles for the filter menu. However, onl
 ### New
 
 - [AddGrain r8](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-AddGrain/releases/tag/r8)
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/90d9851a2ed6483ab879639d025e85aaf9064cb7).
+- [FillBorders v2](https://github.com/dubhater/vapoursynth-fillborders/releases/tag/v2)
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/1bd80d6efb4279df82783c4c371f361ceee58701).
 
 
 ## Dual plug-in requests
