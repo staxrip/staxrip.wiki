@@ -35,6 +35,11 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/4a67af997ed578a9840d82ab1ca9e93573898e8b).
 - [FillBorders 1.2.1](https://github.com/Asd-g/AviSynth-FillBorders/releases/tag/1.2.1)
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/1bd80d6efb4279df82783c4c371f361ceee58701).
+- [DeRainbow 2014-02-23](http://avisynth.nl/images/DeRainbow.avsi)
+    > Put in the `Plugins\AVS\Scripts` folder
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/cacff778da7fe8e9724aa859a7c732a4ce60c759).
+- [DotKill 1.0.0](https://github.com/Asd-g/AviSynth-DotKill/releases/tag/1.0.0)
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/bfa5155fba731ce74413b7d5a7597058bf67b1d3).
 
 
 ## VapourSynth requests
@@ -50,6 +55,8 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/90d9851a2ed6483ab879639d025e85aaf9064cb7).
 - [FillBorders v2](https://github.com/dubhater/vapoursynth-fillborders/releases/tag/v2)
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/1bd80d6efb4279df82783c4c371f361ceee58701).
+- [DotKill R2](https://github.com/myrsloik/DotKill/releases/tag/R2)
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/bfa5155fba731ce74413b7d5a7597058bf67b1d3).
 
 
 ## Dual plug-in requests
