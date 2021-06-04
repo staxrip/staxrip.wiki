@@ -7,6 +7,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### Existing
 
+- [chapterEditor 1.29](https://forum.doom9.org/showthread.php?t=169984)
 - ~~[MKVToolNix 57.0.0](https://www.fosshub.com/MKVToolNix.html)~~ » updated
 - [mpv.net 5.4.9.0](https://github.com/stax76/mpv.net/releases/tag/5.4.9.0)
 - ~~[NVEnc 5.33](https://github.com/rigaya/NVEnc/releases/tag/5.33)~~ » updated
