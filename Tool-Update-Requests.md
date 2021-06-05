@@ -42,6 +42,8 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/bfa5155fba731ce74413b7d5a7597058bf67b1d3).
 - [FillBorders 1.2.1](https://github.com/Asd-g/AviSynth-FillBorders/releases/tag/1.2.1)
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/1bd80d6efb4279df82783c4c371f361ceee58701).
+- [TimecodeFPS 1.1.1](https://github.com/Asd-g/TimecodeFPS/releases/tag/1.1.1)
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/097dbe2b71a43e05b5b67f8ee7d607577cb40c6a).
 - [vsCnr2 1.0.0](https://github.com/Asd-g/AviSynth-vsCnr2/releases/tag/1.0.0)
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/59fe3dea755ba6197f6b353f78b01a6699354274).
 
