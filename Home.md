@@ -43,7 +43,7 @@ Installation
 It's important to understand that x64 and x86 can never be mixed. Everything StaxRip requires and everything it uses is x64. x86 plugins generally don't work in x64 applications.
 
 - **Windows 7 x64** is the _minimum_ required Windows version.
-- **Windows 10 x64** is _RECOMMENDED_, and **necessary since version 2.5.0 if you are using VapourSynth**.
+- **Windows 10 x64** is _RECOMMENDED_, and **necessary since version 2.5.0 if you want to use VapourSynth**. Still, you can use VapourSynth R52 with Python 3.8.x in StaxRip on Windows 7 if you _manually install_ them following [these instructions](https://github.com/staxrip/staxrip/wiki/How-to-use-VapourSynth-on-Windows-7-in-StaxRip-2.5.0-and-later). But user discretion is required in that case.
 - A CPU supporting at least **AVX2** instruction set for some plugins to work: However, StaxRip can be _manually_ backwards-extended to **non-AVX2** processors with a workaround. See [this page](https://github.com/staxrip/staxrip/wiki/If-QTGMC-raises-errors-right-after-the-fresh-install...) in the Guides section.
 
 
@@ -73,6 +73,8 @@ Also, in this same `Settings` menu, you are able to select a variety of dark the
 
 Many other settings are available. However, please do not change any of them unless you are an advanced user.
 
+Last but not least, don't forget to make sure that your Windows supports long file path: paths that are longer than 260 characters. See [this document](https://github.com/staxrip/staxrip/wiki/Windows-10-long-path-support) for more detail.
+
 
 Support
 -------
@@ -89,7 +91,7 @@ Usage questions can be asked on the following StaxRip threads.
 
 #### User Chat
 
-https://discord.gg/rRn7vGU
+- [StaxRip Discord Server](https://discord.gg/uz8pVR79Bd)
 
 
 Usage
@@ -181,6 +183,7 @@ Wiki Docs Example: https://github.com/gpac/gpac/wiki
 ### Todo Website
 
 Building a website with mobile support hosted on [GitHub pages](https://pages.github.com/).
+
 
 ### Development
 
