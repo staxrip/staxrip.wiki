@@ -37,11 +37,9 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 - AnimeIVTC dependencies
     - [GRunT 1.0.2](https://github.com/pinterf/GRunT/releases/tag/v1.0.2)
-        > See [this commit]().
     - [ReduceFlicker 0.1.1](https://github.com/Asd-g/ReduceFlicker/releases/tag/0.1.1)
-        > See [this commit]().
     - [Srestore v2.797](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Srestore.avsi)
-        > See [this commit]().
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/d029174869a01167c72541b340445e827e934eb0).
 - [Bwdif 1.2.1](https://github.com/Asd-g/AviSynth-BWDIF/releases/tag/1.2.1)
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/4a67af997ed578a9840d82ab1ca9e93573898e8b).
 - [DeRainbow 2014-02-23](http://avisynth.nl/images/DeRainbow.avsi)
