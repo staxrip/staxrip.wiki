@@ -63,6 +63,8 @@ You can also request new video filter profiles for the filter menu. However, onl
 ### Existing
 
 - [Bwdif r3](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Bwdif/releases/tag/r3)
+- Change (incorrectly named) folder name in `<StaxRip>\Apps\Plugins\VS\`
+    > From `VRFtoCRF` to `VFRtoCFR`
 
 
 ### New
