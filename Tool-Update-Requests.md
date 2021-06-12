@@ -12,6 +12,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - [mpv.net 5.4.9.0](https://github.com/stax76/mpv.net/releases/tag/5.4.9.0)
 - ~~[NVEnc 5.33](https://github.com/rigaya/NVEnc/releases/tag/5.33)~~ » updated
 - ~~[QSVEnc 5.04](https://github.com/rigaya/QSVEnc/releases/tag/5.04)~~ » updated
+- [QSVEnc 5.05](https://github.com/rigaya/QSVEnc/releases/tag/5.05)
 - `aomenc`, `Mp4Box`, `rav1e`, `SvtAv1EncApp` from [Patman's archive](https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools)
 
 
