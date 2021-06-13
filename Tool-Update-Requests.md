@@ -43,8 +43,12 @@ You can also request new video filter profiles for the filter menu. However, onl
     - [ReduceFlicker 0.1.1](https://github.com/Asd-g/ReduceFlicker/releases/tag/0.1.1)
     - [Srestore v2.797](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Srestore.avsi)
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/d029174869a01167c72541b340445e827e934eb0).
+- [Bifrost 2.1.0](https://github.com/Asd-g/AviSynth-bifrost/releases/tag/2.1.0)
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/b7228092a818687b3b40d411431a14856154de3a).
 - [Bwdif 1.2.1](https://github.com/Asd-g/AviSynth-BWDIF/releases/tag/1.2.1)
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/4a67af997ed578a9840d82ab1ca9e93573898e8b).
+- [Checkmate 0.9](https://github.com/tp7/checkmate/releases)
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/b7228092a818687b3b40d411431a14856154de3a).
 - [DeRainbow 2014-02-23](http://avisynth.nl/images/DeRainbow.avsi)
     > Put in the `Plugins\AVS\Scripts` folder.
 
@@ -74,6 +78,8 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 - [AddGrain r8](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-AddGrain/releases/tag/r8)
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/90d9851a2ed6483ab879639d025e85aaf9064cb7).
+- [Bifrost v2.2](https://github.com/dubhater/vapoursynth-bifrost/releases/tag/v2.2)
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/b7228092a818687b3b40d411431a14856154de3a).
 - [DotKill R2](https://github.com/myrsloik/DotKill/releases/tag/R2)
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/bfa5155fba731ce74413b7d5a7597058bf67b1d3).
 - [FillBorders v2](https://github.com/dubhater/vapoursynth-fillborders/releases/tag/v2)
