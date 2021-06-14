@@ -49,7 +49,7 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/b7228092a818687b3b40d411431a14856154de3a).
 - [Bwdif 1.2.1](https://github.com/Asd-g/AviSynth-BWDIF/releases/tag/1.2.1)
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/4a67af997ed578a9840d82ab1ca9e93573898e8b).
-- [ChubbyRain2 mod by Asd-g](https://forum.doom9.org/showthread.php?p=1945063#post1945063)
+- [ChubbyRain2 mod 2021-06-14](https://forum.doom9.org/showthread.php?p=1945063#post1945063)
     > Name it `ChubbyRain2.avsi` and put it in the `Plugins\AVS\Scripts` folder.
 
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/ace9d42fe4f499483ad59ba6f7853dc95e31b8ce).
