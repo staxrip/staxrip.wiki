@@ -52,7 +52,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - [ChubbyRain2 mod by Asd-g](https://github.com/Asd-g/AviSynthPlus-Scripts/blob/master/ChubbyRain2_.avsi)
     > Rename it `ChubbyRain2.avsi` and put it in the `Plugins\AVS\Scripts` folder.
 
-    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/1f8723932824bea5494a5fce2db4b18e73710ad6).
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/7792e573c81a9cbc77ab645eb2353088e01f798b).
 - [DeRainbow 2014-02-23](http://avisynth.nl/images/DeRainbow.avsi)
     > Put in the `Plugins\AVS\Scripts` folder.
 
