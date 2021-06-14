@@ -53,6 +53,8 @@ You can also request new video filter profiles for the filter menu. However, onl
     > Rename it `ChubbyRain2.avsi` and put it in the `Plugins\AVS\Scripts` folder.
 
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/7792e573c81a9cbc77ab645eb2353088e01f798b).
+- [DeFlicker v0.6](https://github.com/pinterf/Deflicker/releases/tag/v0.6)
+    > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/0ad54b2ff86afba735dbbbe97fa05d7bde210c61).
 - [DeRainbow 2014-02-23](http://avisynth.nl/images/DeRainbow.avsi)
     > Put in the `Plugins\AVS\Scripts` folder.
 
