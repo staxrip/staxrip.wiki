@@ -35,7 +35,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - [TEMmod 0.2.2](https://github.com/Asd-g/TEMmod/releases/tag/0.2.2)
 - [TemporalDegrain2 2.3.1](http://forum.doom9.net/attachment.php?attachmentid=17668&d=1612704075)
     > Rename the script to `TemporalDegrain2.avsi`.
-- [QTGMC 3.380s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi)
+- [QTGMC 3.382s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi)
 - [Zs_RF_Shared 1.153](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
 
 
