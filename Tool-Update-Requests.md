@@ -28,7 +28,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[FFT3DFilter v2.9](https://github.com/pinterf/fft3dfilter/releases)~~ » updated
 - [MvTools2 2.7.45](https://github.com/pinterf/mvtools/releases)
     > `mvtools2` only, depans are unchanged.
-- [RgTools 1.2](https://github.com/pinterf/RgTools/releases/tag/1.2)
+- ~~[RgTools 1.2](https://github.com/pinterf/RgTools/releases/tag/1.2)~~ » updated
 - [TEMmod 0.2.2](https://github.com/Asd-g/TEMmod/releases/tag/0.2.2)
 - [TemporalDegrain2 2.3.1](http://forum.doom9.net/attachment.php?attachmentid=17668&d=1612704075)
     > Rename the script to `TemporalDegrain2.avsi`.
@@ -45,7 +45,7 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/d029174869a01167c72541b340445e827e934eb0).
 - [Bifrost 2.1.0](https://github.com/Asd-g/AviSynth-bifrost/releases/tag/2.1.0)
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/b7228092a818687b3b40d411431a14856154de3a).
-- [Bwdif 1.2.1](https://github.com/Asd-g/AviSynth-BWDIF/releases/tag/1.2.1)
+- ~~[Bwdif 1.2.1](https://github.com/Asd-g/AviSynth-BWDIF/releases/tag/1.2.1)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/4a67af997ed578a9840d82ab1ca9e93573898e8b).
 - [ChubbyRain2 mod 2021-06-14](https://forum.doom9.org/showthread.php?p=1945063#post1945063)
     > Name it `ChubbyRain2.avsi` and put it in the `Plugins\AVS\Scripts` folder.
@@ -73,7 +73,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### Existing
 
-- [Bwdif r3](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Bwdif/releases/tag/r3)
+- ~~[Bwdif r3](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Bwdif/releases/tag/r3)~~ » updated
 - Change (incorrectly named) folder name in `<StaxRip>\Apps\Plugins\VS\` and update its version info to `1.0`
     > From `VRFtoCRF` to `VFRtoCFR`
 
@@ -98,7 +98,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[f3kdb Neo r7 (Avisynth+ plugins pack r58)](https://gitlab.com/uvz/AviSynthPlus-Plugins-Scripts/-/blob/master/plugins64+/neo_f3kdb.dll)~~ » updated
     > Rename `neo_f3kdb.dll` (underscore) to `neo-f3kdb.dll` (dash).
 - [f3kdb Neo r7](https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/tag/r7)
-- [VSFilterMod 5.2.5](https://github.com/sorayuki/VSFilterMod/releases/tag/r5.2.5)
+- ~~[VSFilterMod 5.2.5](https://github.com/sorayuki/VSFilterMod/releases/tag/r5.2.5)~~ » updated
 
 
 ### New
