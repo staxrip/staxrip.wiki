@@ -97,6 +97,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[flash3kyuu_deband 2.0.0-1 (Avisynth+ plugins pack r14)](https://gitlab.com/uvz/AviSynthPlus-Plugins-Scripts/-/blob/master/plugins64+/flash3kyuu_deband.dll)~~ » updated
 - ~~[f3kdb Neo r7 (Avisynth+ plugins pack r58)](https://gitlab.com/uvz/AviSynthPlus-Plugins-Scripts/-/blob/master/plugins64+/neo_f3kdb.dll)~~ » updated
     > Rename `neo_f3kdb.dll` (underscore) to `neo-f3kdb.dll` (dash).
+- [f3kdb Neo r7](https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/tag/r7)
 - [VSFilterMod 5.2.5](https://github.com/sorayuki/VSFilterMod/releases/tag/r5.2.5)
 
 
