@@ -39,33 +39,33 @@ You can also request new video filter profiles for the filter menu. However, onl
 ### New
 
 - AnimeIVTC dependencies
-    - [GRunT 1.0.2](https://github.com/pinterf/GRunT/releases/tag/v1.0.2)
-    - [ReduceFlicker 0.1.1](https://github.com/Asd-g/ReduceFlicker/releases/tag/0.1.1)
-    - [Srestore v2.797](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Srestore.avsi)
+    - ~~[GRunT 1.0.2](https://github.com/pinterf/GRunT/releases/tag/v1.0.2)~~ » updated
+    - ~~[ReduceFlicker 0.1.1](https://github.com/Asd-g/ReduceFlicker/releases/tag/0.1.1)~~ » updated
+    - ~~[Srestore v2.797](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Srestore.avsi)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/d029174869a01167c72541b340445e827e934eb0).
 - ~~[Bifrost 2.1.0](https://github.com/Asd-g/AviSynth-bifrost/releases/tag/2.1.0)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/b7228092a818687b3b40d411431a14856154de3a).
 - ~~[Bwdif 1.2.1](https://github.com/Asd-g/AviSynth-BWDIF/releases/tag/1.2.1)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/4a67af997ed578a9840d82ab1ca9e93573898e8b).
-- [ChubbyRain2 mod 2021-06-14](https://forum.doom9.org/showthread.php?p=1945063#post1945063)
+- ~~[ChubbyRain2 mod 2021-06-14](https://forum.doom9.org/showthread.php?p=1945063#post1945063)~~ » updated
     > Name it `ChubbyRain2.avsi` and put it in the `Plugins\AVS\Scripts` folder.
 
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/ace9d42fe4f499483ad59ba6f7853dc95e31b8ce).
-- [DeFlicker v0.6](https://github.com/pinterf/Deflicker/releases/tag/v0.6)
+- ~~[DeFlicker v0.6](https://github.com/pinterf/Deflicker/releases/tag/v0.6)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/0ad54b2ff86afba735dbbbe97fa05d7bde210c61).
-- [DeRainbow 2014-02-23](http://avisynth.nl/images/DeRainbow.avsi)
+- ~~[DeRainbow 2014-02-23](http://avisynth.nl/images/DeRainbow.avsi)~~ » updated
     > Put in the `Plugins\AVS\Scripts` folder.
 
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/cacff778da7fe8e9724aa859a7c732a4ce60c759).
-- [DotKill 1.0.0](https://github.com/Asd-g/AviSynth-DotKill/releases/tag/1.0.0)
+- ~~[DotKill 1.0.0](https://github.com/Asd-g/AviSynth-DotKill/releases/tag/1.0.0)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/bfa5155fba731ce74413b7d5a7597058bf67b1d3).
-- [FillBorders 1.3.0](https://github.com/Asd-g/AviSynth-FillBorders/releases/tag/1.3.0)
+- ~~[FillBorders 1.3.0](https://github.com/Asd-g/AviSynth-FillBorders/releases/tag/1.3.0)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/1bd80d6efb4279df82783c4c371f361ceee58701) and [this commit](https://github.com/staxrip/staxrip/pull/725/commits/9ec513b345233078ab3dfbc0b1e7dd017f2b5d0c).
-- [TimecodeFPS 1.1.1](https://github.com/Asd-g/TimecodeFPS/releases/tag/1.1.1)
+- ~~[TimecodeFPS 1.1.1](https://github.com/Asd-g/TimecodeFPS/releases/tag/1.1.1)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/097dbe2b71a43e05b5b67f8ee7d607577cb40c6a).
-- [VfrToCfr 1.1.1](https://github.com/jojje/VfrToCfr-the-other-one/releases/tag/1.1.1)
+- ~~[VfrToCfr 1.1.1](https://github.com/jojje/VfrToCfr-the-other-one/releases/tag/1.1.1)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/011ceea27a1a30ecf448c47f1192b84ee4a00887).
-- [vsCnr2 1.0.0](https://github.com/Asd-g/AviSynth-vsCnr2/releases/tag/1.0.0)
+- ~~[vsCnr2 1.0.0](https://github.com/Asd-g/AviSynth-vsCnr2/releases/tag/1.0.0)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/59fe3dea755ba6197f6b353f78b01a6699354274).
 
 
