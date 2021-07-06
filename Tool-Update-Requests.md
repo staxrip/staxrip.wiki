@@ -12,7 +12,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[mpv.net 5.4.9.0](https://github.com/stax76/mpv.net/releases/tag/5.4.9.0)~~ » updated
 - ~~[NVEnc 5.34](https://github.com/rigaya/NVEnc/releases/tag/5.34)~~ » updated
 - ~~[QSVEnc 5.05](https://github.com/rigaya/QSVEnc/releases/tag/5.05)~~ » updated
-- `aomenc`, `Mp4Box`, `rav1e`, `SvtAv1EncApp` from [Patman's archive](https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools)
+- ~~`aomenc`, `Mp4Box`, `rav1e`, `SvtAv1EncApp` from [Patman's archive](https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools)~~ » updated
 
 
 ### New
@@ -24,16 +24,16 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### Existing
 
-- [AvsResize r6 StvG](https://forum.doom9.org/showthread.php?p=1943908#post1943908)
+- ~~[AvsResize r6 StvG](https://forum.doom9.org/showthread.php?p=1943908#post1943908)~~ » updated
 - ~~[FFT3DFilter v2.9](https://github.com/pinterf/fft3dfilter/releases)~~ » updated
-- [MvTools2 2.7.45](https://github.com/pinterf/mvtools/releases)
+- ~~[MvTools2 2.7.45](https://github.com/pinterf/mvtools/releases)~~ » updated
     > `mvtools2` only, depans are unchanged.
 - ~~[RgTools 1.2](https://github.com/pinterf/RgTools/releases/tag/1.2)~~ » updated
-- [TEMmod 0.2.2](https://github.com/Asd-g/TEMmod/releases/tag/0.2.2)
-- [TemporalDegrain2 2.3.1](http://forum.doom9.net/attachment.php?attachmentid=17668&d=1612704075)
+- ~~[TEMmod 0.2.2](https://github.com/Asd-g/TEMmod/releases/tag/0.2.2)~~ » updated
+- ~~[TemporalDegrain2 2.3.1](http://forum.doom9.net/attachment.php?attachmentid=17668&d=1612704075)~~ » updated
     > Rename the script to `TemporalDegrain2.avsi`.
-- [QTGMC 3.382s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi)
-- [Zs_RF_Shared 1.153](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
+- ~~[QTGMC 3.382s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi)~~ » updated
+- ~~[Zs_RF_Shared 1.153](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)~~ » updated
 
 
 ### New
