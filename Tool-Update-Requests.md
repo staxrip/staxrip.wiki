@@ -34,6 +34,7 @@ You can also request new video filter profiles for the filter menu. However, onl
     > Rename the script to `TemporalDegrain2.avsi`.
 - ~~[QTGMC 3.382s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi)~~ » updated
 - ~~[Zs_RF_Shared 1.153](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)~~ » updated
+- [Zs_RF_Shared 1.154](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
 
 
 ### New
