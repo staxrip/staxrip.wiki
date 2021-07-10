@@ -24,7 +24,6 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### Existing
 
-- ~~[AvsResize r6 StvG](https://forum.doom9.org/showthread.php?p=1943908#post1943908)~~ » updated
 - [AvsResize r9 StvG](https://forum.doom9.org/showthread.php?p=1946523#post1946523)
 - ~~[FFT3DFilter v2.9](https://github.com/pinterf/fft3dfilter/releases)~~ » updated
 - ~~[MvTools2 2.7.45](https://github.com/pinterf/mvtools/releases)~~ » updated
@@ -34,7 +33,6 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[TemporalDegrain2 2.3.1](http://forum.doom9.net/attachment.php?attachmentid=17668&d=1612704075)~~ » updated
     > Rename the script to `TemporalDegrain2.avsi`.
 - ~~[QTGMC 3.382s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi)~~ » updated
-- ~~[Zs_RF_Shared 1.153](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)~~ » updated
 - ~~[Zs_RF_Shared 1.154](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)~~ » updated
 
 
@@ -97,8 +95,6 @@ You can also request new video filter profiles for the filter menu. However, onl
 ### Existing
 
 - ~~[flash3kyuu_deband 2.0.0-1 (Avisynth+ plugins pack r14)](https://gitlab.com/uvz/AviSynthPlus-Plugins-Scripts/-/blob/master/plugins64+/flash3kyuu_deband.dll)~~ » updated
-- ~~[f3kdb Neo r7 (Avisynth+ plugins pack r58)](https://gitlab.com/uvz/AviSynthPlus-Plugins-Scripts/-/blob/master/plugins64+/neo_f3kdb.dll)~~ » updated
-    > Rename `neo_f3kdb.dll` (underscore) to `neo-f3kdb.dll` (dash).
 - ~~[f3kdb Neo r7](https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/tag/r7)~~ » updated
 - ~~[VSFilterMod 5.2.5](https://github.com/sorayuki/VSFilterMod/releases/tag/r5.2.5)~~ » updated
 
