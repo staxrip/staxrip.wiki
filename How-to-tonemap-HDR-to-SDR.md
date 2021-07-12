@@ -41,7 +41,7 @@ z_ConvertFormat(pixel_type="RGBPS", colorspace_op="2020ncl:st2084:2020:l=>rgb:li
 
 (If the source video is HLG10, then choose `std-b67`(=hlg) instead of `st2084`(=pq) for transfer function.)
 
-- Tonemap via `DGHable`
+- Tonemap via `DGHable` (or `DGReinhard`)
 
 ```
 LoadPlugin("%settings_dir%Plugins\AviSynth\DGToneMap\DGTonemap.dll")
@@ -89,6 +89,8 @@ Select a proper transfer function (`pq` or `hlg`) and a level of brightness base
 > FYI, pq(Perceptual Quantizer)=st2084=SMPTE ST 2084, and hlg(Hybrid Log-Gamma)=std-b67=arib-std-b67
 
 Add `fulldepth=true` option if you want the output pixel format to be `YUV420P16` instead of `YV12`.
+
+For reference, see [manolito's test result](https://forum.doom9.org/showthread.php?p=1943079#post1943079) in tweaking `DGHDRtoSDR` for better option settings.
 
 
 ## Method 3: Embedded `--vpp-colorspace` filter in NVEnc or VCEEnc (**Preview not available**)
