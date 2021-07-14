@@ -65,7 +65,7 @@ Multi-line code:
         code line 1
         code line 2
 
-Many of the included presets use [macros](https://github.com/staxrip/staxrip/wiki/Macros) to show a selection box.
+Many of the included presets use macros(https://github.com/staxrip/staxrip/wiki/Macros) to show a selection box.
 
 Example:
 
