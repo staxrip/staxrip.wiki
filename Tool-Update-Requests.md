@@ -53,7 +53,7 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/ace9d42fe4f499483ad59ba6f7853dc95e31b8ce).
 - ~~[DeFlicker v0.6](https://github.com/pinterf/Deflicker/releases/tag/v0.6)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/0ad54b2ff86afba735dbbbe97fa05d7bde210c61).
-- [DeJump mod 2021-07-13 by JKyle](https://github.com/JJKylee/Filter-Scripts/blob/main/AviSynth/DeJump.avsi)
+- [DeJump mod 2021-07-14 by JKyle](https://github.com/JJKylee/Filter-Scripts/blob/main/AviSynth/DeJump.avsi)
     > Name it `DeJump.avsi` and put it in the `Plugins\AVS\Scripts` folder.
     
     > See [this commit](https://github.com/staxrip/staxrip/pull/742/commits/250b5beff6776d69563e9905ff49d83ef1177469).
