@@ -53,6 +53,10 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/ace9d42fe4f499483ad59ba6f7853dc95e31b8ce).
 - ~~[DeFlicker v0.6](https://github.com/pinterf/Deflicker/releases/tag/v0.6)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/0ad54b2ff86afba735dbbbe97fa05d7bde210c61).
+- [DeJump mod 2021-07-13 by JKyle](https://github.com/JJKylee/Filter-Scripts/blob/main/AviSynth/DeJump.avsi)
+    > Name it `DeJump.avsi` and put it in the `Plugins\AVS\Scripts` folder.
+    
+    > See [this commit](https://github.com/staxrip/staxrip/pull/742/commits/250b5beff6776d69563e9905ff49d83ef1177469).
 - ~~[DeRainbow 2014-02-23](http://avisynth.nl/images/DeRainbow.avsi)~~ » updated
     > Put in the `Plugins\AVS\Scripts` folder.
 
@@ -61,6 +65,10 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/bfa5155fba731ce74413b7d5a7597058bf67b1d3).
 - ~~[FillBorders 1.3.0](https://github.com/Asd-g/AviSynth-FillBorders/releases/tag/1.3.0)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/1bd80d6efb4279df82783c4c371f361ceee58701) and [this commit](https://github.com/staxrip/staxrip/pull/725/commits/9ec513b345233078ab3dfbc0b1e7dd017f2b5d0c).
+- [FillDrops mod 2021-07-10 by Selur](https://github.com/JJKylee/Filter-Scripts/blob/main/AviSynth/FillDrops.avsi)
+    > Name it `FillDrops.avsi` and put it in the `Plugins\AVS\Scripts` folder.
+    
+    > See [this commit](https://github.com/staxrip/staxrip/pull/742/commits/250b5beff6776d69563e9905ff49d83ef1177469).
 - ~~[TimecodeFPS 1.1.1](https://github.com/Asd-g/TimecodeFPS/releases/tag/1.1.1)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/097dbe2b71a43e05b5b67f8ee7d607577cb40c6a).
 - ~~[VfrToCfr 1.1.1](https://github.com/jojje/VfrToCfr-the-other-one/releases/tag/1.1.1)~~ » updated
@@ -88,6 +96,10 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/bfa5155fba731ce74413b7d5a7597058bf67b1d3).
 - ~~[FillBorders v2](https://github.com/dubhater/vapoursynth-fillborders/releases/tag/v2)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/1bd80d6efb4279df82783c4c371f361ceee58701).
+- [FillDrops mod 2021-07-11 by JKyle](https://github.com/JJKylee/Filter-Scripts/blob/main/VapourSynth/filldrops.py)
+    > Name it `filldrops.py` and put it in the `Plugins\VS\Scripts` folder.
+
+    > See [this commit](https://github.com/staxrip/staxrip/pull/742/commits/250b5beff6776d69563e9905ff49d83ef1177469).
 
 
 ## Dual plug-in requests
