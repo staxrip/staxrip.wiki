@@ -63,7 +63,7 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/cacff778da7fe8e9724aa859a7c732a4ce60c759).
 - ~~[DotKill 1.0.0](https://github.com/Asd-g/AviSynth-DotKill/releases/tag/1.0.0)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/bfa5155fba731ce74413b7d5a7597058bf67b1d3).
-- [ExactDedup v0.0.7Beta](https://www.mediafire.com/folder/hb26mthbjz7z6/StainlessS)
+- ~~[ExactDedup v0.0.7Beta](https://www.mediafire.com/folder/hb26mthbjz7z6/StainlessS)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/742/commits/a9ed693c618dea02131aaf03a09361ed88bd2481).
 - ~~[FillBorders 1.3.0](https://github.com/Asd-g/AviSynth-FillBorders/releases/tag/1.3.0)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/1bd80d6efb4279df82783c4c371f361ceee58701) and [this commit](https://github.com/staxrip/staxrip/pull/725/commits/9ec513b345233078ab3dfbc0b1e7dd017f2b5d0c).
@@ -100,7 +100,7 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/bfa5155fba731ce74413b7d5a7597058bf67b1d3).
 - ~~[FillBorders v2](https://github.com/dubhater/vapoursynth-fillborders/releases/tag/v2)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/1bd80d6efb4279df82783c4c371f361ceee58701).
-- ~~ » updated[FillDrops mod 2021-07-11 by JKyle](https://github.com/JJKylee/Filter-Scripts/blob/main/VapourSynth/filldrops.py)~~ » updated
+- ~~[FillDrops mod 2021-07-11 by JKyle](https://github.com/JJKylee/Filter-Scripts/blob/main/VapourSynth/filldrops.py)~~ » updated
     > Name it `filldrops.py` and put it in the `Plugins\VS\Scripts` folder.
 
     > See [this commit](https://github.com/staxrip/staxrip/pull/742/commits/250b5beff6776d69563e9905ff49d83ef1177469).
