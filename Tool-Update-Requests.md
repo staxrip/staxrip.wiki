@@ -100,7 +100,7 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/bfa5155fba731ce74413b7d5a7597058bf67b1d3).
 - ~~[FillBorders v2](https://github.com/dubhater/vapoursynth-fillborders/releases/tag/v2)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/1bd80d6efb4279df82783c4c371f361ceee58701).
-- ~~[FillDrops mod 2021-07-11 by JKyle](https://github.com/JJKylee/Filter-Scripts/blob/main/VapourSynth/filldrops.py)~~ » updated
+- ~~[filldrops mod 2021-07-11 by JKyle](https://github.com/JJKylee/Filter-Scripts/blob/main/VapourSynth/filldrops.py)~~ » updated
     > Name it `filldrops.py` and put it in the `Plugins\VS\Scripts` folder.
 
     > See [this commit](https://github.com/staxrip/staxrip/pull/742/commits/250b5beff6776d69563e9905ff49d83ef1177469).
