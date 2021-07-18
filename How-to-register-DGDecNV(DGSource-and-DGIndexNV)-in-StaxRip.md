@@ -124,6 +124,8 @@ For example, timestamps extraction from _all_ MKV inputs is enabled in `Options`
 
 ![](https://i.imgur.com/dO55zz3.png)
 
+In the same vein, if you want to demux MP4 files properly according to `Options`, put `MP4Box: Demux` over any other MP4 handler such as `DGIndexNV`.
+
 
 # Register DGIndexNV GUI as a menu (optional)
 
