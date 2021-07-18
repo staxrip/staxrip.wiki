@@ -33,6 +33,18 @@ DGSource =
 
 ![](https://i.imgur.com/u8Vqrbr.jpg)
 
+※ Alternatively, you can incorporate hardware filter options (for deinterlacing/IVTC-ing) provided by `DGSource` as follows:
+
+```
+DGSource =
+    LoadPlugin("%settings_dir%Plugins\Dual\DGDecNV\DGDecodeNV.dll")
+    # deinterlace: 0/1/2 (default: 0) (Nvidia PureVideo Deinterlacer)
+    # 0: no deinterlacing / 1: single rate deinterlacing / 2: double rate deinterlacing (bobbing)
+    # fieldop: 0/1/2 (default: 0)
+    # 0: Honor Pulldown Flags / 1: Force Film (IVTC NTSC 3:2 pulldown) / 2: Ignore Pulldown Flags
+    DGSource("%source_file%", deinterlace=0, fieldop=0)
+```
+
 3. Go to `Tools` > `Settings`, and register `DGSource` as a source filter for _`dgi`_.
 
 ![](https://i.imgur.com/7M3a40n.jpg)
@@ -49,6 +61,18 @@ For VapourSynth, switch to VapourSynth and repeat similar steps as follows:
 DGSource =
     core.std.LoadPlugin(r"%settings_dir%Plugins\Dual\DGDecNV\DGDecodeNV.dll")
     clip = core.dgdecodenv.DGSource(r"%source_file%")
+```
+
+Or alternatively, incorporate hardware filter options (for deinterlacing/IVTC-ing) provided by `DGSource` as follows:
+
+```
+DGSource =
+    core.std.LoadPlugin(r"%settings_dir%Plugins\Dual\DGDecNV\DGDecodeNV.dll")
+    # deinterlace: 0/1/2 (default: 0) (Nvidia PureVideo Deinterlacer)
+    # 0: no deinterlacing / 1: single rate deinterlacing / 2: double rate deinterlacing (bobbing)
+    # fieldop: 0/1/2 (default: 0)
+    # 0: Honor Pulldown Flags / 1: Force Film (IVTC NTSC 3:2 pulldown) / 2: Ignore Pulldown Flags
+    clip = core.dgdecodenv.DGSource(r"%source_file%", deinterlace=0, fieldop=0)
 ```
 
 ![](https://i.imgur.com/52qgr1y.jpg)
@@ -86,6 +110,13 @@ You can give a higher priority to DGIndexNV in preprocessing specific input file
 And of course you can activate/deactivate DGIndexNV by checking/unchecking the DGIndexNV preprocessor items.
 
 Depending on your situation, you may want to add _additional input file types_. See [this](https://forum.doom9.org/showpost.php?p=1913795&postcount=1914).
+
+
+## ★★★ **CAVEAT** ★★★
+
+Starting with v2.7.0, timestamps extraction from _all_ MKV inputs is enabled in `Options` > `Timestamps`. But this option fails if other MKV handlers like `DGIndexNV` have priority over `mkvextract` when the source filter is set to `Automatic`. Therefore, put `DGIndexNV` _below_ `mkvextract` as follows to deal with MKV timestamps correctly.
+
+![](https://i.imgur.com/dO55zz3.png)
 
 
 # Register DGIndexNV GUI as a menu (optional)
