@@ -1,4 +1,4 @@
-`DGIndexNV` and `DGSource` are packaged as `DGDecNV`, and ~~it is a _non-free_ program you need to buy for $15~~ it is available for free as of April 26, 2021.
+`DGIndexNV` and `DGSource` are packaged as `DGDecNV`, and ~~it is a _non-free_ program you need to buy for $15~~ it is available for free starting on April 26, 2021.
 You can download the package from [here](http://rationalqm.us/dgdecnv/binaries/dgdecnv2053.zip).
 
 This page shows how to register DGDecNV in StaxRip using the macro `%settings_dir%` to keep the original program app structure intact.
