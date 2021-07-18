@@ -118,7 +118,9 @@ Depending on your situation, you may want to add _additional input file types_. 
 
 ## ★★★ **CAVEAT** ★★★
 
-Starting with v2.7.0, timestamps extraction from _all_ MKV inputs is enabled in `Options` > `Timestamps`. But this option fails if other MKV handlers like `DGIndexNV` have priority over `mkvextract` when the source filter is set to `Automatic`. Therefore, put `DGIndexNV` _below_ `mkvextract` as follows to deal with MKV timestamps correctly.
+You need to put `mkvextract` _over_ any other MKV handler (like `DGIndexNV`) in order to demux tracks and other data from an MKV input properly as set in `Options`.
+
+For example, timestamps extraction from _all_ MKV inputs is enabled in `Options` > `Timestamps`, starting with v2.7.0. But this option fails if `DGIndexNV` is put over `mkvextract` (and thus given higher priority in handling MKV) when the source filter is set to `Automatic`. Therefore, put `DGIndexNV` _below_ `mkvextract` as follows to deal with MKV timestamps correctly.
 
 ![](https://i.imgur.com/dO55zz3.png)
 
