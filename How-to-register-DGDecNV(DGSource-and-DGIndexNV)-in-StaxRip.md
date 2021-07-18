@@ -1,7 +1,7 @@
-`DGIndexNV` and `DGSource` are packaged as `DGDecNV`, and ~~it is a _non-free_ program you need to buy for $15~~ it is available for free starting on April 26, 2021.
+**DGIndexNV** and **DGSource** are packaged as **DGDecNV**, and it is available for free starting on April 26, 2021.
 You can download the package from [here](http://rationalqm.us/dgdecnv/binaries/).
 
-This page shows how to register DGDecNV in StaxRip using the macro `%settings_dir%` to keep the original program app structure intact.
+This page shows how to register **DGDecNV** in StaxRip using the macro `%settings_dir%` to preserve the original program tree structure.
 
 # Unzip your copy of DGDecNV
 
@@ -49,7 +49,7 @@ DGSource =
 
 ![](https://i.imgur.com/7M3a40n.jpg)
 
-For VapourSynth, switch to VapourSynth and repeat similar steps as follows:
+For VapourSynth, switch to the VapourSynth mode and repeat similar steps as follows:
 
 ![](https://i.imgur.com/t7bale8.jpg)
 
@@ -77,6 +77,7 @@ DGSource =
 
 ![](https://i.imgur.com/52qgr1y.jpg)
 
+
 # Register DGIndexNV as a preprocessor
 
 Under **Preprocessing** in Settings, register DGIndexNV as a _command line demuxer_.
@@ -85,6 +86,7 @@ Under **Preprocessing** in Settings, register DGIndexNV as a _command line demux
 
 You can create 2 types of preprocessors with DGIndexNV _depending on the input file types_.
 
+
 ## Index, No demux
 
 ![](https://i.imgur.com/x3xI2bw.jpg)
@@ -92,6 +94,8 @@ You can create 2 types of preprocessors with DGIndexNV _depending on the input f
 Command: `"%settings_dir%Plugins\Dual\DGDecNV\DGIndexNV.exe"`
 
 Arguments: `-i %source_files_comma% -o "%temp_file%.dgi" -h`
+
+※ Note: you can add the option to demux all tracks (`-a`) (and change the `Demuxer Name`) depending on your needs.
 
 
 ## Index & Demux
