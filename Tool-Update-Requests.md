@@ -39,7 +39,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 ### New
 
-- AnimeIVTC dependencies
+- ~~AnimeIVTC dependencies~~
     - ~~[GRunT 1.0.2](https://github.com/pinterf/GRunT/releases/tag/v1.0.2)~~ » updated
     - ~~[ReduceFlicker 0.1.1](https://github.com/Asd-g/ReduceFlicker/releases/tag/0.1.1)~~ » updated
     - ~~[Srestore v2.797](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Srestore.avsi)~~ » updated
@@ -74,6 +74,10 @@ You can also request new video filter profiles for the filter menu. However, onl
     > See [this commit](https://github.com/staxrip/staxrip/pull/742/commits/250b5beff6776d69563e9905ff49d83ef1177469).
 - ~~[RT_Stats v2.00Beta13](https://www.mediafire.com/folder/hb26mthbjz7z6/StainlessS)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/742/commits/a9ed693c618dea02131aaf03a09361ed88bd2481).
+- Santiag v1.6
+    > Already in the program tree, but was not registered in _Apps Manager_ in previous versions
+
+    > See [this commit](https://github.com/staxrip/staxrip/pull/750/commits/52f176bd2fdf3c33e02a1413a1bc166251f8cb0f).
 - ~~[TimecodeFPS 1.1.1](https://github.com/Asd-g/TimecodeFPS/releases/tag/1.1.1)~~ » updated
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/097dbe2b71a43e05b5b67f8ee7d607577cb40c6a).
 - ~~[VfrToCfr 1.1.1](https://github.com/jojje/VfrToCfr-the-other-one/releases/tag/1.1.1)~~ » updated
