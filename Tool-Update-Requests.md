@@ -27,6 +27,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 - ~~[AvsResize r9 StvG](https://forum.doom9.org/showthread.php?p=1946523#post1946523)~~ » updated
 - ~~[FFT3DFilter v2.9](https://github.com/pinterf/fft3dfilter/releases)~~ » updated
+- [JPSDR 3.2.7 W7 AVX2](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.7)
 - ~~[MvTools2 2.7.45](https://github.com/pinterf/mvtools/releases)~~ » updated
     > `mvtools2` only, depans are unchanged.
 - ~~[RgTools 1.2](https://github.com/pinterf/RgTools/releases/tag/1.2)~~ » updated
