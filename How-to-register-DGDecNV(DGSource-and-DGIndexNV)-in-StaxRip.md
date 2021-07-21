@@ -118,13 +118,13 @@ Depending on your situation, you may want to add _additional input file types_. 
 
 ## ★★★ **CAVEAT** ★★★
 
-You need to put `mkvextract` _over_ any other MKV handler (like `DGIndexNV`) in order to demux tracks and other data from an MKV input properly as set in `Options`.
+You need to put `mkvextract` _over_ any other MKV handler (like `DGIndexNV`) in order to demux tracks and other data from an MKV input properly as set in `(Project) Options`.
 
-For example, timestamps extraction from _all_ MKV inputs is enabled in `Options` > `Timestamps`, starting with v2.7.0. But this option fails if `DGIndexNV` is put over `mkvextract` (and thus given higher priority in handling MKV) when the source filter is set to `Automatic`. Therefore, put `DGIndexNV` _below_ `mkvextract` as follows to deal with MKV timestamps correctly.
+For example, even if you set `Show Dialog` in audio demux or subtitles demux in `Options`, you'll _not_ be able to see the dialog if you put `DGIndexNV` over `mkvextract` (and thus `DGIndexNV` has priority over `mkvextract` in handling MKV files) when the source filter is set to `Automatic`. Therefore, put `DGIndexNV` _below_ `mkvextract` to deal with MKV demux correctly.
 
-![](https://i.imgur.com/dO55zz3.png)
+In the same vein, if you want to demux MP4 files properly as set in `Options`, put `MP4Box: Demux` over any other MP4 handler such as `DGIndexNV`.
 
-In the same vein, if you want to demux MP4 files properly according to `Options`, put `MP4Box: Demux` over any other MP4 handler such as `DGIndexNV`.
+![](https://i.imgur.com/coU3EGf.png)
 
 
 # Register DGIndexNV GUI as a menu (optional)
