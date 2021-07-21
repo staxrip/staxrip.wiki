@@ -27,7 +27,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 
 - ~~[AvsResize r9 StvG](https://forum.doom9.org/showthread.php?p=1946523#post1946523)~~ » updated
 - ~~[FFT3DFilter v2.9](https://github.com/pinterf/fft3dfilter/releases)~~ » updated
-- [JPSDR 3.2.7 W7 AVX2](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.7)
+- ~~[JPSDR 3.2.7 W7 AVX2](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.7)~~ » updated
 - ~~[MvTools2 2.7.45](https://github.com/pinterf/mvtools/releases)~~ » updated
     > `mvtools2` only, depans are unchanged.
 - ~~[RgTools 1.2](https://github.com/pinterf/RgTools/releases/tag/1.2)~~ » updated
@@ -53,7 +53,7 @@ You can also request new video filter profiles for the filter menu. However, onl
     > Name it `ChubbyRain2.avsi` and put it in the `Plugins\AVS\Scripts` folder.
 
     > See [this commit](https://github.com/staxrip/staxrip/pull/725/commits/ace9d42fe4f499483ad59ba6f7853dc95e31b8ce).
-- [ChubbyRain2 2021-07-20 mod by Asd-g](https://github.com/JJKylee/Filter-Scripts/blob/main/AviSynth/ChubbyRain2.avsi)
+- ~~[ChubbyRain2 2021-07-20 mod by Asd-g](https://github.com/JJKylee/Filter-Scripts/blob/main/AviSynth/ChubbyRain2.avsi)~~ » updated
     > Name it `ChubbyRain2.avsi` and put it in the `Plugins\AVS\Scripts` folder.
     > The script is updated.
 - ~~[DeFlicker v0.6](https://github.com/pinterf/Deflicker/releases/tag/v0.6)~~ » updated
