@@ -95,7 +95,7 @@ Command: `"%settings_dir%Plugins\Dual\DGDecNV\DGIndexNV.exe"`
 
 Arguments: `-i %source_files_comma% -o "%temp_file%.dgi" -h`
 
-※ Note: you can add the option to demux all tracks (`-a`) (and change the `Demuxer Name`) depending on your needs.
+※ Note: you can add the option to demux all tracks (`-a`) (and change the `Demuxer Name`) depending on your needs if you want to demux all the tracks _regardless of the demux settings in `Options`_.
 
 
 ## Index & Demux
