@@ -13,7 +13,7 @@ You can also request new video filter profiles for the filter menu. However, onl
 - ~~[NVEnc 5.34](https://github.com/rigaya/NVEnc/releases/tag/5.34)~~ » updated
 - ~~[NVEnc 5.35](https://github.com/rigaya/NVEnc/releases/tag/5.35)~~ » updated
 - ~~[QSVEnc 5.05](https://github.com/rigaya/QSVEnc/releases/tag/5.05)~~ » updated
-- [VapourSynth R54](https://github.com/vapoursynth/vapoursynth/releases/tag/R54)
+- ~~[VapourSynth R54](https://github.com/vapoursynth/vapoursynth/releases/tag/R54)~~ » updated
 - ~~`aomenc`, `Mp4Box`, `rav1e`, `SvtAv1EncApp` from [Patman's archive](https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools)~~ » updated
 
 
