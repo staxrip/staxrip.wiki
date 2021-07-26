@@ -4,21 +4,20 @@ The first step you can try is to stream-copy-remux your source file to `mkv` (by
 
 If this method does not help, try one of the following methods.
 
-## VFR `MKV`
+## `MKV` timestamps extraction
 
-If your video is a VFR `MKV` file and you are not changing the original frame rate, you can turn on the project option to extract the timestamps (=timecodes) of the source file automatically.
+Starting in v2.7.0, timestamps can be set to be extracted from _all_ or _VFR_ MKV files. (Then they are muxed automatically in the output MKV file.)
 
-![](https://i.imgur.com/4CL2zXC.png)
+![](https://i.imgur.com/t9B6BYh.png)
 
-Depending on your StaxRip version, the timestamps file will either be automatically included in muxing the output file (v2.6.0), or need to be included manually.
+> For reference, timestamps extraction from _all_ MKV files is made available to prevent the erroneous cases where the mediainfo is _incorrectly_ recorded as CFR by some apps like OBS. See [this issue thread](https://github.com/staxrip/staxrip/issues/730#issuecomment-861119949) for such a case.
 
-![](https://user-images.githubusercontent.com/3157518/117081186-44ba7480-acf4-11eb-9a8e-d1bdf64f2bbc.png)
+If you are not changing the original frame rate, you can turn on this project option to extract the timestamps (=timecodes) of the source file and mux the timestamps file automatically in the output MKV.
 
-In case the timestamps file is not extracted automatically by StaxRip, you can use `gMKVExtractGUI` (requires `MKVToolNix`) to extract the timecodes file manually.
+If there is any change in the number of frames, frame rate, or duration, the _Assistant_ will detect it and issue a warning/recommendation at the bottom of the main window. You can either follow its recommendation or reject it based on what you are trying to do.
 
-![](https://user-images.githubusercontent.com/3157518/121932757-16b84f00-ccfa-11eb-90bf-1b8c381209e0.png)
+![](https://imgur.com/ilOm9Yz)
 
-For reference, see [this](https://github.com/staxrip/staxrip/issues/730) and [this](https://github.com/staxrip/staxrip/issues/691) issue threads.
 
 ## Manual Conversion of Frame Rate
 
