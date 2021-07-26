@@ -1,6 +1,6 @@
 Editing and encoding a video that has a variable frame rate (VFR) or dropped frames, such as those shot by smartphones or recorded by video capturing utilities, etc., causes serious audio/video sync issues in many cases. This can be avoided in various ways depending on where the issue comes from.
 
-The first step you can try is to stream-copy-remux your source file to `mkv` (by `ffmpeg`) before loading in StaxRip. This may fix the frame rate issue in some cases.
+The first step you can try is to stream-copy-remux your source file to `mkv` (in StaxRip or by `ffmpeg`) before loading in StaxRip. This may fix the frame rate issue in some cases.
 
 If this method does not help, try one of the following methods.
 
@@ -10,7 +10,7 @@ Starting in v2.7.0, timestamps can be set to be extracted from _all_ or _VFR_ MK
 
 ![](https://i.imgur.com/t9B6BYh.png)
 
-> For reference, timestamps extraction from _all_ MKV files is made available to prevent the erroneous cases where the mediainfo is _incorrectly_ recorded as CFR by some apps like OBS. See [this issue thread](https://github.com/staxrip/staxrip/issues/730#issuecomment-861119949) for such a case.
+> For reference, timestamps extraction from _all_ MKV files is made available to avoid the erroneous cases where the mediainfo is _incorrectly_ recorded as CFR by some apps like OBS. See [this issue thread](https://github.com/staxrip/staxrip/issues/730#issuecomment-861119949) for such a case.
 
 If you are not changing the original frame rate, you can turn on this project option to extract the timestamps (=timecodes) of the source file and mux the timestamps file automatically in the output MKV.
 
