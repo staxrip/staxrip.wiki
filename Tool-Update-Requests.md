@@ -7,7 +7,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- Currently none
+- [QSVEnc 5.06](https://github.com/rigaya/QSVEnc/releases/tag/5.06)
 
 
 ### New
@@ -19,8 +19,8 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- Currently none
-
+- [SMDegrain 3.1.2.115s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/NotSMDegrain.avsi)
+    > Need to rename it to `SMDegrain.avsi`
 
 ### New
 
