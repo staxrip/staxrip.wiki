@@ -19,8 +19,8 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [SMDegrain 3.1.2.115s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/NotSMDegrain.avsi)
-    > Need to rename it to `SMDegrain.avsi`
+- [SMDegrain 3.1.2.115s](https://cdn.discordapp.com/attachments/850730860654624829/869312727779270707/SMDegrain.avsi)
+
 
 ### New
 
