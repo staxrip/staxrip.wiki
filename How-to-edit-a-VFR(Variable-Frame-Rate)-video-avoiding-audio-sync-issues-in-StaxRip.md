@@ -16,7 +16,7 @@ If you are not changing the original frame rate, you can turn on this project op
 
 If there is any change in the number of frames, frame rate, or duration, the _Assistant_ will detect it and issue a warning/recommendation at the bottom of the main window. You can either follow its recommendation or reject it based on what you are trying to do.
 
-![](https://imgur.com/ilOm9Yz)
+![](https://i.imgur.com/ilOm9Yz.png)
 
 
 ## Manual Conversion of Frame Rate
@@ -47,7 +47,6 @@ In addition, you may use `DSS2` if your video cannot be loaded with previous sou
 
 `TimecodeFPS`, `VfrToCfr` in AviSynth, and `VFRToCFR` in VapourSynth are known to be able to convert VFR to CFR based on the timecodes of the source file. But there is a catch: they can be used _only with `FFmpegSource` family source filters (`FFMS2` or `FFVideoSource`)_ that can generate timecodes in the course of indexing the source file.
 
-These filters will soon be included in future StaxRip releases.
 
 ## Limits and Caveat
 
