@@ -1,6 +1,6 @@
 Editing and encoding a video that has a variable frame rate (VFR) or dropped frames, such as those shot by smartphones or recorded by video capturing utilities, etc., causes serious audio/video sync issues in many cases. This can be avoided in various ways depending on where the issue comes from.
 
-The first step you can try is to stream-copy-remux your source file to `mkv` (in StaxRip or by `ffmpeg`) before loading in StaxRip. This may fix the frame rate issue in some cases.
+The first step you can try is to stream-copy-remux your source file to `mkv` (in StaxRip or by `ffmpeg`) before loading (again) in StaxRip. This may fix the frame rate issue in some cases.
 
 If this method does not help, try one of the following methods.
 
