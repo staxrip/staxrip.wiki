@@ -43,7 +43,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- Currently none
+- [L-SMASH-Works 20210728](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20210728)
 
 
 ### New
