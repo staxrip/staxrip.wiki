@@ -7,7 +7,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [QSVEnc 5.06](https://github.com/rigaya/QSVEnc/releases/tag/5.06)
+- ~~[QSVEnc 5.06](https://github.com/rigaya/QSVEnc/releases/tag/5.06)~~ » updated
 
 
 ### New
@@ -19,7 +19,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [SMDegrain 3.1.2.115s](https://cdn.discordapp.com/attachments/850730860654624829/869312727779270707/SMDegrain.avsi)
+- ~~[SMDegrain 3.1.2.115s](https://cdn.discordapp.com/attachments/850730860654624829/869312727779270707/SMDegrain.avsi)~~ » updated
 
 
 ### New
@@ -43,7 +43,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [L-SMASH-Works 20210729](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20210729)
+- ~~[L-SMASH-Works 20210729](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20210729)~~ 🛑 
 
 
 ### New
