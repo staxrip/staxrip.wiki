@@ -7,7 +7,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [NVEnc 5.36](https://github.com/rigaya/NVEnc/releases/tag/5.36)
+- ~~[NVEnc 5.36](https://github.com/rigaya/NVEnc/releases/tag/5.36)~~ » updated
 - ~~[QSVEnc 5.06](https://github.com/rigaya/QSVEnc/releases/tag/5.06)~~ » updated
 
 
