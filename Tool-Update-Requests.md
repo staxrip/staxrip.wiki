@@ -7,8 +7,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- ~~[NVEnc 5.36](https://github.com/rigaya/NVEnc/releases/tag/5.36)~~ » updated
-- ~~[QSVEnc 5.06](https://github.com/rigaya/QSVEnc/releases/tag/5.06)~~ » updated
+- [MKVToolNix 60.0.0](https://www.fosshub.com/MKVToolNix.html)
 
 
 ### New
@@ -20,7 +19,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- ~~[SMDegrain 3.1.2.115s](https://cdn.discordapp.com/attachments/850730860654624829/869312727779270707/SMDegrain.avsi)~~ » updated
+- Currently none
 
 
 ### New
@@ -44,7 +43,11 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- ~~[L-SMASH-Works 20210729](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20210729)~~ 🛑 
+- [L-SMASH-Works 20210729](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20210729)
+  > The hardware decoding issue with MPEG-TS HEVC streams was found to be an issue with `ffmpeg`.
+  > See [here](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/issues/6#issuecomment-890344053).
+
+  > The same issue already existed with HolyWu's 20210423 build, the one currently shipped with StaxRip.
 
 
 ### New
