@@ -4,6 +4,12 @@ The first step you can try is to stream-copy-remux your source file to `mkv` (in
 
 If this method does not help, try one of the following methods.
 
+※ _**Note**_: Before you try the following methods, make sure to check if you have turned on the frame-rate auto-correction filters in _Tools_ > _Settings_ > _Video_ and thus are unwittingly applying them.
+
+![](https://i.imgur.com/zwUIunF.png)
+
+This setting is helpful in many cases, but depending on the features of the input video, it can sometimes obstruct your jobs.
+
 ## `MKV` timestamps extraction
 
 Starting in v2.7.0, timestamps can be set to be extracted from _all_ or _VFR_ MKV files. (Then they are muxed automatically in the output MKV file.)
