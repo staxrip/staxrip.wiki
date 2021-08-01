@@ -8,7 +8,7 @@ If this method does not help, try one of the following methods.
 
 ![](https://i.imgur.com/zwUIunF.png)
 
-This setting is helpful in many cases, but depending on the features of the input video, it can sometimes obstruct your jobs.
+This setting is helpful in many cases, but depending on the properties of the input video and what you want to do, it can sometimes obstruct your jobs.
 
 ## `MKV` timestamps extraction
 
