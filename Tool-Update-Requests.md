@@ -45,6 +45,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - [ffms2 1c6169a StvG](https://forum.doom9.org/showthread.php?p=1949799#post1949799)
+- [FFT3D Neo r11](https://github.com/HomeOfAviSynthPlusEvolution/neo_FFT3D/releases/tag/r11)
 - [L-SMASH-Works 20210811](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20210811)
 
 
