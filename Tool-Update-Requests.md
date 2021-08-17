@@ -20,7 +20,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- Currently none
+- [neo_FFT3D r11](https://github.com/HomeOfAviSynthPlusEvolution/neo_FFT3D/releases)
 
 
 ### New
