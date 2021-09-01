@@ -7,9 +7,9 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [MKVToolNix 60.0.0](https://www.fosshub.com/MKVToolNix.html)
+- [MKVToolNix 61.0.0](https://www.fosshub.com/MKVToolNix.html)
 - [NVEnc 5.37](https://github.com/rigaya/NVEnc/releases/tag/5.37)
-- [SubtitleEdit 3.6.2](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.2)
+- [Subtitle Edit 3.6.2](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.2)
 
 
 ### New
@@ -21,7 +21,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- Currently none
+- [JincResize 2.1.0](https://github.com/Asd-g/AviSynth-JincResize/releases/tag/2.1.0)
 
 
 ### New
