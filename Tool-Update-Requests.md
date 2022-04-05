@@ -7,10 +7,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- ~~[MKVToolNix 61.0.0](https://www.fosshub.com/MKVToolNix.html)~~ » v2.9.0
-- ~~[NVEnc 5.40](https://github.com/rigaya/NVEnc/releases/tag/5.40)~~ » v2.9.0
-- ~~[Subtitle Edit 3.6.2](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.2)~~ » v2.9.0
-
+- [AviSynth 3.7.2](https://github.com/AviSynth/AviSynthPlus/releases/tag/v3.7.2)
 
 ### New
 
@@ -21,8 +18,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- ~~[JincResize 2.1.0](https://github.com/Asd-g/AviSynth-JincResize/releases/tag/2.1.0)~~ » v2.9.0
-- [AviSynth 3.7.2](https://github.com/AviSynth/AviSynthPlus/releases/tag/v3.7.2)
 - [AddGrainC 1.8.4](https://github.com/pinterf/AddGrainC/releases/tag/v1.8.4)
 - [AnimeIVTC 2.386 2022-03-20 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/AnimeIVTC.avsi)
 - [Average 0.95](https://github.com/pinterf/Average/releases/tag/0.95)
@@ -60,9 +55,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- ~~[ffms2 1c6169a StvG](https://forum.doom9.org/showthread.php?p=1949799#post1949799)~~ » v2.9.0
-- ~~[FFT3D Neo r11](https://github.com/HomeOfAviSynthPlusEvolution/neo_FFT3D/releases/tag/r11)~~ » v2.9.0
-- ~~[L-SMASH-Works 20210811](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20210811)~~ » v2.9.0
+- Currently none
 
 
 ### New
