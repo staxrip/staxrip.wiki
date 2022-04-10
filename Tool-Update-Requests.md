@@ -8,6 +8,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - [AviSynth 3.7.2](https://github.com/AviSynth/AviSynthPlus/releases/tag/v3.7.2)
+- [MKVToolNix 67.0.0](https://mkvtoolnix.download/)
 
 ### New
 
@@ -27,8 +28,23 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [CropResize 2022-01-28](https://forum.doom9.org/showthread.php?p=1879294#post1879294)
 - [D2VSource 1.2.4](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.2.4)
 - [Deblock_QED_MT2 2020.04.06](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Deblock_QED_MT2.avsi)
-
-
+- [DeHalo_alpha 2021.04.05](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHalo_alpha_mt2.avsi)
+- [DeHaloHmod 2.472](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHaloH.avsi)
+- [DFTTest 1.9.7](https://github.com/pinterf/dfttest/releases/tag/1.9.7)
+- [FFT3DFilter 2.10](https://github.com/pinterf/fft3dfilter/releases/tag/v2.10)
+- [HQDN3D 1.1.1](https://github.com/Asd-g/AviSynth-hqdn3d/releases/tag/1.1.1)
+- [JPSDR](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.8)
+- [Masktools2 2.2.30](https://github.com/pinterf/masktools/releases/tag/2.2.30)
+- [pSharpen 2020.10.31](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/pSharpen.avsi)
+- [QTGMC 3.384s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi)
+- [ResizeX v1.0.1 mod 9.40](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/ResizeX.avsi)
+- [SMDegrain 3.1.2.116s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/NotSMDegrain.avsi)
+- [TComb 2.3](https://github.com/pinterf/TComb/releases/tag/v2.3)
+- [TNLMeans 1.1](https://github.com/pinterf/TNLMeans/releases/tag/v1.1)
+- [VapourSource 0.2](https://github.com/Beatrice-Raws/VapourSource/releases/tag/0.2)
+- [vinverse 0.9.3](https://github.com/Asd-g/vinverse/releases/tag/0.9.3)
+- [vscube 1.3](http://rationalqm.us/board/viewtopic.php?f=5&t=463&p=15239#p15239)
+- [Zs_RF_Shared 1.157](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
 
 
 
