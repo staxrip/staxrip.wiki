@@ -33,7 +33,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [DFTTest 1.9.7](https://github.com/pinterf/dfttest/releases/tag/1.9.7)
 - [FFT3DFilter 2.10](https://github.com/pinterf/fft3dfilter/releases/tag/v2.10)
 - [HQDN3D 1.1.1](https://github.com/Asd-g/AviSynth-hqdn3d/releases/tag/1.1.1)
-- [JPSDR](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.8)
+- [JPSDR 3.2.8](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.8)
 - [Masktools2 2.2.30](https://github.com/pinterf/masktools/releases/tag/2.2.30)
 - [pSharpen 2020.10.31](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/pSharpen.avsi)
 - [QTGMC 3.384s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi)
