@@ -36,13 +36,13 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [JPSDR 3.2.8](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.8)
 - [Masktools2 2.2.30](https://github.com/pinterf/masktools/releases/tag/2.2.30)
 - [pSharpen 2020.10.31](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/pSharpen.avsi)
-- [QTGMC 3.384s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi)
+- [QTGMC 3.384s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi) *requires vinverse 0.9.4 or above
 - [ResizeX v1.0.1 mod 9.40](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/ResizeX.avsi)
 - [SMDegrain 3.1.2.116s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/NotSMDegrain.avsi)
 - [TComb 2.3](https://github.com/pinterf/TComb/releases/tag/v2.3)
 - [TNLMeans 1.1](https://github.com/pinterf/TNLMeans/releases/tag/v1.1)
 - [VapourSource 0.2](https://github.com/Beatrice-Raws/VapourSource/releases/tag/0.2)
-- [vinverse 0.9.3](https://github.com/Asd-g/vinverse/releases/tag/0.9.3)
+- [vinverse 0.9.4](https://github.com/Asd-g/vinverse/releases/tag/0.9.4)
 - [vscube 1.3](http://rationalqm.us/board/viewtopic.php?f=5&t=463&p=15239#p15239)
 - [Zs_RF_Shared 1.157](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
 
