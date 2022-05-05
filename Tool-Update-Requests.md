@@ -10,6 +10,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[AviSynth 3.7.2](https://github.com/AviSynth/AviSynthPlus/releases/tag/v3.7.2)~~ » v2.12
 - ~~[MKVToolNix 67.0.0](https://mkvtoolnix.download/)~~ » v2.12
 - [DGMPGDec 2.0.0.7](http://rationalqm.us/dgmpgdec/dgmpgdec.html)
+- [VCEEnc 7.00](https://github.com/rigaya/VCEEnc/releases/tag/7.00)
 
 ### New
 
