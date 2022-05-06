@@ -73,8 +73,8 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [L-SMASH-Works 20220406](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20220406)
-- [ffms2_6ad7738](https://forum.doom9.org/showthread.php?p=1967460#post1967460)
+- [L-SMASH-Works 20220505](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20220505)
+- [ffms2_6ad7738](https://forum.doom9.org/showthread.php?p=1967796#post1967796)
 
 
 ### New
