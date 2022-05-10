@@ -35,16 +35,16 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[HQDN3D 1.1.1](https://github.com/Asd-g/AviSynth-hqdn3d/releases/tag/1.1.1)~~ » v2.13
 - ~~[JPSDR 3.2.8](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.8)~~ » v2.13
 - ~~[Masktools2 2.2.30](https://github.com/pinterf/masktools/releases/tag/2.2.30)~~ » v2.13
-- [pSharpen 2020.10.31](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/pSharpen.avsi)
-- [QTGMC 3.384s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi) *requires vinverse 0.9.4 or above
-- [ResizeX v1.0.1 mod 9.40](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/ResizeX.avsi)
-- [SMDegrain 3.1.2.116s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/NotSMDegrain.avsi)
-- [TComb 2.3](https://github.com/pinterf/TComb/releases/tag/v2.3)
-- [TNLMeans 1.1](https://github.com/pinterf/TNLMeans/releases/tag/v1.1)
-- [VapourSource 0.2](https://github.com/Beatrice-Raws/VapourSource/releases/tag/0.2)
-- [vinverse 0.9.4](https://github.com/Asd-g/vinverse/releases/tag/0.9.4)
-- [vscube 1.3](http://rationalqm.us/board/viewtopic.php?f=5&t=463&p=15239#p15239)
-- [Zs_RF_Shared 1.158](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
+- ~~[pSharpen 2020.10.31](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/pSharpen.avsi)~~ » v2.13
+- ~~[QTGMC 3.384s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi) *requires vinverse 0.9.4 or above~~ » v2.13
+- ~~[ResizeX v1.0.1 mod 9.40](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/ResizeX.avsi)~~ » v2.13
+- [SMDegrain 3.1.2.116s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/NotSMDegrain.avsi) » wrong link/function
+- ~~[TComb 2.3](https://github.com/pinterf/TComb/releases/tag/v2.3)~~ » v2.13
+- ~~[TNLMeans 1.1](https://github.com/pinterf/TNLMeans/releases/tag/v1.1)~~ » v2.13
+- ~~[VapourSource 0.2](https://github.com/Beatrice-Raws/VapourSource/releases/tag/0.2)~~ » v2.13
+- ~~[vinverse 0.9.4](https://github.com/Asd-g/vinverse/releases/tag/0.9.4)~~ » v2.13
+- ~~[vscube 1.3](http://rationalqm.us/board/viewtopic.php?f=5&t=463&p=15239#p15239)~~ » v2.13
+- ~~[Zs_RF_Shared 1.158](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)~~ » v2.13
 
 
 
