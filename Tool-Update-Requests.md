@@ -18,13 +18,13 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [AddGrainC 1.8.4](https://github.com/pinterf/AddGrainC/releases/tag/v1.8.4)
-- [AnimeIVTC 2.386 2022-03-20 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/AnimeIVTC.avsi)
-- [Average 0.95](https://github.com/pinterf/Average/releases/tag/0.95)
-- [AviSynthShader 1.6.6](https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.6)
-- [Avsresize r12](http://avisynth.nl/index.php/Avsresize)
-- [aWarpsharpMT 2.1.6](https://github.com/jpsdr/aWarpSharpMT/releases/tag/2.1.6)
-- [CropResize 2022-01-28](https://forum.doom9.org/showthread.php?p=1879294#post1879294)
+- ~~[AddGrainC 1.8.4](https://github.com/pinterf/AddGrainC/releases/tag/v1.8.4)~~ » v2.13
+- ~~[AnimeIVTC 2.386 2022-03-20 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/AnimeIVTC.avsi)~~ » v2.13
+- ~~[Average 0.95](https://github.com/pinterf/Average/releases/tag/0.95)~~ » v2.13
+- ~~[AviSynthShader 1.6.6](https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.6)~~ No update needed
+- ~~[Avsresize r14](http://avisynth.nl/index.php/Avsresize)~~ » v2.13
+- ~~[aWarpsharpMT 2.1.6](https://github.com/jpsdr/aWarpSharpMT/releases/tag/2.1.6)~~ » JPSDR instead
+- ~~[CropResize 2022-01-28](https://forum.doom9.org/showthread.php?p=1879294#post1879294)~~ » v2.13
 - [D2VSource 1.2.4](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.2.4)
 - [Deblock_QED_MT2 2020.04.06](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Deblock_QED_MT2.avsi)
 - [DeHalo_alpha 2021.04.05](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHalo_alpha_mt2.avsi)
