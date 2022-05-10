@@ -7,10 +7,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- ~~[AviSynth 3.7.2](https://github.com/AviSynth/AviSynthPlus/releases/tag/v3.7.2)~~ » v2.12
-- ~~[MKVToolNix 67.0.0](https://mkvtoolnix.download/)~~ » v2.12
-- [DGMPGDec 2.0.0.7](http://rationalqm.us/dgmpgdec/dgmpgdec.html)
-- [VCEEnc 7.00](https://github.com/rigaya/VCEEnc/releases/tag/7.00)
+- ~~[VCEEnc 7.00](https://github.com/rigaya/VCEEnc/releases/tag/7.00)~~ » v2.13
 
 ### New
 
@@ -33,6 +30,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [DeHalo_alpha 2021.04.05](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHalo_alpha_mt2.avsi)
 - [DeHaloHmod 2.472](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHaloH.avsi)
 - [DFTTest 1.9.7](https://github.com/pinterf/dfttest/releases/tag/1.9.7)
+- ~~[DGMPGDec 2.0.0.7](http://rationalqm.us/dgmpgdec/dgmpgdec.html)~~ » v2.13
 - [FFT3DFilter 2.10](https://github.com/pinterf/fft3dfilter/releases/tag/v2.10)
 - [HQDN3D 1.1.1](https://github.com/Asd-g/AviSynth-hqdn3d/releases/tag/1.1.1)
 - [JPSDR 3.2.8](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.8)
