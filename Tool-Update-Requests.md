@@ -25,16 +25,16 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[Avsresize r14](http://avisynth.nl/index.php/Avsresize)~~ » v2.13
 - ~~[aWarpsharpMT 2.1.6](https://github.com/jpsdr/aWarpSharpMT/releases/tag/2.1.6)~~ » JPSDR instead
 - ~~[CropResize 2022-01-28](https://forum.doom9.org/showthread.php?p=1879294#post1879294)~~ » v2.13
-- [D2VSource 1.2.4](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.2.4)
-- [Deblock_QED_MT2 2020.04.06](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Deblock_QED_MT2.avsi)
-- [DeHalo_alpha 2021.04.05](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHalo_alpha_mt2.avsi)
-- [DeHaloHmod 2.472](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHaloH.avsi)
-- [DFTTest 1.9.7](https://github.com/pinterf/dfttest/releases/tag/1.9.7)
+- ~~[D2VSource 1.2.4](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.2.4)~~ » v2.13
+- ~~[Deblock_QED_MT2 2020.04.06](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Deblock_QED_MT2.avsi)~~ » v2.13
+- ~~[DeHalo_alpha 2021.04.05](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHalo_alpha_mt2.avsi)~~ » v2.13
+- ~~[DeHaloHmod 2.472](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHaloH.avsi)~~ » v2.13
+- ~~[DFTTest 1.9.7](https://github.com/pinterf/dfttest/releases/tag/1.9.7)~~ » v2.13
 - ~~[DGMPGDec 2.0.0.7](http://rationalqm.us/dgmpgdec/dgmpgdec.html)~~ » v2.13
-- [FFT3DFilter 2.10](https://github.com/pinterf/fft3dfilter/releases/tag/v2.10)
-- [HQDN3D 1.1.1](https://github.com/Asd-g/AviSynth-hqdn3d/releases/tag/1.1.1)
-- [JPSDR 3.2.8](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.8)
-- [Masktools2 2.2.30](https://github.com/pinterf/masktools/releases/tag/2.2.30)
+- ~~[FFT3DFilter 2.10](https://github.com/pinterf/fft3dfilter/releases/tag/v2.10)~~ » v2.13
+- ~~[HQDN3D 1.1.1](https://github.com/Asd-g/AviSynth-hqdn3d/releases/tag/1.1.1)~~ » v2.13
+- ~~[JPSDR 3.2.8](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.8)~~ » v2.13
+- ~~[Masktools2 2.2.30](https://github.com/pinterf/masktools/releases/tag/2.2.30)~~ » v2.13
 - [pSharpen 2020.10.31](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/pSharpen.avsi)
 - [QTGMC 3.384s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi) *requires vinverse 0.9.4 or above
 - [ResizeX v1.0.1 mod 9.40](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/ResizeX.avsi)
