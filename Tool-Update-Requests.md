@@ -18,6 +18,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
+- [Zs_RF_Shared 1.159](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
 - ~~[AddGrainC 1.8.4](https://github.com/pinterf/AddGrainC/releases/tag/v1.8.4)~~ » v2.13
 - ~~[AnimeIVTC 2.386 2022-03-20 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/AnimeIVTC.avsi)~~ » v2.13
 - ~~[Average 0.95](https://github.com/pinterf/Average/releases/tag/0.95)~~ » v2.13
@@ -44,7 +45,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[VapourSource 0.2](https://github.com/Beatrice-Raws/VapourSource/releases/tag/0.2)~~ » v2.13
 - ~~[vinverse 0.9.4](https://github.com/Asd-g/vinverse/releases/tag/0.9.4)~~ » v2.13
 - ~~[vscube 1.3](http://rationalqm.us/board/viewtopic.php?f=5&t=463&p=15239#p15239)~~ » v2.13
-- ~~[Zs_RF_Shared 1.158](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)~~ » v2.13
 
 
 
