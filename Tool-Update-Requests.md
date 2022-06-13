@@ -23,6 +23,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - [Zs_RF_Shared 1.159](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
+- [D2VSource 1.3.0](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.3.0)
 - ~~[AddGrainC 1.8.4](https://github.com/pinterf/AddGrainC/releases/tag/v1.8.4)~~ » v2.13
 - ~~[AnimeIVTC 2.386 2022-03-20 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/AnimeIVTC.avsi)~~ » v2.13
 - ~~[Average 0.95](https://github.com/pinterf/Average/releases/tag/0.95)~~ » v2.13
@@ -30,7 +31,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[Avsresize r14](http://avisynth.nl/index.php/Avsresize)~~ » v2.13
 - ~~[aWarpsharpMT 2.1.6](https://github.com/jpsdr/aWarpSharpMT/releases/tag/2.1.6)~~ » JPSDR instead
 - ~~[CropResize 2022-01-28](https://forum.doom9.org/showthread.php?p=1879294#post1879294)~~ » v2.13
-- ~~[D2VSource 1.2.4](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.2.4)~~ » v2.13
 - ~~[Deblock_QED_MT2 2020.04.06](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Deblock_QED_MT2.avsi)~~ » v2.13
 - ~~[DeHalo_alpha 2021.04.05](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHalo_alpha_mt2.avsi)~~ » v2.13
 - ~~[DeHaloHmod 2.472](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHaloH.avsi)~~ » v2.13
