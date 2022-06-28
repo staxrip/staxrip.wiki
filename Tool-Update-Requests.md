@@ -24,6 +24,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 - [Zs_RF_Shared 1.159](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
 - [D2VSource 1.3.0](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.3.0)
+- [JPSDR 3.3.0](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.3.0)
 - ~~[AddGrainC 1.8.4](https://github.com/pinterf/AddGrainC/releases/tag/v1.8.4)~~ » v2.13
 - ~~[AnimeIVTC 2.386 2022-03-20 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/AnimeIVTC.avsi)~~ » v2.13
 - ~~[Average 0.95](https://github.com/pinterf/Average/releases/tag/0.95)~~ » v2.13
@@ -38,7 +39,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[DGMPGDec 2.0.0.7](http://rationalqm.us/dgmpgdec/dgmpgdec.html)~~ » v2.13
 - ~~[FFT3DFilter 2.10](https://github.com/pinterf/fft3dfilter/releases/tag/v2.10)~~ » v2.13
 - ~~[HQDN3D 1.1.1](https://github.com/Asd-g/AviSynth-hqdn3d/releases/tag/1.1.1)~~ » v2.13
-- ~~[JPSDR 3.2.8](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.2.8)~~ » v2.13
 - ~~[Masktools2 2.2.30](https://github.com/pinterf/masktools/releases/tag/2.2.30)~~ » v2.13
 - ~~[pSharpen 2020.10.31](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/pSharpen.avsi)~~ » v2.13
 - ~~[QTGMC 3.384s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi) *requires vinverse 0.9.4 or above~~ » v2.13
