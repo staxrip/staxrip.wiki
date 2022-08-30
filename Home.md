@@ -2,6 +2,8 @@ Welcome to the StaxRip wiki!
 
 You will find various information and documentation about StaxRip here.
 
+If you are new to StaxRip or video encoding, you can get started with an [extensive beginner-friendly tutorial](https://staxrip.github.io/x265-encoding-tutorial).
+
 [Most recent Wiki improvements](https://github.com/staxrip/staxrip/search?o=desc&q=&s=updated&type=wikis)
 
 
