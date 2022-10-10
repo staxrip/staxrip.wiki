@@ -12,5 +12,5 @@ Download from here https://github.com/Khanattila/KNLMeansCL/releases/tag/v0.6.11
 
 3) All other runtimes must be up-to-date as required for proper operation of Staxrip (check the App Manager in Staxrip)
 
-**IF you have a Ryzen processor**
+**IF you have a Ryzen processor** _untested on other cpus_
 1) Simply download and install Intel® CPU Runtimes while ensuring other runtimes are up to date. QTGMC will work great on a ryzen processor with intels Open CL driver plus the included KNLMeansCL.dll. 
