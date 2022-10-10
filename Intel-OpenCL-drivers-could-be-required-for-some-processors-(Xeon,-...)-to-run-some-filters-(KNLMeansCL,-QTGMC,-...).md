@@ -11,3 +11,6 @@ https://software.intel.com/content/www/us/en/develop/tools/opencl-cpu-runtime.ht
 Download from here https://github.com/Khanattila/KNLMeansCL/releases/tag/v0.6.11 an older release more likely to work with Xeons, and put the x64 dll you find inside the archive in here \Staxrip\Apps\Plugins\Dual\KNLMeansCL (replacing the existing one)
 
 3) All other runtimes must be up-to-date as required for proper operation of Staxrip (check the App Manager in Staxrip)
+
+**IF you have a Ryzen processor**
+1) Simply download and install Intel® CPU Runtimes while ensuring other runtimes are up to date. QTGMC will work great on a ryzen processor with intels Open CL driver. 
