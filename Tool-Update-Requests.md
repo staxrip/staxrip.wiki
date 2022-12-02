@@ -7,11 +7,14 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [MKVToolNix v69.0.0](https://forum.doom9.org/showthread.php?t=175593)
-- [qaac v2.76](https://github.com/nu774/qaac/releases/tag/v2.76)
-- [Subtitle Edit 3.6.6](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.6)
+- [MKVToolNix v72.0.0](https://www.fosshub.com/MKVToolNix.html)
+- [qaac v2.77](https://github.com/nu774/qaac/releases/tag/v2.77)
+- [Subtitle Edit 3.6.10](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.10)
 - [eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)
-- ~~[VCEEnc 7.00](https://github.com/rigaya/VCEEnc/releases/tag/7.00)~~ » v2.13
+- [VCEEnc 7.14](https://github.com/rigaya/VCEEnc/releases/tag/7.14)
+- [x265 v3.5+69](https://github.com/jpsdr/x265/releases/tag/r3.50.0.69)
+- [x264 r3101](https://www.mediafire.com/?bxvu1vvld31k1)
+- [MP4Box v2.1-DEV-rev516](https://forum.doom9.org/showpost.php?p=1979174&postcount=7242)
 
 ### New
 
@@ -24,14 +27,15 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 - [Zs_RF_Shared 1.159](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
 - [D2VSource 1.3.0](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.3.0)
-- [JPSDR 3.3.0](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.3.0)
+- [JPSDR 3.3.2](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.3.2)
+- [QTGMC 3.384s Commits on Oct 17, 2022](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi) *requires vinverse 0.9.4 or above
+- [Avsresize r19](http://avisynth.nl/index.php/Avsresize)
+- [aWarpsharpMT 2.1.7](https://github.com/jpsdr/aWarpSharpMT/releases/tag/2.1.7) » JPSDR instead
+- [CropResize 2022-11-19](https://forum.doom9.org/showthread.php?p=1879294#post1879294)
 - ~~[AddGrainC 1.8.4](https://github.com/pinterf/AddGrainC/releases/tag/v1.8.4)~~ » v2.13
 - ~~[AnimeIVTC 2.386 2022-03-20 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/AnimeIVTC.avsi)~~ » v2.13
 - ~~[Average 0.95](https://github.com/pinterf/Average/releases/tag/0.95)~~ » v2.13
 - ~~[AviSynthShader 1.6.6](https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.6)~~ No update needed
-- ~~[Avsresize r14](http://avisynth.nl/index.php/Avsresize)~~ » v2.13
-- ~~[aWarpsharpMT 2.1.6](https://github.com/jpsdr/aWarpSharpMT/releases/tag/2.1.6)~~ » JPSDR instead
-- ~~[CropResize 2022-01-28](https://forum.doom9.org/showthread.php?p=1879294#post1879294)~~ » v2.13
 - ~~[Deblock_QED_MT2 2020.04.06](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Deblock_QED_MT2.avsi)~~ » v2.13
 - ~~[DeHalo_alpha 2021.04.05](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHalo_alpha_mt2.avsi)~~ » v2.13
 - ~~[DeHaloHmod 2.472](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHaloH.avsi)~~ » v2.13
@@ -41,7 +45,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[HQDN3D 1.1.1](https://github.com/Asd-g/AviSynth-hqdn3d/releases/tag/1.1.1)~~ » v2.13
 - ~~[Masktools2 2.2.30](https://github.com/pinterf/masktools/releases/tag/2.2.30)~~ » v2.13
 - ~~[pSharpen 2020.10.31](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/pSharpen.avsi)~~ » v2.13
-- ~~[QTGMC 3.384s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi) *requires vinverse 0.9.4 or above~~ » v2.13
+v2.13
 - ~~[ResizeX v1.0.1 mod 9.40](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/ResizeX.avsi)~~ » v2.13
 - [SMDegrain 3.1.2.116s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/NotSMDegrain.avsi) » wrong link/function
 - ~~[TComb 2.3](https://github.com/pinterf/TComb/releases/tag/v2.3)~~ » v2.13
@@ -75,7 +79,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- ~~[L-SMASH-Works 20220505](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20220505)~~ » v2.13
+- [L-SMASH-Works 20221109](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20221109)
 - ~~[ffms2_6ad7738](https://forum.doom9.org/showthread.php?p=1967796#post1967796)~~ » v2.13
 
 
