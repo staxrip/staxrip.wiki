@@ -32,6 +32,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [Avsresize r19](http://avisynth.nl/index.php/Avsresize)
 - [aWarpsharpMT 2.1.7](https://github.com/jpsdr/aWarpSharpMT/releases/tag/2.1.7) » JPSDR instead
 - [CropResize 2022-11-19](https://forum.doom9.org/showthread.php?p=1879294#post1879294)
+- [LSFmod v2.193 Commits on Oct 21, 2022](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/LSFmod.avsi)
 - ~~[AddGrainC 1.8.4](https://github.com/pinterf/AddGrainC/releases/tag/v1.8.4)~~ » v2.13
 - ~~[AnimeIVTC 2.386 2022-03-20 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/AnimeIVTC.avsi)~~ » v2.13
 - ~~[Average 0.95](https://github.com/pinterf/Average/releases/tag/0.95)~~ » v2.13
