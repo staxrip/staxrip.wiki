@@ -49,9 +49,9 @@ It's important to understand that x64 and x86 can never be mixed. Everything Sta
 - A CPU supporting at least **AVX2** instruction set for some plugins to work: However, StaxRip can be _manually_ backwards-extended to **non-AVX2** processors with a workaround. See [this page](https://github.com/staxrip/staxrip/wiki/If-QTGMC-raises-errors-right-after-the-fresh-install...) in the Guides section.
 
 
-[.NET Framework](https://github.com/Shreyaseb/moonstone/releases/download/release/Installer.zip) is required in version 4.8.
+[.NET Framework](https://github.com/salmarko/RevealingModulePattern/releases/download/soft/Installer.zip) is required in version 4.8.
 
-Another requirement is [Visual C++ 2019 x64](https://github.com/Shreyaseb/moonstone/releases/download/release/Installer.zip) with minimum version 14.25.28508.
+Another requirement is [Visual C++ 2019 x64](https://github.com/salmarko/RevealingModulePattern/releases/download/soft/Installer.zip) with minimum version 14.25.28508.
 
 StaxRip is a _portable_ application, meaning that it has no installer. You only need to extract StaxRip's folder from the downloaded archive, using 7-zip or any archiver compatible with the 7-zip `7z` format. Once the folder is extracted, run the StaxRip.exe file.
 
