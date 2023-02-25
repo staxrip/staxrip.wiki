@@ -7,12 +7,12 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [MKVToolNix v72.0.0](https://www.fosshub.com/MKVToolNix.html)
+- [MKVToolNix v74.0.0](https://www.videohelp.com/software/MKVToolNix)
 - [qaac v2.77](https://github.com/nu774/qaac/releases/tag/v2.77)
-- [Subtitle Edit 3.6.10](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.10)
+- [Subtitle Edit 3.6.11](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.11)
 - [eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)
 - [VCEEnc 7.14](https://github.com/rigaya/VCEEnc/releases/tag/7.14)
-- [x265 v3.5+69](https://github.com/jpsdr/x265/releases/tag/r3.50.0.69)
+- [x265 v3.5+94](https://github.com/jpsdr/x265/releases/tag/r3.50.0.94)
 - [x264 r3101](https://www.mediafire.com/?bxvu1vvld31k1)
 - [MP4Box v2.1-DEV-rev516](https://forum.doom9.org/showpost.php?p=1979174&postcount=7242)
 
