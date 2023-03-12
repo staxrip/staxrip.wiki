@@ -8,7 +8,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - ~~[MKVToolNix v74.0.0](https://mkvtoolnix.download/windows/releases/74.0.0)~~ » v2.14
-- [qaac v2.78](https://github.com/nu774/qaac/releases/tag/v2.78)
+- [qaac v2.79](https://github.com/nu774/qaac/releases/tag/v2.79)
 - [Subtitle Edit 3.6.11](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.11)
 - [eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)
 - ~~[VCEEnc 8.10](https://github.com/rigaya/VCEEnc/releases/tag/8.10)~~ » v2.14
