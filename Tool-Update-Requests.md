@@ -11,7 +11,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [qaac v2.78](https://github.com/nu774/qaac/releases/tag/v2.78)
 - [Subtitle Edit 3.6.11](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.11)
 - [eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)
-- [VCEEnc 8.10](https://github.com/rigaya/VCEEnc/releases/tag/8.10)
+- ~~[VCEEnc 8.10](https://github.com/rigaya/VCEEnc/releases/tag/8.10)~~ » v2.14
 - [x265 v3.5+94](https://github.com/jpsdr/x265/releases/tag/r3.50.0.94)
 - [x264 r3106](https://forum.doom9.org/showpost.php?p=1983501&postcount=35)
 - [MP4Box v2.3-DEV-rev54](https://forum.doom9.org/showpost.php?p=1984248&postcount=43)
