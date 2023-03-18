@@ -32,37 +32,31 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - [Zs_RF_Shared 1.159](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
-- [D2VSource 1.3.0](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.3.0)
-- [JPSDR 3.3.3](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.3.3)
+- [xy-VSFilter v3.2.0.808](https://github.com/pinterf/xy-VSFilter/releases/tag/3.2.0.808)
+- [vsTTempSmooth v1.2.3](https://github.com/Asd-g/AviSynth-vsTTempSmooth/releases/tag/1.2.3)
+- [VSFilterMod v5.2.6](https://github.com/sorayuki/VSFilterMod/releases/tag/r5.2.6)
+- [vsCnr2 v1.0.1](https://github.com/Asd-g/AviSynth-vsCnr2/releases/tag/1.0.1)
+- [TimecodeFPS V1.1.4](https://github.com/Asd-g/TimecodeFPS/releases/tag/1.1.4)
+- [TemporalDegrain2 v2.6.6](https://drive.google.com/file/d/1lRPkk1hKcdhNx5mqR26yQcBOHu4T4vvA/view?usp=share_link)
+- [SVPFlow1,2 v4.3.0.168](https://www.svp-team.com/files/gpl/svpflow-4.3.0.168.zip)
+- [SmoothD2,C vA3](https://www.dropbox.com/s/ui8chlbzopuqs5a/SmoothD2-a3_x64.zip?dl=1)
+- [SharpenersPack v5.1](https://github.com/Dogway/Avisynth-Scripts/blob/master/MIX%20mods/SharpenersPack.avsi)
+- [nnedi3_resize16 AVSI v2022.01.07](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/nnedi3_resize16.avsi)
+- [NicAudio v2.0.6](https://github.com/animeavi/NicAudio/releases/tag/2.0.6)
+- [MiniDeen vR11](https://github.com/HomeOfAviSynthPlusEvolution/MiniDeen/releases/tag/r11)
+- [JPSDR v3.3.3](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.3.3)
+- [f3kdb Neo vR9](https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/tag/r9)
+- [DFTTest Neo vR8](https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/tag/r8)
+- [Depan,Estimate v2.7.45](https://github.com/pinterf/mvtools/releases/tag/2.7.45)
+- [Deblock @9802e03 (2020/08/30)](https://files.videohelp.com/u/223002/Avisynth-Deblock_299792458m_noAVX2req.7z)
+- [D2VSource v1.3.0](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.3.0)
+- [CropResize 2022-11-19](https://files.videohelp.com/u/210984/CropResize%202022-11-19.zip)
+- ChubbyRain2---->ChubbyRain3(https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/ChubbyRain3.avsi)
+- [Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/tag/1.2.5)
+- [AVSTP v1.0.4.1](https://github.com/pinterf/AVSTP/releases)
+- [Avsresize r21](http://avisynth.nl/index.php/Avsresize)
 - [QTGMC 3.384s Commits on Oct 17, 2022](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi) *requires vinverse 0.9.4 or above
-- [Avsresize r19](http://avisynth.nl/index.php/Avsresize)
-- [aWarpsharpMT 2.1.8](https://github.com/jpsdr/aWarpSharpMT/releases/tag/2.1.8) » JPSDR instead
-- [CropResize 2022-11-19](https://forum.doom9.org/showthread.php?p=1879294#post1879294)
 - [LSFmod v2.193 Commits on Oct 21, 2022](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/LSFmod.avsi)
-- ~~[AddGrainC 1.8.4](https://github.com/pinterf/AddGrainC/releases/tag/v1.8.4)~~ » v2.13
-- ~~[AnimeIVTC 2.386 2022-03-20 mod](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/AnimeIVTC.avsi)~~ » v2.13
-- ~~[Average 0.95](https://github.com/pinterf/Average/releases/tag/0.95)~~ » v2.13
-- ~~[AviSynthShader 1.6.6](https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.6)~~ No update needed
-- ~~[Deblock_QED_MT2 2020.04.06](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Deblock_QED_MT2.avsi)~~ » v2.13
-- ~~[DeHalo_alpha 2021.04.05](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHalo_alpha_mt2.avsi)~~ » v2.13
-- ~~[DeHaloHmod 2.472](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/DeHaloH.avsi)~~ » v2.13
-- ~~[DFTTest 1.9.7](https://github.com/pinterf/dfttest/releases/tag/1.9.7)~~ » v2.13
-- ~~[DGMPGDec 2.0.0.7](http://rationalqm.us/dgmpgdec/dgmpgdec.html)~~ » v2.13
-- ~~[FFT3DFilter 2.10](https://github.com/pinterf/fft3dfilter/releases/tag/v2.10)~~ » v2.13
-- ~~[HQDN3D 1.1.1](https://github.com/Asd-g/AviSynth-hqdn3d/releases/tag/1.1.1)~~ » v2.13
-- ~~[Masktools2 2.2.30](https://github.com/pinterf/masktools/releases/tag/2.2.30)~~ » v2.13
-- ~~[pSharpen 2020.10.31](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/pSharpen.avsi)~~ » v2.13
-v2.13
-- ~~[ResizeX v1.0.1 mod 9.40](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/ResizeX.avsi)~~ » v2.13
-- [SMDegrain 3.1.2.116s](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/NotSMDegrain.avsi) » wrong link/function
-- ~~[TComb 2.3](https://github.com/pinterf/TComb/releases/tag/v2.3)~~ » v2.13
-- ~~[TNLMeans 1.1](https://github.com/pinterf/TNLMeans/releases/tag/v1.1)~~ » v2.13
-- ~~[VapourSource 0.2](https://github.com/Beatrice-Raws/VapourSource/releases/tag/0.2)~~ » v2.13
-- ~~[vinverse 0.9.4](https://github.com/Asd-g/vinverse/releases/tag/0.9.4)~~ » v2.13
-- ~~[vscube 1.3](http://rationalqm.us/board/viewtopic.php?f=5&t=463&p=15239#p15239)~~ » v2.13
-
-
-
 
 
 ### New
