@@ -7,12 +7,12 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [7zip 22.01](https://www.7-zip.org/a/7z2201-extra.7z)
+- ~~[7zip 22.01](https://www.7-zip.org/a/7z2201-extra.7z)~~ » Won't be updated
 - [AOMEnc v3.6](https://aomedia.googlesource.com/aom/+/refs/tags/v3.6.0)
 - [chapterEditor 1.36](https://forum.videohelp.com/attachments/69464-1677462162/cE-W(1.36).7z)
 - [eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)
 - [mpv.net v6.0.3.2](https://github.com/mpvnet-player/mpv.net/releases/tag/v6.0.3.2-beta)
-- [NVEnc v7.21](https://github.com/rigaya/NVEnc/releases/tag/7.21)
+- ~~[NVEnc v7.21](https://github.com/rigaya/NVEnc/releases/tag/7.21)~~ » Done in v2.15
 - [qaac v2.79](https://github.com/nu774/qaac/releases/tag/v2.79)
 - [rav1e v0.5.0](https://github.com/xiph/rav1e/releases/tag/v0.6.3)
 - [Subtitle Edit 3.6.11](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.11)
@@ -40,7 +40,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [TemporalDegrain2 v2.6.6](https://drive.google.com/file/d/1lRPkk1hKcdhNx5mqR26yQcBOHu4T4vvA/view?usp=share_link)
 - [SVPFlow1,2 v4.3.0.168](https://www.svp-team.com/files/gpl/svpflow-4.3.0.168.zip)
 - [SmoothD2,C vA3](https://www.dropbox.com/s/ui8chlbzopuqs5a/SmoothD2-a3_x64.zip?dl=1)
-- [SharpenersPack v5.1](https://github.com/Dogway/Avisynth-Scripts/blob/master/MIX%20mods/SharpenersPack.avsi)
+- ~~[SharpenersPack v5.1](https://github.com/Dogway/Avisynth-Scripts/blob/master/MIX%20mods/SharpenersPack.avsi)~~ » Done in v2.15
 - [nnedi3_resize16 AVSI v2022.01.07](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/nnedi3_resize16.avsi)
 - [NicAudio v2.0.6](https://github.com/animeavi/NicAudio/releases/tag/2.0.6)
 - [MiniDeen vR11](https://github.com/HomeOfAviSynthPlusEvolution/MiniDeen/releases/tag/r11)
