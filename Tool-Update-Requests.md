@@ -68,7 +68,10 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- Currently none
+-[AddGrain](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-AddGrain/releases/tag/r10)
+-[adjust](https://github.com/b2eae627-e215-43d7-a534-fd4181d2c7e5)
+-[Bwdif](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Bwdif/releases/tag/r4.1)
+
 
 
 ### New
