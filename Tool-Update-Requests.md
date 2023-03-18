@@ -51,7 +51,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [Deblock @9802e03 (2020/08/30)](https://files.videohelp.com/u/223002/Avisynth-Deblock_299792458m_noAVX2req.7z)
 - [D2VSource v1.3.0](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.3.0)
 - [CropResize 2022-11-19](https://files.videohelp.com/u/210984/CropResize%202022-11-19.zip)
-- ChubbyRain2---->ChubbyRain3(https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/ChubbyRain3.avsi)
+- [ChubbyRain2-->ChubbyRain3](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/ChubbyRain3.avsi)
 - [Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/tag/1.2.5)
 - [AVSTP v1.0.4.1](https://github.com/pinterf/AVSTP/releases)
 - [Avsresize r21](http://avisynth.nl/index.php/Avsresize)
