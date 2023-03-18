@@ -55,7 +55,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/tag/1.2.5)
 - [AVSTP v1.0.4.1](https://github.com/pinterf/AVSTP/releases)
 - [Avsresize r21](http://avisynth.nl/index.php/Avsresize)
-- [QTGMC 3.384s Commits on Oct 17, 2022](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi) *requires vinverse 0.9.4 or above
+- ~~[QTGMC 3.384s Commits on Oct 17, 2022](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/QTGMC.avsi) *requires vinverse 0.9.4 or above~~ » Done in v2.15
 - [LSFmod v2.193 Commits on Oct 21, 2022](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/LSFmod.avsi)
 
 
