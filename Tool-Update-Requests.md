@@ -7,16 +7,21 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- ~~[MKVToolNix v74.0.0](https://mkvtoolnix.download/windows/releases/74.0.0)~~ » v2.14
-- [qaac v2.79](https://github.com/nu774/qaac/releases/tag/v2.79)
-- [Subtitle Edit 3.6.11](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.11)
+- [7zip 22.01](https://www.7-zip.org/a/7z2201-extra.7z)
+- [AOMEnc v3.6](https://aomedia.googlesource.com/aom/+/refs/tags/v3.6.0)
+- [chapterEditor 1.36](https://forum.videohelp.com/attachments/69464-1677462162/cE-W(1.36).7z)
 - [eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)
-- ~~[VCEEnc 8.10](https://github.com/rigaya/VCEEnc/releases/tag/8.10)~~ » v2.14
-- [x265 v3.5+94](https://github.com/jpsdr/x265/releases/tag/r3.50.0.94)
+- [mpv.net v6.0.3.2](https://github.com/mpvnet-player/mpv.net/releases/tag/v6.0.3.2-beta)
+- [NVEnc v7.21](https://github.com/rigaya/NVEnc/releases/tag/7.21)
+- [qaac v2.79](https://github.com/nu774/qaac/releases/tag/v2.79)
+- [rav1e v0.5.0](https://github.com/xiph/rav1e/releases/tag/v0.6.3)
+- [Subtitle Edit 3.6.11](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.11)
+- [SVT-AV1 1.4.1](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.4.1)
+- [VapourSynth R61](https://github.com/vapoursynth/vapoursynth/releases/tag/R61)
 - [x264 r3106](https://forum.doom9.org/showpost.php?p=1983501&postcount=35)
+- [x265 v3.5+94](https://github.com/jpsdr/x265/releases/tag/r3.50.0.94)
 - [MP4Box v2.3-DEV-rev54](https://forum.doom9.org/showpost.php?p=1984248&postcount=43)
 - [FFmpeg v6.0](https://forum.doom9.org/showpost.php?p=1984064&postcount=40)
-
 ### New
 
 - Currently none
