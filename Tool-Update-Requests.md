@@ -8,7 +8,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - ~~[7zip 22.01](https://www.7-zip.org/a/7z2201-extra.7z)~~ » Won't be updated
-- [AOMEnc v3.6](https://aomedia.googlesource.com/aom/+/refs/tags/v3.6.0)
+- [AOMEnc v3.6](https://drive.google.com/drive/folders/1vwGNK8t_7yWnSL_xjWp3a6Ecwg8-1Cyr?usp=sharing)
 - [chapterEditor 1.36](https://forum.videohelp.com/attachments/69464-1677462162/cE-W(1.36).7z)
 - [eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)
 - [mpv.net v6.0.3.2](https://github.com/mpvnet-player/mpv.net/releases/tag/v6.0.3.2-beta)
