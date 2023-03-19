@@ -68,6 +68,20 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [AddGrain](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-AddGrain/releases/tag/r10)
 - [adjust](https://github.com/b2eae627-e215-43d7-a534-fd4181d2c7e5)
 - [Bwdif](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Bwdif/releases/tag/r4.1)
+- [EEDI3m R4](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-EEDI3/releases/tag/r4)
+- [fmtconv R30](https://github.com/EleonoreMizo/fmtconv/releases/tag/r30)
+- [fvsfunc 2022-10-14](https://github.com/Irrational-Encoding-Wizardry/fvsfunc/blob/master/fvsfunc.py)
+- [mcdegrainsharp 2020-11-04](https://gist.github.com/4re/b5399b1801072458fc80/abdc09395b42492bb2793d1199e6ede61b2611c0)
+- [muvsfunc v0.4.0](https://github.com/WolframRhodium/muvsfunc/releases/tag/v0.4.0)
+- [mvmulti v23](https://github.com/dubhater/vapoursynth-mvtools/releases/tag/v23)
+- [mvsfunc R10](https://github.com/HomeOfVapourSynthEvolution/mvsfunc/releases/tag/r10)
+- [nnedi3cl R8](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-NNEDI3CL/releases/tag/r8)
+- [Oyster 2020-05-31](https://github.com/IFeelBloated/Oyster/blob/7d52c78cb1eb27750d503ed6b36cc443d29140bf/Oyster.py)
+- [plum 2021-03-27](https://github.com/IFeelBloated/Plum/blob/647f53a80c4fc2cf26f1d9a56c6c2031554f46d8/Plum.py)
+- [Sangnom R42](https://github.com/dubhater/vapoursynth-sangnom/releases/tag/r42)
+- [taa v0.8.2](https://github.com/HomeOfVapourSynthEvolution/vsTAAmbk/releases/tag/v0.8.2)
+- [TCanny R14](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/tag/r14)
+- [TimeCube v3.1](https://github.com/sekrit-twc/timecube/releases/tag/r3.1)
 
 
 
