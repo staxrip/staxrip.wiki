@@ -6,7 +6,3 @@ Only MSVC builds are working correctly in StaxRip.
 #### Patman Builds Download
 
 https://www.mediafire.com/folder/vkt2ckzjvt0qf/StaxRip_Tools
-
-#### Marco Sousa Builds Download
-
-https://ci.appveyor.com/project/marcomsousa/build-aom/build/artifacts
