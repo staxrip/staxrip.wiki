@@ -18,7 +18,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [SVT-AV1 1.4.1](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.4.1)
 - [VapourSynth R61](https://github.com/vapoursynth/vapoursynth/releases/tag/R61)
 - [x264 r3106](https://forum.doom9.org/showpost.php?p=1983501&postcount=35)
-- [x265 v3.5+94](https://github.com/jpsdr/x265/releases/tag/r3.50.0.94)
+- [x265 v3.5+97](https://github.com/jpsdr/x265/releases/tag/r3.50.0.97)
 - [MP4Box v2.3-DEV-rev67](https://drive.google.com/drive/folders/1UeJbpwq1nkmRw3uZWeCvUfASLnaeych6?usp=sharing)
 - [FFmpeg v6.0](https://forum.doom9.org/showpost.php?p=1984064&postcount=40)
 ### New
