@@ -83,7 +83,7 @@ Support
 
 For bug reports and feature requests, please use the [Issue Tracker](https://github.com/staxrip/staxrip/issues).
 
-Before posting a bug report, please try the most recent [Release Version](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip) first.
+Before posting a bug report, please try the most recent [Release Version](https://github.com/staxrip/staxrip/releases) first.
 
 Usage questions can be asked on the following StaxRip threads.
 
