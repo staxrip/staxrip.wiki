@@ -3,13 +3,12 @@ For AAC encoding, `qaac` requires non-free library files from Apple.
 
 1. Download `iTunes64Setup.exe` from:
 
-[https://www.apple.com/itunes/download/win64](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
+https://www.apple.com/itunes/download/win64
 
 
 2. Download `makeportable2.cmd` from:
 
-[https://drive.google.com/drive/folders/196aPmuqmyHZrRQJF6cpDiQ9T4DFYaeET?usp=sharing](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
-(Unzip `makeportable2.zip`)
+https://drive.google.com/drive/folders/196aPmuqmyHZrRQJF6cpDiQ9T4DFYaeET?usp=sharing
 
 3. Put `iTunes64Setup.exe` and `makeportable2.cmd` in the same folder and run `makeportable2.cmd` in the Command Prompt.
 
