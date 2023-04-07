@@ -12,17 +12,15 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [chapterEditor 1.36](https://forum.videohelp.com/attachments/69464-1677462162/cE-W(1.36).7z)
 - [eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)
 - [mpv.net v6.0.3.2](https://github.com/mpvnet-player/mpv.net/releases/tag/v6.0.3.2-beta)
-- [qaac v2.79](https://github.com/nu774/qaac/releases/tag/v2.79)
 - [rav1e v0.6.3](https://github.com/xiph/rav1e/releases/tag/v0.6.3)
 - [Subtitle Edit 3.6.12](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.12)
 - [SVT-AV1 1.4.1](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.4.1)
-- [VapourSynth R61](https://github.com/vapoursynth/vapoursynth/releases/tag/R61)
+- [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
 - [x264 r3106](https://forum.doom9.org/showpost.php?p=1983501&postcount=35)
 - [x265 v3.5+97](https://github.com/jpsdr/x265/releases/tag/r3.50.0.97)
 - [MP4Box v2.3-DEV-rev67](https://drive.google.com/drive/folders/1UeJbpwq1nkmRw3uZWeCvUfASLnaeych6?usp=sharing)
 - [FFmpeg v6.0](https://forum.doom9.org/showpost.php?p=1984064&postcount=40)
 - [MKVToolNix 75.0.0](https://mkvtoolnix.download/downloads.html#windows)
-- [MediaInfo 23.03](https://mediaarea.net/download/binary/mediainfo-gui/23.03/)
 
 ### New
 
