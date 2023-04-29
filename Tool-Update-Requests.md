@@ -8,13 +8,13 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - ~~[7zip 22.01](https://www.7-zip.org/a/7z2201-extra.7z)~~ » Won't be updated
-- [AOMEnc v3.6](https://drive.google.com/drive/folders/1vwGNK8t_7yWnSL_xjWp3a6Ecwg8-1Cyr?usp=sharing)
+- [AOMEnc v3.6](https://aomedia.googlesource.com/aom/+/refs/tags/v3.6.0)
 - [chapterEditor 1.36](https://forum.videohelp.com/attachments/69464-1677462162/cE-W(1.36).7z)
 - [eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)
 - [mpv.net v6.0.3.2](https://github.com/mpvnet-player/mpv.net/releases/tag/v6.0.3.2-beta)
-- [rav1e v0.6.3](https://github.com/xiph/rav1e/releases/tag/v0.6.3)
+- [rav1e v0.6.4](https://github.com/xiph/rav1e/releases/tag/v0.6.4)
 - [Subtitle Edit 3.6.12](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.12)
-- [SVT-AV1 1.4.1](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.4.1)
+- [SVT-AV1 1.5.0](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.5.0)
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
 - [x264 r3106](https://forum.doom9.org/showpost.php?p=1983501&postcount=35)
 - [x265 v3.5+97](https://github.com/jpsdr/x265/releases/tag/r3.50.0.97)
