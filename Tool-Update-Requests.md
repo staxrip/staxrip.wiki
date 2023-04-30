@@ -26,7 +26,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### New
 
-- [x266 1.8.0](https://github.com/fraunhoferhhi/vvenc/releases/tag/v1.8.0)
+- [H.266 1.8.0](https://github.com/fraunhoferhhi/vvenc/releases/tag/v1.8.0)
 
 
 ## AviSynth requests
