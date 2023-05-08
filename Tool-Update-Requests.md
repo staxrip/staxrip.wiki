@@ -17,10 +17,10 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [Subtitle Edit 3.6.12](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.12)
 - [SVT-AV1 1.5.0](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.5.0)
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
-- [x264 r3106](https://forum.doom9.org/showpost.php?p=1983501&postcount=35)
-- [x265 v3.5+97](https://github.com/jpsdr/x265/releases/tag/r3.50.0.97)
+- [x264 r3107](https://forum.doom9.org/showthread.php?p=1986456#post1986456)
+- [x265 v3.5+101](https://github.com/jpsdr/x265/releases)
 - [MP4Box v2.3-DEV-rev221](https://drive.google.com/file/d/1Lr23-yOMNC7ju8hG8Htbzo86pL_2Yao9)
-- [FFmpeg v6.0](https://forum.doom9.org/showpost.php?p=1984064&postcount=40)
+- [FFmpeg v6.0](https://jeremylee.sh/bins/)
 - [MKVToolNix 76.0.0](https://mkvtoolnix.download/downloads.html#windows)
 - [NVEnc 7.24](https://github.com/rigaya/NVEnc/releases/tag/7.24)
 
