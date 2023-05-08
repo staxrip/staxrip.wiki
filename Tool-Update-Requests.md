@@ -79,6 +79,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [mvmulti v23](https://github.com/dubhater/vapoursynth-mvtools/releases/tag/v23)
 - [mvsfunc R10](https://github.com/HomeOfVapourSynthEvolution/mvsfunc/releases/tag/r10)
 - [nnedi3cl R8](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-NNEDI3CL/releases/tag/r8)
+- [nnedi3_rpow2 v1.1](https://gist.github.com/4re/342624c9e1a144a696c6)
 - [Oyster 2020-05-31](https://github.com/IFeelBloated/Oyster/blob/7d52c78cb1eb27750d503ed6b36cc443d29140bf/Oyster.py)
 - [plum 2021-03-27](https://github.com/IFeelBloated/Plum/blob/647f53a80c4fc2cf26f1d9a56c6c2031554f46d8/Plum.py)
 - [Sangnom R42](https://github.com/dubhater/vapoursynth-sangnom/releases/tag/r42)
