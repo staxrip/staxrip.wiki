@@ -14,15 +14,15 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)
 - [mpv.net v6.0.3.2](https://github.com/mpvnet-player/mpv.net/releases/tag/v6.0.3.2-beta)
 - [rav1e v0.6.4](https://github.com/xiph/rav1e/releases/tag/v0.6.4)
-- [Subtitle Edit 3.6.12](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.12)
+- ~~[Subtitle Edit 3.6.13](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.13)~~ » Updated
 - [SVT-AV1 1.5.0](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.5.0)
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
 - [x264 r3107](https://forum.doom9.org/showthread.php?p=1986456#post1986456)
 - [x265 v3.5+101](https://github.com/jpsdr/x265/releases)
 - [MP4Box v2.3-DEV-rev221](https://drive.google.com/file/d/1Lr23-yOMNC7ju8hG8Htbzo86pL_2Yao9)
-- [FFmpeg v6.0](https://jeremylee.sh/bins/)
-- [MKVToolNix 76.0.0](https://mkvtoolnix.download/downloads.html#windows)
-- [NVEnc 7.24](https://github.com/rigaya/NVEnc/releases/tag/7.24)
+- ~~[FFmpeg v6.0](https://jeremylee.sh/bins/)~~ » Updated
+- ~~[MKVToolNix 76.0.0](https://mkvtoolnix.download/downloads.html#windows)~~ » Updated
+- ~~[NVEnc 7.25](https://github.com/rigaya/NVEnc/releases/tag/7.25)~~ » Updated
 
 ### New
 
