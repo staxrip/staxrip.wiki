@@ -33,7 +33,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 - ~~[SMDegrain v4.4.0d](https://github.com/Dogway/Avisynth-Scripts/tree/master/SMDegrain)~~ » Updated
-- [Zs_RF_Shared 1.159](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)
+- ~~[Zs_RF_Shared 1.161](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)~~ » Updated
 - [xy-VSFilter v3.2.0.808](https://github.com/pinterf/xy-VSFilter/releases/tag/3.2.0.808)
 - [vsTTempSmooth v1.2.3](https://github.com/Asd-g/AviSynth-vsTTempSmooth/releases/tag/1.2.3)
 - [VSFilterMod v5.2.6](https://github.com/sorayuki/VSFilterMod/releases/tag/r5.2.6)
