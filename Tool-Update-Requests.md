@@ -13,7 +13,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[DGIndex 2.0.0.8](https://www.rationalqm.us/dgmpgdec/dgmpgdec2008.zip)~~ » Updated
 - ~~[eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)~~ » Updated
 - ~~[mpv.net v6.0.3.2](https://github.com/mpvnet-player/mpv.net/releases/tag/v6.0.3.2-beta)~~ » Updated
-- [rav1e v0.6.4](https://github.com/xiph/rav1e/releases/tag/v0.6.4)
+- ~~[rav1e v0.6.4](https://github.com/xiph/rav1e/releases/tag/v0.6.4)~~ » Updated
 - ~~[Subtitle Edit 3.6.13](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.13)~~ » Updated
 - ~~[SVT-AV1 1.5.0](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.5.0)~~ » Updated
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
@@ -34,9 +34,8 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 - ~~[SMDegrain v4.4.0d](https://github.com/Dogway/Avisynth-Scripts/tree/master/SMDegrain)~~ » Updated
 - ~~[Zs_RF_Shared 1.161](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)~~ » Updated
-- [xy-VSFilter v3.2.0.808](https://github.com/pinterf/xy-VSFilter/releases/tag/3.2.0.808)
-- [vsTTempSmooth v1.2.3](https://github.com/Asd-g/AviSynth-vsTTempSmooth/releases/tag/1.2.3)
-- [VSFilterMod v5.2.6](https://github.com/sorayuki/VSFilterMod/releases/tag/r5.2.6)
+- ~~[xy-VSFilter v3.2.0.808](https://github.com/pinterf/xy-VSFilter/releases/tag/3.2.0.808)~~ » Updated
+- ~~[vsTTempSmooth v1.2.3](https://github.com/Asd-g/AviSynth-vsTTempSmooth/releases/tag/1.2.3)~~ » Updated
 - [vsCnr2 v1.0.1](https://github.com/Asd-g/AviSynth-vsCnr2/releases/tag/1.0.1)
 - [TimecodeFPS V1.1.4](https://github.com/Asd-g/TimecodeFPS/releases/tag/1.1.4)
 - [TemporalDegrain2 v2.6.6](https://drive.google.com/file/d/1lRPkk1hKcdhNx5mqR26yQcBOHu4T4vvA/view?usp=share_link)
@@ -98,6 +97,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
+- ~~[VSFilterMod v5.2.6](https://github.com/sorayuki/VSFilterMod/releases/tag/r5.2.6)~~ » Updated
 - [L-SMASH-Works 20230220](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20230220)
 - [ffms2_r1360](https://forum.doom9.org/showpost.php?p=1986154&postcount=2749)
 
