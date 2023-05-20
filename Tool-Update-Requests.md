@@ -36,9 +36,9 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[Zs_RF_Shared 1.161](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/Zs_RF_Shared.avsi)~~ » Updated
 - ~~[xy-VSFilter v3.2.0.808](https://github.com/pinterf/xy-VSFilter/releases/tag/3.2.0.808)~~ » Updated
 - ~~[vsTTempSmooth v1.2.3](https://github.com/Asd-g/AviSynth-vsTTempSmooth/releases/tag/1.2.3)~~ » Updated
-- [vsCnr2 v1.0.1](https://github.com/Asd-g/AviSynth-vsCnr2/releases/tag/1.0.1)
-- [TimecodeFPS V1.1.4](https://github.com/Asd-g/TimecodeFPS/releases/tag/1.1.4)
-- [TemporalDegrain2 v2.6.6](https://drive.google.com/file/d/1lRPkk1hKcdhNx5mqR26yQcBOHu4T4vvA/view?usp=share_link)
+- ~~[vsCnr2 v1.0.1](https://github.com/Asd-g/AviSynth-vsCnr2/releases/tag/1.0.1)~~ » Updated
+- ~~[TimecodeFPS V1.1.4](https://github.com/Asd-g/TimecodeFPS/releases/tag/1.1.4)~~ » Updated
+- ~~[TemporalDegrain2 v2.6.6](https://drive.google.com/file/d/1lRPkk1hKcdhNx5mqR26yQcBOHu4T4vvA/view?usp=share_link)~~ » Updated
 - [SVPFlow1,2 v4.3.0.168](https://www.svp-team.com/files/gpl/svpflow-4.3.0.168.zip)
 - [SmoothD2,C vA3](https://www.dropbox.com/s/ui8chlbzopuqs5a/SmoothD2-a3_x64.zip?dl=1)
 - [nnedi3_resize16 AVSI v2022.01.07](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/nnedi3_resize16.avsi)
