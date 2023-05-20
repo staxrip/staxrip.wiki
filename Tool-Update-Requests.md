@@ -17,8 +17,8 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[Subtitle Edit 3.6.13](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.13)~~ » Updated
 - ~~[SVT-AV1 1.5.0](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.5.0)~~ » Updated
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
-- ~~[x264 r3107](https://forum.doom9.org/showthread.php?p=1986456#post1986456)~~ » Update so nicht möglich
-- ~~[x265 v3.5+101](https://github.com/jpsdr/x265/releases)~~ » Update so nicht möglich
+- ~~[x264 r3107](https://forum.doom9.org/showthread.php?p=1986456#post1986456)~~ » Update not possible, coming soon
+- ~~[x265 v3.5+101](https://github.com/jpsdr/x265/releases)~~ » Update not possible, coming soon
 - ~~[MP4Box v2.3-DEV-rev221](https://drive.google.com/file/d/1Lr23-yOMNC7ju8hG8Htbzo86pL_2Yao9)~~ » Updated
 - ~~[FFmpeg v6.0](https://jeremylee.sh/bins/)~~ » Updated
 - ~~[MKVToolNix 76.0.0](https://mkvtoolnix.download/downloads.html#windows)~~ » Updated
