@@ -43,14 +43,12 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[SmoothD2,C vA3](https://www.dropbox.com/s/ui8chlbzopuqs5a/SmoothD2-a3_x64.zip?dl=1)~~ » Updated
 - [nnedi3_resize16 AVSI v2022.01.07](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/nnedi3_resize16.avsi)
 - [NicAudio v2.0.6](https://github.com/animeavi/NicAudio/releases/tag/2.0.6)
-- [MiniDeen vR11](https://github.com/HomeOfAviSynthPlusEvolution/MiniDeen/releases/tag/r11)
 - ~~[JPSDR v3.3.4](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.3.4)~~ » Updated
-- [f3kdb Neo vR9](https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/tag/r9)
-- [DFTTest Neo vR8](https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/tag/r8)
+- ~~[DFTTest Neo vR8](https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/tag/r8)~~ » Updated
 - [Depan,Estimate v2.7.45](https://github.com/pinterf/mvtools/releases/tag/2.7.45)
 - [Deblock @9802e03 (2020/08/30)](https://files.videohelp.com/u/223002/Avisynth-Deblock_299792458m_noAVX2req.7z)
 - [D2VSource v1.3.0](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.3.0)
-- [CropResize 2022-11-19](https://files.videohelp.com/u/210984/CropResize%202022-11-19.zip)
+- ~~[CropResize 2022-11-19](https://files.videohelp.com/u/210984/CropResize%202022-11-19.zip)~~ » Updated
 - [ChubbyRain2-->ChubbyRain3](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/ChubbyRain3.avsi)
 - [Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/tag/1.2.5)
 - [AVSTP v1.0.4.1](https://github.com/pinterf/AVSTP/releases)
@@ -97,9 +95,11 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- ~~[VSFilterMod v5.2.6](https://github.com/sorayuki/VSFilterMod/releases/tag/r5.2.6)~~ » Updated
-- [L-SMASH-Works 20230220](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20230220)
+- ~~[f3kdb Neo vR9](https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/tag/r9)~~ » Updated
 - [ffms2_r1360](https://forum.doom9.org/showpost.php?p=1986154&postcount=2749)
+- [L-SMASH-Works 20230220](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20230220)
+- ~~[MiniDeen vR11](https://github.com/HomeOfAviSynthPlusEvolution/MiniDeen/releases/tag/r11)~~ » Updated
+- ~~[VSFilterMod v5.2.6](https://github.com/sorayuki/VSFilterMod/releases/tag/r5.2.6)~~ » Updated
 
 
 ### New
