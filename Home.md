@@ -49,9 +49,9 @@ It's important to understand that x64 and x86 can never be mixed. Everything Sta
 - A CPU supporting at least **AVX2** instruction set for some plugins to work: However, StaxRip can be _manually_ backwards-extended to **non-AVX2** processors with a workaround. See [this page](https://github.com/staxrip/staxrip/wiki/If-QTGMC-raises-errors-right-after-the-fresh-install...) in the Guides section.
 
 
-[.NET Framework](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip) is required in version 4.8.
+[.NET Framework](https://download.visualstudio.microsoft.com/download/pr/6f083c7e-bd40-44d4-9e3f-ffba71ec8b09/d05099507287c103a91bb68994498bde/ndp481-web.exe) is required in version 4.8.
 
-Another requirement is [Visual C++ 2019 x64](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip) with minimum version 14.25.28508.
+Another requirement is [Visual C++ 2022 x64](https://download.visualstudio.microsoft.com/download/pr/eaab1f82-787d-4fd7-8c73-f782341a0c63/917C37D816488545B70AFFD77D6E486E4DD27E2ECE63F6BBAAF486B178B2B888/VC_redist.x64.exe) with minimum version 14.30.30401.
 
 StaxRip is a _portable_ application, meaning that it has no installer. You only need to extract StaxRip's folder from the downloaded archive, using 7-zip or any archiver compatible with the 7-zip `7z` format. Once the folder is extracted, run the StaxRip.exe file.
 
