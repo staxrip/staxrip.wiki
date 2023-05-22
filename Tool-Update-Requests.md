@@ -7,7 +7,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- ~~[7zip 22.01](https://www.7-zip.org/a/7z2201-extra.7z)~~ » Won't be updated
+- ~~[7zip 23.00](https://7-zip.org/a/7z2300-extra.7z)~~ » Won't be updated
 - ~~[AOMEnc v3.6.1](https://aomedia.googlesource.com/aom/+/refs/tags/v3.6.1)~~ » Updated to v3.6.0
 - ~~[chapterEditor 1.37](https://forum.videohelp.com/attachments/70383-1681601598/cE-W(1.37).7z)~~ » Updated
 - ~~[DGIndex 2.0.0.8](https://www.rationalqm.us/dgmpgdec/dgmpgdec2008.zip)~~ » Updated
