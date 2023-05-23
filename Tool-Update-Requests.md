@@ -19,7 +19,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
 - ~~[x264 r3107](https://forum.doom9.org/showthread.php?p=1986456#post1986456)~~ » Update not possible, coming soon
 - [x265 v3.5+103](https://github.com/jpsdr/x265/releases/tag/r3.50.103)
-- [MP4Box v2.3-DEV-rev268](https://drive.google.com/file/d/1eID3PddEMY0q9GK6xEzFTMOyqfnq1wxi)
+- ~~[MP4Box v2.3-DEV-rev268](https://drive.google.com/file/d/1eID3PddEMY0q9GK6xEzFTMOyqfnq1wxi)~~ » Updated to v2.3-DEV-rev267-ga6ae93532
 - ~~[FFmpeg v6.0](https://jeremylee.sh/bins/)~~ » Updated
 - ~~[MKVToolNix 76.0.0](https://mkvtoolnix.download/downloads.html#windows)~~ » Updated
 - ~~[NVEnc 7.25](https://github.com/rigaya/NVEnc/releases/tag/7.25)~~ » Updated
