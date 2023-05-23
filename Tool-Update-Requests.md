@@ -53,7 +53,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/tag/1.2.5)~~ » Updated
 - ~~[AVSTP v1.0.4.1](https://github.com/pinterf/AVSTP/releases)~~ » Updated
 - ~~[Avsresize r21](http://avisynth.nl/index.php/Avsresize)~~ » Updated
-- [LSFmod v2.193 Commits on Oct 21, 2022](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/LSFmod.avsi)
+- ~~[LSFmod v2.193 Commits on Oct 21, 2022](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/LSFmod.avsi)~~ » Updated
 
 
 ### New
