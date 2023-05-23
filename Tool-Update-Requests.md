@@ -13,7 +13,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[DGIndex 2.0.0.8](https://www.rationalqm.us/dgmpgdec/dgmpgdec2008.zip)~~ » Updated
 - ~~[eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)~~ » Updated
 - ~~[mpv.net v6.0.3.2](https://github.com/mpvnet-player/mpv.net/releases/tag/v6.0.3.2-beta)~~ » Updated
-- [rav1e v0.6.6](https://github.com/xiph/rav1e/releases/tag/v0.6.6)
+- ~~[rav1e v0.6.6](https://github.com/xiph/rav1e/releases/tag/v0.6.6)~~ » Updated
 - ~~[Subtitle Edit 3.6.13](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.13)~~ » Updated
 - ~~[SVT-AV1 1.5.0](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.5.0)~~ » Updated
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
