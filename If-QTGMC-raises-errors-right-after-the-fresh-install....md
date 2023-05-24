@@ -10,7 +10,7 @@ In that case, you need to check what kind of `AVX` related instructions your CPU
 
 If your CPU supports up to `AVX` only, then replace the original `plugins_JPSDR.dll` with an `AVX` version as follows:
 
-1. Download `plugins_JPSDR_vX_X_X.7z` from [here](https://github.com/Shreyaseb/moonstone/releases/download/release/Installer.zip).
+1. Download `plugins_JPSDR_vX_X_X.7z` from [here](https://github.com/jpsdr/plugins_JPSDR/releases).
 
 2. Unzip it and replace the original `plugins_JPSDR.dll` in `<StaxRip-Folder>\Apps\Plugins\AVS\JPSDR\` with the one in `plugins_JPSDR_vX_X_X\x64\Release_W7_AVX\`.
 
