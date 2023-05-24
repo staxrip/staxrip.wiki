@@ -42,7 +42,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[SVPFlow1,2 v4.3.0.168](https://www.svp-team.com/files/gpl/svpflow-4.3.0.168.zip)~~ » Updated
 - ~~[SmoothD2,C vA3](https://www.dropbox.com/s/ui8chlbzopuqs5a/SmoothD2-a3_x64.zip?dl=1)~~ » Updated
 - ~~[nnedi3_resize16 AVSI v2022.01.07](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/nnedi3_resize16.avsi)~~ » Updated
-- [NicAudio v2.0.6](https://github.com/animeavi/NicAudio/releases/tag/2.0.6)
+- ~~[NicAudio v2.0.6](https://github.com/animeavi/NicAudio/releases/tag/2.0.6)~~ » Updated
 - ~~[JPSDR v3.3.4](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.3.4)~~ » Updated
 - ~~[DFTTest Neo vR8](https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/tag/r8)~~ » Updated
 - ~~[Depan,Estimate v2.7.45](https://github.com/pinterf/mvtools/releases/tag/2.7.45)~~ » Already updated in v2.7.0 (2021-07-25)
