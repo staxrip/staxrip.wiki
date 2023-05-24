@@ -97,7 +97,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 - ~~[f3kdb Neo vR9](https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/tag/r9)~~ » Updated
 - [ffms2_r1360](https://forum.doom9.org/showpost.php?p=1986154&postcount=2749)
-- [L-SMASH-Works 20230220](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20230220)
+- [L-SMASH-Works 20230507](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases)
 - ~~[MiniDeen vR11](https://github.com/HomeOfAviSynthPlusEvolution/MiniDeen/releases/tag/r11)~~ » Updated
 - ~~[VSFilterMod v5.2.6](https://github.com/sorayuki/VSFilterMod/releases/tag/r5.2.6)~~ » Updated
 
