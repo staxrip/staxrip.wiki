@@ -10,6 +10,8 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
+**Please Do Not Request 7zip update, it has license problem so can't Update it.**
+
 - [AOMEnc v3.6.1](https://aomedia.googlesource.com/aom/+/refs/tags/v3.6.1)
 - ~~[chapterEditor 1.37](https://forum.videohelp.com/attachments/70383-1681601598/cE-W(1.37).7z)~~ » Updated
 - ~~[DGIndex 2.0.0.8](https://www.rationalqm.us/dgmpgdec/dgmpgdec2008.zip)~~ » Updated
