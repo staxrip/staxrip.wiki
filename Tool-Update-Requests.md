@@ -41,12 +41,12 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[TemporalDegrain2 v2.6.6](https://drive.google.com/file/d/1lRPkk1hKcdhNx5mqR26yQcBOHu4T4vvA/view?usp=share_link)~~ » Updated
 - ~~[SVPFlow1,2 v4.3.0.168](https://www.svp-team.com/files/gpl/svpflow-4.3.0.168.zip)~~ » Updated
 - ~~[SmoothD2,C vA3](https://www.dropbox.com/s/ui8chlbzopuqs5a/SmoothD2-a3_x64.zip?dl=1)~~ » Updated
-- [nnedi3_resize16 AVSI v2022.01.07](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/nnedi3_resize16.avsi)
+- ~~[nnedi3_resize16 AVSI v2022.01.07](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/nnedi3_resize16.avsi)~~ » Updated
 - [NicAudio v2.0.6](https://github.com/animeavi/NicAudio/releases/tag/2.0.6)
 - ~~[JPSDR v3.3.4](https://github.com/jpsdr/plugins_JPSDR/releases/tag/3.3.4)~~ » Updated
 - ~~[DFTTest Neo vR8](https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/tag/r8)~~ » Updated
-- [Depan,Estimate v2.7.45](https://github.com/pinterf/mvtools/releases/tag/2.7.45)
-- [Deblock @9802e03 (2020/08/30)](https://files.videohelp.com/u/223002/Avisynth-Deblock_299792458m_noAVX2req.7z)
+- ~~[Depan,Estimate v2.7.45](https://github.com/pinterf/mvtools/releases/tag/2.7.45)~~ » Already updated in v2.7.0 (2021-07-25)
+- ~~[Deblock @9802e03 (2020/08/30)](https://files.videohelp.com/u/223002/Avisynth-Deblock_299792458m_noAVX2req.7z)~~ » Updated
 - ~~[D2VSource v1.3.0](https://github.com/Asd-g/MPEG2DecPlus/releases/tag/1.3.0)~~ » Updated
 - ~~[CropResize 2022-11-19](https://files.videohelp.com/u/210984/CropResize%202022-11-19.zip)~~ » Updated
 - ~~[ChubbyRain2-->ChubbyRain3](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.5%20and%20up/ChubbyRain3.avsi)~~ » Updated
