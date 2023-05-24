@@ -2,6 +2,9 @@ In this Wiki page you can request tool updates or new tools you would like to be
 
 You can also request new video filter profiles for the filter menu. However, _only requests with working script code will be accepted_.
 
+***Please note, that 7-zip can't be updated due to license reasons.***
+
+---------------------
 
 ## App requests
 
