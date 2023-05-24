@@ -6,7 +6,7 @@ it is highly probable that your CPU does not support `AVX2`.
 
 Starting in v2.5.0, StaxRip ships with a `JPSDR` build that requires your CPU to be able to run `AVX2` instructions. Since `QTGMC` depends on `JPSDR`, it will raise an error if your CPU cannot run `AVX2` instructions called by `JPSDR`.
 
-In that case, you need to check what kind of `AVX` related instructions your CPU is capable of processing with the help of [CPU-Z](https://www.cpuid.com/downloads/cpu-z/cpu-z_2.05-en.zip). (The portable ZIP·ENGLISH version is recommended.)
+In that case, you need to check what kind of `AVX` related instructions your CPU is capable of processing with the help of [CPU-Z](https://download.cpuid.com/cpu-z/cpu-z_2.05-en.zip). (The portable ZIP·ENGLISH version is recommended.)
 
 If your CPU supports up to `AVX` only, then replace the original `plugins_JPSDR.dll` with an `AVX` version as follows:
 
