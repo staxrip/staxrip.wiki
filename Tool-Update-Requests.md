@@ -11,7 +11,8 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - [AOMEnc v3.6.1](https://aomedia.googlesource.com/aom/+/refs/tags/v3.6.1)
-- ~~[chapterEditor 1.37](https://forum.videohelp.com/attachments/70383-1681601598/cE-W(1.37).7z)~~ » Updated
+- [chapterEditor 1.38](https://forum.videohelp.com/attachments/71575-1686256027/cE-W(1.38).7z)
+- [MediaInfo v23.04](https://mediaarea.net/download/binary/mediainfo-gui/23.04/MediaInfo_GUI_23.04_Windows_x64_WithoutInstaller.7z)
 - ~~[DGIndex 2.0.0.8](https://www.rationalqm.us/dgmpgdec/dgmpgdec2008.zip)~~ » Updated
 - ~~[eac3to v3.36](https://forum.doom9.org/showpost.php?p=1004685&postcount=1)~~ » Updated
 - ~~[mpv.net v6.0.3.2](https://github.com/mpvnet-player/mpv.net/releases/tag/v6.0.3.2-beta)~~ » Updated
@@ -23,7 +24,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [x265 v3.5+103](https://github.com/jpsdr/x265/releases/tag/r3.50.103)
 - ~~[MP4Box v2.3-DEV-rev268](https://drive.google.com/file/d/1eID3PddEMY0q9GK6xEzFTMOyqfnq1wxi)~~ » Updated to v2.3-DEV-rev267-ga6ae93532
 - ~~[FFmpeg v6.0](https://jeremylee.sh/bins/)~~ » Updated
-- ~~[MKVToolNix 76.0.0](https://mkvtoolnix.download/downloads.html#windows)~~ » Updated
+- [MKVToolNix 77.0.0](https://mkvtoolnix.download/downloads.html#windows)~~
 - ~~[NVEnc 7.25](https://github.com/rigaya/NVEnc/releases/tag/7.25)~~ » Updated
 
 ### New
