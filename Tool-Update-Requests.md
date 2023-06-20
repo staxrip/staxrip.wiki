@@ -29,7 +29,10 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 - [Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/download/1.2.5/BWDIF-1.2.5.7z)
-
+- [CropResize 2023-06-02](https://files.videohelp.com/u/210984/CropResize%202023-06-02.zip)
+- [DePan+DePanEstimate 2.7.44](https://github.com/pinterf/mvtools/releases/tag/2.7.44)
+- [edi_rpow2 AVSI 1.0 mod 87](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/edi_rpow2.avsi)
+- [ExTools 10.2](https://github.com/Dogway/Avisynth-Scripts/blob/master/ExTools.avsi)
 
 ### New
 
