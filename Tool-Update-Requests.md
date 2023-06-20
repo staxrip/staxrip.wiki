@@ -18,7 +18,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[mpv.net v6.0.3.2](https://github.com/mpvnet-player/mpv.net/releases/tag/v6.0.3.2-beta)~~ » Updated
 - ~~[rav1e v0.6.6](https://github.com/xiph/rav1e/releases/tag/v0.6.6)~~ » Updated
 - ~~[Subtitle Edit 3.6.13](https://github.com/SubtitleEdit/subtitleedit/releases/tag/3.6.13)~~ » Updated
-- ~~[SVT-AV1 1.5.0](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.5.0)~~ » Updated
+- ~~[SVT-AV1 1.6.0](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.6.0)~~ » Updated
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
 - [x264 r3107](https://forum.doom9.org/showthread.php?p=1986456#post1986456) » Update not possible, coming soon
 - [x265 v3.5+103](https://github.com/jpsdr/x265/releases/tag/r3.50.103) » Update not possible, coming soon
