@@ -65,7 +65,11 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [Plum 20210327](https://github.com/IFeelBloated/Plum/blob/647f53a80c4fc2cf26f1d9a56c6c2031554f46d8/Plum.py)
 - [resamplehq 20210112](https://github.com/4re/resamplehq/blob/master/resamplehq.py)
 - [SVPFlow 1,2 v4.3.0.168](https://www.svp-team.com/files/gpl/svpflow-4.3.0.168.zip)
-
+- [TTempSmooth r4.1](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TTempSmooth/releases/tag/r4.1)
+- [vcmod 20200902](http://www.avisynth.nl/users/vcmohan/vcmod/vcmod.7z)
+- [Vine 20200713](https://github.com/IFeelBloated/Vine/blob/b8285e8d17f020bdae8ab722dbf33a0e91763dca/Vine.py)
+- [Yadifmod 20181201](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Yadifmod/tree/085d75bba8f53b83c2131e06df7739b9671d253b)
+- [znedi3 r2.1](https://github.com/sekrit-twc/znedi3/releases/tag/r2.1)
 ### New
 
 - Currently none
