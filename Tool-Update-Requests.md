@@ -45,24 +45,26 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 - [AddGrain](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-AddGrain/releases/tag/r10)
 - [adjust](https://github.com/b2eae627-e215-43d7-a534-fd4181d2c7e5)
-- [Bwdif](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Bwdif/releases/tag/r4.1)
+- [Bwdif r4.1](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Bwdif/releases/tag/r4.1)
 - [EEDI3m R4](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-EEDI3/releases/tag/r4)
 - [fmtconv R30](https://github.com/EleonoreMizo/fmtconv/releases/tag/r30)
-- [fvsfunc 2022-10-14](https://github.com/Irrational-Encoding-Wizardry/fvsfunc/blob/master/fvsfunc.py)
-- [mcdegrainsharp 2020-11-04](https://gist.github.com/4re/b5399b1801072458fc80/abdc09395b42492bb2793d1199e6ede61b2611c0)
-- [muvsfunc v0.4.0](https://github.com/WolframRhodium/muvsfunc/releases/tag/v0.4.0)
+- [fvsfunc 20221014](https://github.com/Irrational-Encoding-Wizardry/fvsfunc/blob/master/fvsfunc.py)
 - [mvmulti v23](https://github.com/dubhater/vapoursynth-mvtools/releases/tag/v23)
 - [mvsfunc R10](https://github.com/HomeOfVapourSynthEvolution/mvsfunc/releases/tag/r10)
 - [nnedi3cl R8](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-NNEDI3CL/releases/tag/r8)
 - [nnedi3_rpow2 v1.1](https://gist.github.com/4re/342624c9e1a144a696c6)
-- [Oyster 2020-05-31](https://github.com/IFeelBloated/Oyster/blob/7d52c78cb1eb27750d503ed6b36cc443d29140bf/Oyster.py)
-- [plum 2021-03-27](https://github.com/IFeelBloated/Plum/blob/647f53a80c4fc2cf26f1d9a56c6c2031554f46d8/Plum.py)
 - [Sangnom R42](https://github.com/dubhater/vapoursynth-sangnom/releases/tag/r42)
 - [taa v0.8.2](https://github.com/HomeOfVapourSynthEvolution/vsTAAmbk/releases/tag/v0.8.2)
 - [TCanny R14](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/tag/r14)
 - [TimeCube v3.1](https://github.com/sekrit-twc/timecube/releases/tag/r3.1)
-
-
+- [FillBorders 20210613](https://github.com/dubhater/vapoursynth-fillborders/commit/78fe68044fe3414ce8061bf811a235e29c8f7d9d)
+- [L-SMASH-Works 20230611](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20230611)
+- [mcdegrainsharp 20201104](https://gist.github.com/4re/b5399b1801072458fc80/abdc09395b42492bb2793d1199e6ede61b2611c0)
+- [muvsfunc 2023-05-24](https://github.com/WolframRhodium/muvsfunc/blob/b3ac7a442d75d568b851b4cd4734571bb370d7bc/muvsfunc.py)
+- [Oyster 20200531](https://github.com/IFeelBloated/Oyster/blob/7d52c78cb1eb27750d503ed6b36cc443d29140bf/Oyster.py)
+- [Plum 20210327](https://github.com/IFeelBloated/Plum/blob/647f53a80c4fc2cf26f1d9a56c6c2031554f46d8/Plum.py)
+- [resamplehq 20210112](https://github.com/4re/resamplehq/blob/master/resamplehq.py)
+- [SVPFlow 1,2 v4.3.0.168](https://www.svp-team.com/files/gpl/svpflow-4.3.0.168.zip)
 
 ### New
 
