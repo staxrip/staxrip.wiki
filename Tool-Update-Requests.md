@@ -10,7 +10,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [AOMEnc v3.6.1](https://aomedia.googlesource.com/aom/+/refs/tags/v3.6.1)
+- [AOMEnc v3.6.1](https://aomedia.googlesource.com/aom/+/refs/tags/v3.6.1) [3.6.1](https://jeremylee.sh/bins/)
 - [chapterEditor 1.38](https://forum.videohelp.com/attachments/71575-1686256027/cE-W(1.38).7z)
 - [MediaInfo v23.04](https://mediaarea.net/download/binary/mediainfo-gui/23.04/MediaInfo_GUI_23.04_Windows_x64_WithoutInstaller.7z)
 - [SVT-AV1 1.6.0](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.6.0)
