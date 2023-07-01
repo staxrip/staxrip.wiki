@@ -75,7 +75,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - [ffms2_r1360](https://forum.doom9.org/showpost.php?p=1986154&postcount=2749)
-- [L-SMASH-Works 20230507](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases)
+- [L-SMASH-Works 20230611](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases)
 
 
 ### New
