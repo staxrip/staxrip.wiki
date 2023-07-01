@@ -11,14 +11,11 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - [AOMEnc v3.6.1](https://aomedia.googlesource.com/aom/+/refs/tags/v3.6.1)   [AOMEnc v3.6.1](https://jeremylee.sh/bins/)
-- [chapterEditor 1.38](https://forum.videohelp.com/attachments/71575-1686256027/cE-W(1.38).7z)
-- [MediaInfo v23.04](https://mediaarea.net/download/binary/mediainfo-gui/23.04/MediaInfo_GUI_23.04_Windows_x64_WithoutInstaller.7z)
 - [SVT-AV1 1.6.0](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.6.0)
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
 - [x264 r3107](https://forum.doom9.org/showthread.php?p=1986456#post1986456) » Update not possible, coming soon
 - [x265 v3.5+103](https://github.com/jpsdr/x265/releases/tag/r3.50.103) » Update not possible, coming soon
 - [MP4Box v2.3-DEV-rev370](https://drive.google.com/file/d/1jgn1zt-P02zklJbsTIDw6KDgIkp5aTbY)
-- [MKVToolNix 77.0.0](https://mkvtoolnix.download/downloads.html#windows)
 
 ### New
 
@@ -28,11 +25,9 @@ You can also request new video filter profiles for the filter menu. However, _on
 ## AviSynth requests
 
 ### Existing
-- [Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/download/1.2.5/BWDIF-1.2.5.7z)
-- [CropResize 2023-06-02](https://files.videohelp.com/u/210984/CropResize%202023-06-02.zip)
+- ~~[Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/download/1.2.5/BWDIF-1.2.5.7z)~~ » see https://github.com/staxrip/staxrip/blob/master/Changelog.md#v2200-2023-06-07
 - [DePan+DePanEstimate 2.7.44](https://github.com/pinterf/mvtools/releases/tag/2.7.44)
 - [edi_rpow2 AVSI 1.0 mod 87](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/edi_rpow2.avsi)
-- [ExTools 10.2](https://github.com/Dogway/Avisynth-Scripts/blob/master/ExTools.avsi)
 
 ### New
 
