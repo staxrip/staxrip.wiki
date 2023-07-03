@@ -1,4 +1,6 @@
-This page is based on the StaxRip version 2.1.8.2
+
+
+This page is based on the StaxRip version 2.21.0
 
 [Console App](Tools#console-app)
 
@@ -18,15 +20,15 @@ This page is based on the StaxRip version 2.1.8.2
 | AutoAdjust | AviSynth Plugin | AutoAdjust.dll | 2.60 | 2016-01-05 |
 | Average | AviSynth Plugin | Average.dll | 0.95 | 2021-10-08 |
 | AviSynthShader DLL | AviSynth Plugin | Shader-x64.dll | 1.6.6 | 2020-06-17 |
-| AvsResize | AviSynth Plugin | avsresize.dll | r14 | 2022-04-19 |
-| AVSTP | AviSynth Plugin | avstp.dll | 1.0.4 | 2020-10-07 |
+| AvsResize | AviSynth Plugin | avsresize.dll | r21 | 2023-02-15 |
+| AVSTP | AviSynth Plugin | avstp.dll | 1.0.4.1 | 2023-01-23 |
 | checkmate | AviSynth Plugin | checkmate.dll | 0.9 | 2013-12-19 |
 | CNR2 | AviSynth Plugin | CNR2.dll | 2.6.1 | 2019-01-01 |
 | D2VSource | AviSynth Plugin | D2VSource.dll | 1.2 | 2019-08-06 |
 | DCTFilter | AviSynth Plugin | DCTFilter.dll | 0.5.1 | 2020-05-13 |
-| Deblock | AviSynth Plugin | Deblock.dll | r6 | 2017-06-13 |
+| Deblock | AviSynth Plugin | Deblock.dll | 2020-08-30 | 2021-03-09 |
 | Decomb | AviSynth Plugin | Decomb.dll | 5.2.4 | 2013-12-01 |
-| DeGrainMedian | AviSynth Plugin | DeGrainMedian.dll | 2016-08-07 | 2019-01-01 |
+| DeGrainMedian | AviSynth Plugin | DeGrainMedian.dll | 0.8.2 | 2019-01-01 |
 | DePan | AviSynth Plugin | DePan.dll | 2.7.42 | 2020-05-22 |
 | DePanEstimate | AviSynth Plugin | DePanEstimate.dll | 2.7.42 | 2020-05-22 |
 | DFTTest | AviSynth Plugin | dfttest.dll | 1.9.7 | 2021-10-28 |
@@ -57,13 +59,13 @@ This page is based on the StaxRip version 2.1.8.2
 | modPlus | AviSynth Plugin | modPlus.dll | 2020-06-26 | 2020-06-26 |
 | MSharpen | AviSynth Plugin | msharpen.dll | 0.9 | 2013-11-30 |
 | mvtools2 | AviSynth Plugin | mvtools2.dll | 2.7.45 | 2021-06-08 |
-| NicAudio | AviSynth Plugin | NicAudio.dll | 1.1 | 2019-01-01 |
+| NicAudio | AviSynth Plugin | NicAudio_x64.dll | 2.0.6 | 2023-02-022 |
 | RgTools | AviSynth Plugin | RgTools.dll | 1.2 | 2021-05-26 |
 | SangNom2 | AviSynth Plugin | SangNom2.dll | 0.6.0 | 2020-08-27 |
 | SmoothAdjust | AviSynth Plugin | SmoothAdjust.dll | 3.20 | 2016-01-05 |
 | SmoothD2 | AviSynth Plugin | SmoothD2.dll | a3 | 2014-09-22 |
-| SVPFlow 1 | AviSynth Plugin | svpflow1.dll | 4.3.0.168 | 2018-12-13 |
-| SVPFlow 2 | AviSynth Plugin | svpflow2.dll | 4.3.0.168 | 2019-07-28 |
+| SVPFlow 1 | AviSynth Plugin | svpflow1.dll | 4.5.0.200 | 2020-09-29 |
+| SVPFlow 2 | AviSynth Plugin | svpflow2.dll | 4.3.0.161 | 2019-04-23 |
 | TDeint | AviSynth Plugin | TDeint.dll | 1.8 | 2020-12-14 |
 | TEMmod | AviSynth Plugin | TEMmod.dll | 0.2.2 | 2020-05-10 |
 | TIVTC | AviSynth Plugin | TIVTC.dll | 1.0.26 | 2021-02-22 |
@@ -79,7 +81,7 @@ This page is based on the StaxRip version 2.1.8.2
 | yadifmod2 | AviSynth Plugin | yadifmod2.dll | 0.2.7 | 2021-02-07 |
 | AnimeIVTC | AviSynth Script | AnimeIVTC.avsi | 2.386 | 2022-05-10 |
 | AviSynthShader AVSI | AviSynth Script | Shader.avsi | 1.6.6 | 2018-05-13 |
-| CropResize | AviSynth Script | CropResize.avsi | 2022-11-19 | 2022-11-19 |
+| CropResize | AviSynth Script | CropResize.avsi | 2023-06-02 | 2023-06-02 |
 | DAA3Mod | AviSynth Script | daa3mod.avsi | 3.63 | 2021-05-18 |
 | Deblock_QED | AviSynth Script | Deblock_QED.avsi | 2020.04.06 HBD | 2022-05-10 |
 | DehaloAlpha | AviSynth Script | Dehalo_alpha.avsi | 2021.04.05 | 2022-05-10 |
@@ -90,22 +92,22 @@ This page is based on the StaxRip version 2.1.8.2
 | edi_rpow2 AVSI | AviSynth Script | edi_rpow2.avsi | 1.0 mod 86 | 2021-04-12 |
 | eedi3_resize | AviSynth Script | eedi3_resize.avsi | 0.11 | 2019-01-01 |
 | FineDehalo | AviSynth Script | FineDehalo.avsi | 1.1 mod8.79 | 2021-04-17 |
-| FineSharp | AviSynth Script | FineSharp.avsi | 2012-04-12 | 2019-01-01 |
+| FineSharp | AviSynth Script | FineSharp.avsi | 2020.04.12 HBD mod | 2021-05-18 |
 | FrameRateConverter AVSI | AviSynth Script | FrameRateConverter.avsi | 1.3 | 2019-06-01 |
 | GradFun2DBmod | AviSynth Script | GradFun2DBmod.avsi | 1.5 2020.06.27 mod | 2021-04-26 |
 | HQDeringmod | AviSynth Script | HQDeringmod.avsi | 1.8 | 2021-05-19 |
 | InterFrame | AviSynth Script | InterFrame.avsi | 2.8.2 | 2019-01-01 |
 | Lazy Utilities | AviSynth Script | LUtils.avsi | 0.12 | 2019-01-01 |
-| LSFmod | AviSynth Script | LSFmod.avsi | 2.193 | 2021-05-19 |
+| LSFmod | AviSynth Script | LSFmod.avsi | 2.193 fixed 2022-10-21 | 2023-05-23 |
 | MAA2Mod | AviSynth Script | maa2mod.avsi | 0.435 | 2021-05-19 |
 | mClean | AviSynth Script | mClean.avsi | 3.2 Jmod 4 (modified by Dendraspis) | 2023-03-09 |
 | MCTemporalDenoise | AviSynth Script | MCTemporalDenoise.avsi | 1.4.21 | 2021-04-26 |
-| MT Expand Multi | AviSynth Script | mt_xxpand_multi.avsi | 2018-05-19 | 2019-01-01 |
+| MT Expand Multi | AviSynth Script | mt_xxpand_multi.avsi | 2010-09-11 | 2010-09-11 |
 | MultiSharpen | AviSynth Script | MultiSharpen.avsi | 1.0 | 2019-01-01 |
-| nnedi3_resize16 AVSI | AviSynth Script | nnedi3_resize16.avsi | 3.3 | 2020-10-16 |
+| nnedi3_resize16 AVSI | AviSynth Script | nnedi3_resize16.avsi | 3.3 2023.03.27 | 2023-05-23 |
 | nnedi3x AVSI | AviSynth Script | nnedi3x.avsi | 3.0 | 2019-01-01 |
 | pSharpen | AviSynth Script | pSharpen.avsi | 2020.10.31 HBD | 2022-05-10 |
-| QTGMC | AviSynth Script | QTGMC.avsi | 3.384s | 2022-10-17 |
+| QTGMC | AviSynth Script | QTGMC.avsi | 3.384s 2022.10.17 | 2023-03-09 |
 | ResizeX | AviSynth Script | ResizeX.avsi | 1.0.1 mod 9.40 | 2022-05-10 |
 | SMDegrain | AviSynth Script | SMDegrain.avsi | 4.4.0d (modified by Dendraspis) | 2023-05-19 |
 | SmoothD2c | AviSynth Script | SmoothD2c.avs | a3 | 2012-09-08 |
@@ -113,7 +115,7 @@ This page is based on the StaxRip version 2.1.8.2
 | YFRC | AviSynth Script | YFRC.avsi | 2015-10-01 | 2019-01-01 |
 | Zs_RF_Shared | AviSynth Script | Zs_RF_Shared.avsi | 1.161 | 2023-05-19 |
 | 7zip | Console App | 7za.exe | 19.0 | 2019-02-21 |
-| aomenc | Console App | aomenc.exe | 3.6.0-564-gea9a06fd1 | 2023-05-03 |
+| aomenc | Console App | aomenc.exe | 3.6.1-807-g7e0293d9c-x64-msvc1936 | 2023-07-03 |
 | AutoCrop | Console App | AutoCrop.exe | 2.2.0.0 | 2021-04-14 |
 | avs2pipemod | Console App | avs2pipemod64.exe | 1.1.1 UTF8 + long path Mod | 2021-02-04 |
 | AVSMeter | Console App | AVSMeter64.exe | 3.0.9.0 | 2021-03-31 |
@@ -121,52 +123,52 @@ This page is based on the StaxRip version 2.1.8.2
 | fdkaac | Console App | fdkaac.exe | 1.0.5 | 2023-02-15 |
 | ffmpeg | Console App | ffmpeg.exe | 6.0 N-110467-gefc2587260-g0e580806d8+2 | 2023-05-03 |
 | ffmpeg non-free | Console App | ffmpeg.exe |  | 2020-08-30 |
-| mkvextract | Console App | mkvextract.exe | 76 | 2023-04-30 |
-| mkvinfo | Console App | mkvinfo.exe | 76 | 2023-04-30 |
-| mkvmerge | Console App | mkvmerge.exe | 76 | 2023-04-30 |
-| MP4Box | Console App | MP4Box.exe | 2.3-DEV-rev221-g200100727 | 2023-05-03 |
-| NeroAAC | Console App | neroAacEnc.exe |  | 2010-02-18 |
-| NVEnc | Console App | NVEncC64.exe | 7.25 | 2023-05-14 |
+| mkvextract | Console App | mkvextract.exe | 77 | 2023-06-04 |
+| mkvinfo | Console App | mkvinfo.exe | 77 | 2023-06-04 |
+| mkvmerge | Console App | mkvmerge.exe | 77 | 2023-06-04 |
+| MP4Box | Console App | MP4Box.exe | 2.3-DEV-rev267-ga6ae93532 | 2023-05-17 |
+| NeroAAC | Console App | neroAacEnc.exe | 1.5.4 | 2010-02-18 |
+| NVEnc | Console App | NVEncC64.exe | 7.30 | 2023-06-24 |
 | PNGopt | Console App | apngopt.exe | 1.4 | 2019-01-01 |
 | Python | Console App | python.exe | 3.9.7 | 2021-08-30 |
 | qaac | Console App | qaac64.exe | 2.79 | 2023-03-12 |
-| QSVEnc | Console App | QSVEncC64.exe | 7.41 | 2023-05-18 |
-| rav1e | Console App | rav1e.exe | 0.6.4 | 2023-05-20 |
-| SVT-AV1 | Console App | SvtAv1EncApp.exe | 1.5.0 | 2023-05-03 |
-| VCEEnc | Console App | VCEEncC64.exe | 8.11 | 2023-03-31 |
+| QSVEnc | Console App | QSVEncC64.exe | 7.46 | 2023-06-24 |
+| rav1e | Console App | rav1e.exe | 0.6.1-(p20230627-3-ge379128)-x64-gcc13.1.0 | 2023-07-02 |
+| SVT-AV1 | Console App | SvtAv1EncApp.exe | 1.6.0-x64-msvc1936 | 2023-07-02 |
+| VCEEnc | Console App | VCEEncC64.exe | 8.16 | 2023-06-24 |
 | vspipe | Console App | vspipe.exe | r54 | 2021-07-21 |
 | x264 | Console App | x264.exe | 0.164.3094+13-7816202-Mod-by-Patman | 2022-04-01 |
 | x265 | Console App | x265.exe | 3.5+37+12-4e46995bc-Mod-by-Patman | 2022-04-01 |
 | xvid_encraw | Console App | xvid_encraw.exe | 1.3.7 |  |
 | BDSup2Sub++ | GUI App | bdsup2sub++.exe | 1.0.3 | 2018-05-09 |
-| chapterEditor | GUI App | chapterEditor.exe | 1.37 | 2023-04-14 |
-| D2V Witch | GUI App | d2vwitch.exe | v5 |  |
+| chapterEditor | GUI App | chapterEditor.exe | 1.38 | 2023-06-08 |
+| D2V Witch | GUI App | d2vwitch.exe | v5 | 2020-11-13 |
 | DGIndex | GUI App | DGIndex.exe | 2.0.0.8 | 2022-12-27 |
 | MediaInfo.NET | GUI App | MediaInfoNET.exe | 7.3.0.0 | 2022-04-02 |
-| MKVToolnix GUI | GUI App | mkvtoolnix-gui.exe | 76 | 2023-04-30 |
-| MPC | GUI App | mpc-be64.exe | 1.6.7 | 2023-05-05 |
+| MKVToolnix GUI | GUI App | mkvtoolnix-gui.exe | 77 | 2023-06-04 |
+| MPC | GUI App | mpc-be64.exe | 1.6.8 | 2023-07-01 |
 | mpv.net | GUI App | mpvnet.exe | 6.0.3.2 | 2022-10-14 |
 | Subtitle Edit | GUI App | SubtitleEdit.exe | 3.6.13 | 2023-05-14 |
 | VSRip | GUI App | VSRip.exe | 1.0.0.7 | 2011-07-14 |
-| Apple Application Support | Library | CoreAudioToolbox.dll |  | 2020-10-16 |
+| Apple Application Support | Library | CoreAudioToolbox.dll | 7.10.5.0 | 2023-05-06 |
 | AviSynth | Library | AviSynth.dll | 3.7.3 r3982 | 2023-04-15 |
 | DirectX 9 | Library | d3d9.dll |  | 2023-04-28 |
-| FFTW | Library | libfftw3-3.dll | 3.3.8 | 2018-12-20 |
-| MediaInfo | Library | MediaInfo.dll | 23.03 | 2023-03-28 |
+| FFTW | Library | libfftw3f-3.dll | 3.3.10 | 2021-10-15 |
+| MediaInfo | Library | MediaInfo.dll | 23.06 | 2023-06-27 |
 | VapourSynth | Library | vapoursynth.dll | r54 | 2021-07-21 |
 | Visual C++ 2010 | Library | msvcp100.dll |  | 2016-10-25 |
 | Visual C++ 2012 | Library | msvcp110.dll |  | 2012-11-05 |
 | Visual C++ 2013 | Library | msvcp120.dll |  | 2017-05-24 |
-| Visual C++ 2015-2019 | Library | msvcp140.dll | 14.36.32530 | 2023-04-11 |
-| Get-MediaInfo | Misc | Get-MediaInfo.ps1 | 3.5 | 2021-01-10 |
+| Visual C++ 2015-2019 | Library | msvcp140.dll |  | 2023-05-09 |
+| Get-MediaInfo | Misc | Get-MediaInfo.ps1 |  | 2021-03-31 |
 | Haali Splitter | Misc | splitter.ax |  |  |
 | AWarpSharp2 | VapourSynth Plugin | libawarpsharp2.dll | 2018-06-18 | 2019-01-01 |
 | BM3D | VapourSynth Plugin | BM3D.dll | r8 | 2019-01-03 |
-| Bwdif | VapourSynth Plugin | Bwdif.dll | r3 | 2021-05-28 |
-| CAS | VapourSynth Plugin | CAS.dll | r2 | 2020-07-05 |
+| Bwdif | VapourSynth Plugin | Bwdif.dll | 1.2.1 | 2021-02-06 |
+| CAS | VapourSynth Plugin | CAS.dll | 1.0.1 | 2020-08-24 |
 | CNR2 | VapourSynth Plugin | libcnr2.dll | 2016-07-02 | 2019-01-01 |
 | CTMF | VapourSynth Plugin | CTMF.dll | r5 | 2020-07-08 |
-| d2vsource | VapourSynth Plugin | d2vsource.dll | 1.2 | 2019-08-06 |
+| d2vsource | VapourSynth Plugin | d2vsource.dll | 1.3 | 2022-05-15 |
 | DCTFilter | VapourSynth Plugin | DCTFilter.dll | r2 | 2017-12-23 |
 | DCTFilter-f | VapourSynth Plugin | DCTFilter.dll | r2 | 2019-01-01 |
 | Deblock | VapourSynth Plugin | Deblock.dll | 6 | 2017-06-13 |
