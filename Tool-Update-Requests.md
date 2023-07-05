@@ -11,7 +11,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
-- [MP4Box v2.3-DEV-rev370](https://drive.google.com/file/d/1jgn1zt-P02zklJbsTIDw6KDgIkp5aTbY)
 
 ### New
 
