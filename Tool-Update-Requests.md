@@ -10,17 +10,12 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [AOMEnc source](https://aomedia.googlesource.com/aom/+/refs/tags/v3.6.1)   [AOMEnc Downlaod](https://jeremylee.sh/bins/)
-- [SVT-AV1 1.6.0](https://gitlab.com/AOMediaCodec/SVT-AV1/-/tree/v1.6.0)
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
-- [x264 r3107](https://forum.doom9.org/showthread.php?p=1986456#post1986456) » Update not possible, coming soon
-- [x265 v3.5+103](https://github.com/jpsdr/x265/releases/tag/r3.50.103) » Update not possible, coming soon
 - [MP4Box v2.3-DEV-rev370](https://drive.google.com/file/d/1jgn1zt-P02zklJbsTIDw6KDgIkp5aTbY)
 
 ### New
 
-- [H.266 1.8.0](https://github.com/fraunhoferhhi/vvenc/releases/tag/v1.8.0)
-
+- Currently none
 
 ## AviSynth requests
 
