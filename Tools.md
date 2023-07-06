@@ -126,19 +126,19 @@ This page is based on the StaxRip version 2.21.0
 | mkvextract | Console App | mkvextract.exe | 77 | 2023-06-04 |
 | mkvinfo | Console App | mkvinfo.exe | 77 | 2023-06-04 |
 | mkvmerge | Console App | mkvmerge.exe | 77 | 2023-06-04 |
-| MP4Box | Console App | MP4Box.exe | 2.3-DEV-rev267-ga6ae93532 | 2023-05-17 |
+| MP4Box | Console App | MP4Box.exe | 2.3-DEV-rev395-g98979a443 | 2023-07-02 |
 | NeroAAC | Console App | neroAacEnc.exe | 1.5.4 | 2010-02-18 |
 | NVEnc | Console App | NVEncC64.exe | 7.30 | 2023-06-24 |
 | PNGopt | Console App | apngopt.exe | 1.4 | 2019-01-01 |
 | Python | Console App | python.exe | 3.9.7 | 2021-08-30 |
-| qaac | Console App | qaac64.exe | 2.79 | 2023-03-12 |
+| qaac | Console App | qaac64.exe | 2.80 | 2023-07-05 |
 | QSVEnc | Console App | QSVEncC64.exe | 7.46 | 2023-06-24 |
 | rav1e | Console App | rav1e.exe | 0.6.1-(p20230627-3-ge379128)-x64-gcc13.1.0 | 2023-07-02 |
 | SVT-AV1 | Console App | SvtAv1EncApp.exe | 1.6.0-x64-msvc1936 | 2023-07-02 |
 | VCEEnc | Console App | VCEEncC64.exe | 8.16 | 2023-06-24 |
 | vspipe | Console App | vspipe.exe | r54 | 2021-07-21 |
-| x264 | Console App | x264.exe | 0.164.3094+13-7816202-Mod-by-Patman | 2022-04-01 |
-| x265 | Console App | x265.exe | 3.5+37+12-4e46995bc-Mod-by-Patman | 2022-04-01 |
+| x264 | Console App | x264.exe | 0.164.3107+9-30c58f9-.Mod-by-Patman | 2023-07-03 |
+| x265 | Console App | x265.exe | 3.5+104+15-ba4e7a2cb-.Mod-by-Patman | 2023-07-04 |
 | xvid_encraw | Console App | xvid_encraw.exe | 1.3.7 |  |
 | BDSup2Sub++ | GUI App | bdsup2sub++.exe | 1.0.3 | 2018-05-09 |
 | chapterEditor | GUI App | chapterEditor.exe | 1.38 | 2023-06-08 |
