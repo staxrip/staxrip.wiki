@@ -11,6 +11,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
+- [AviSynth r3996](https://drive.google.com/uc?export=download&id=1ZmFSUZ3ndDzfPYuVWp9MQpZ_YqHCoSEO)
 
 ### New
 
