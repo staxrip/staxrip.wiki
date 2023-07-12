@@ -9,7 +9,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ## App requests
 
 ### Existing
-
+- [AOMENC-msvc1936](https://drive.google.com/file/d/1F-kyL7kfqVR_Qgi4hMo6baHTOa164o7H/view?usp=sharing)
 - [VapourSynth R62](https://github.com/vapoursynth/vapoursynth/releases/tag/R62)
 - [AviSynth r3996](https://drive.google.com/uc?export=download&id=1ZmFSUZ3ndDzfPYuVWp9MQpZ_YqHCoSEO)
 
