@@ -44,14 +44,13 @@ Installation
 
 It's important to understand that x64 and x86 can never be mixed. Everything StaxRip requires and everything it uses is x64. x86 plugins generally don't work in x64 applications.
 
-- **Windows 7 x64** is the _minimum_ required Windows version.
+- **Windows 7 x64** is the _minimum_ required Windows version. (*)
 - **Windows 10 x64** is _RECOMMENDED_, and **necessary since version 2.5.0 if you want to use VapourSynth**. Still, you can use VapourSynth R52 with Python 3.8.x in StaxRip on Windows 7 if you _manually install_ them following [these instructions](https://github.com/staxrip/staxrip/wiki/How-to-use-VapourSynth-on-Windows-7-in-StaxRip-2.5.0-and-later). But user discretion is required in that case.
 - A CPU supporting at least **AVX2** instruction set for some plugins to work: However, StaxRip can be _manually_ backwards-extended to **non-AVX2** processors with a workaround. See [this page](https://github.com/staxrip/staxrip/wiki/If-QTGMC-raises-errors-right-after-the-fresh-install...) in the Guides section.
+- [.NET Framework](https://download.visualstudio.microsoft.com/download/pr/6f083c7e-bd40-44d4-9e3f-ffba71ec8b09/d05099507287c103a91bb68994498bde/ndp481-web.exe) is required in version 4.8.1
+- [Visual C++ 2022 x64](https://download.visualstudio.microsoft.com/download/pr/eaab1f82-787d-4fd7-8c73-f782341a0c63/917C37D816488545B70AFFD77D6E486E4DD27E2ECE63F6BBAAF486B178B2B888/VC_redist.x64.exe) with minimum version 14.30.30401.
 
-
-[.NET Framework](https://download.visualstudio.microsoft.com/download/pr/6f083c7e-bd40-44d4-9e3f-ffba71ec8b09/d05099507287c103a91bb68994498bde/ndp481-web.exe) is required in version 4.8.1
-
-Another requirement is [Visual C++ 2022 x64](https://download.visualstudio.microsoft.com/download/pr/eaab1f82-787d-4fd7-8c73-f782341a0c63/917C37D816488545B70AFFD77D6E486E4DD27E2ECE63F6BBAAF486B178B2B888/VC_redist.x64.exe) with minimum version 14.30.30401.
+(*) Please note, that MKVToolNix supports Windows 7 only until v64.0, so you have to downgrade yourself.
 
 StaxRip is a _portable_ application, meaning that it has no installer. You only need to extract StaxRip's folder from the downloaded archive, using 7-zip or any archiver compatible with the 7-zip `7z` format. Once the folder is extracted, run the StaxRip.exe file.
 
@@ -78,23 +77,40 @@ Many other settings are available. However, please do not change any of them unl
 Last but not least, don't forget to make sure that your Windows supports long file path: paths that are longer than 260 characters. See [this document](https://github.com/staxrip/staxrip/wiki/Windows-10-long-path-support) for more detail.
 
 
-Support
--------
+Documentation & useful links
+----------------------
 
-For bug reports and feature requests, please use the [Issue Tracker](https://github.com/staxrip/staxrip/issues).
+- You can find plenty of information and instructions on [Wiki](https://github.com/staxrip/staxrip/wiki).
+- For the current changelog click here: [Changelog](https://github.com/staxrip/staxrip/blob/master/Changelog.md) - it's worth taking a look at it.
+- To download StaxRip browse through all [Releases](https://github.com/staxrip/staxrip/releases) or jump directly to the [Latest Release](https://github.com/staxrip/staxrip/releases/latest).
 
-Before posting a bug report, please try the most recent [Release Version](https://github.com/staxrip/staxrip/releases) first.
+Contribution / Support
+----------------------
 
-Usage questions can be asked on the following StaxRip threads.
+StaxRip is free to use under MIT license. If you want to contribute, you can report issues, open pull requests for bug fixes and extentions or you can donate.
 
-- [Doom9's Forum](https://forum.doom9.org/showthread.php?t=172068)
-- [VideoHelp Forum](https://forum.videohelp.com/threads/369913-StaxRip-support-thread)
+##### **Donation**
+If you want to donate for the huge amount of time and effort, you can do it by using those links:
 
+- https://paypal.me/DendraspisViridis
+- https://ko-fi.com/dendraspis
+- https://www.buymeacoffee.com/dendraspis
 
-#### User Chat
+Any contribution is highly appreciated! 
 
-- [StaxRip Discord Server](https://discord.gg/uz8pVR79Bd)
+##### **Bug Reports / Feature Requests**
+- Please try the latest [Release Version](https://github.com/staxrip/staxrip#download) first. Usually you will find that many outstanding bugs are already fixed in the latest release versions.
+- You can also have a look at the [Changelog](https://github.com/staxrip/staxrip/blob/master/Changelog.md) to see if there is an entry already made for the bug/feature request you are experiencing/desiring.
+- If the latest release version does not resolve your problem, please use the [Issue Tracker](https://github.com/staxrip/staxrip/issues). You need to be as precise as possible using the Issue Tracker template when opening a thread in it.
 
+##### Community
+- Feel free to join in the [StaxRip Community on Discord](https://discord.gg/uz8pVR79Bd), where you can chat and share knowledge with us and other StaxRip users. 
+This is the way to go if you have questions regarding settings, usage, etc.
+- Usage questions can also be asked on the *StaxRip threads* on
+  - [Doom9](https://forum.doom9.org/showthread.php?t=172068)
+  - [VideoHelp](https://forum.videohelp.com/threads/369913-StaxRip-support-thread)
+
+  although no developer or contributor is active there anymore.
 
 Usage
 -----
