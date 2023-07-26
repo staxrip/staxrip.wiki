@@ -10,7 +10,8 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 - [VapourSynth R63](https://github.com/vapoursynth/vapoursynth/releases/tag/R63)
-
+- [chapterEditor v1.39](https://forum.videohelp.com/attachments/72615-1690125453/cE-W(1.39).7z)
+- [vvencFFapp v1.9.0-RC3](https://github.com/fraunhoferhhi/vvenc/releases/tag/v1.9.0-rc3)
 ### New
 
 - Currently none
