@@ -21,8 +21,8 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 - ~~[Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/download/1.2.5/BWDIF-1.2.5.7z)~~ » see https://github.com/staxrip/staxrip/blob/master/Changelog.md#v2200-2023-06-07
-- [DePan+DePanEstimate 2.7.44](https://github.com/pinterf/mvtools/releases/tag/2.7.44)
-- [edi_rpow2 AVSI 1.0 mod 87](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/edi_rpow2.avsi)
+- ~~[DePan+DePanEstimate 2.7.44](https://github.com/pinterf/mvtools/releases/tag/2.7.44)~~ » Done
+- ~~[edi_rpow2 AVSI 1.0 mod 87](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/edi_rpow2.avsi)~~ » Done
 
 ### New
 
