@@ -31,7 +31,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - [AddGrain](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-AddGrain/releases/tag/r10)
-- [adjust](https://github.com/b2eae627-e215-43d7-a534-fd4181d2c7e5)
 - [Bwdif r4.1](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Bwdif/releases/tag/r4.1)
 - [EEDI3m R4](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-EEDI3/releases/tag/r4)
 - [fmtconv R30](https://github.com/EleonoreMizo/fmtconv/releases/tag/r30)
@@ -44,12 +43,10 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [FillBorders 20210613](https://github.com/dubhater/vapoursynth-fillborders/commit/78fe68044fe3414ce8061bf811a235e29c8f7d9d) » No DLL available
 - [L-SMASH-Works 20230611](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20230611)
 - [mcdegrainsharp 20201104](https://gist.github.com/4re/b5399b1801072458fc80/abdc09395b42492bb2793d1199e6ede61b2611c0)
-- [Plum 20210327](https://github.com/IFeelBloated/Plum/blob/647f53a80c4fc2cf26f1d9a56c6c2031554f46d8/Plum.py)
 - [SVPFlow 1,2 v4.3.0.168](https://www.svp-team.com/files/gpl/svpflow-4.3.0.168.zip)
-- [TTempSmooth r4.1](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TTempSmooth/releases/tag/r4.1)
-- [vcmod 20200902](http://www.avisynth.nl/users/vcmohan/vcmod/vcmod.7z)
-- [Yadifmod 20181201](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Yadifmod/tree/085d75bba8f53b83c2131e06df7739b9671d253b)
-- [znedi3 r2.1](https://github.com/sekrit-twc/znedi3/releases/tag/r2.1)
+- [vcmod 20200902](http://www.avisynth.nl/users/vcmohan/vcmod/vcmod.7z) » offline
+- [Yadifmod 20181201](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Yadifmod/releases/tag/r10.1) » No DLL available
+- ~~[znedi3 r2.1](https://github.com/sekrit-twc/znedi3/releases/tag/r2.1)~~ » already up to date
 ### New
 
 - Currently none
