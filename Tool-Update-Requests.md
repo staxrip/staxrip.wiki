@@ -30,9 +30,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [AddGrain](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-AddGrain/releases/tag/r10)
-- [Bwdif r4.1](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Bwdif/releases/tag/r4.1)
-- [EEDI3m R4](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-EEDI3/releases/tag/r4)
 - [FillBorders 20210613](https://github.com/dubhater/vapoursynth-fillborders/commit/78fe68044fe3414ce8061bf811a235e29c8f7d9d) » No DLL available
 - [SVPFlow 1,2 v4.3.0.168](https://www.svp-team.com/files/gpl/svpflow-4.3.0.168.zip)
 - [vcmod 20200902](http://www.avisynth.nl/users/vcmohan/vcmod/vcmod.7z) » offline
