@@ -31,7 +31,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 ### Existing
 
 - [FillBorders 20210613](https://github.com/dubhater/vapoursynth-fillborders/commit/78fe68044fe3414ce8061bf811a235e29c8f7d9d) » No DLL available
-- [vcmod 20200902](http://www.avisynth.nl/users/vcmohan/vcmod/vcmod.7z) » offline
 - [Yadifmod 20181201](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Yadifmod/releases/tag/r10.1) » No DLL available
 - ~~[znedi3 r2.1](https://github.com/sekrit-twc/znedi3/releases/tag/r2.1)~~ » already up to date
 ### New
