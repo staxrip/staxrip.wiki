@@ -9,8 +9,8 @@ You can also request new video filter profiles for the filter menu. However, _on
 ## App requests
 
 ### Existing
-- [VapourSynth R63](https://github.com/vapoursynth/vapoursynth/releases/tag/R63)
-- [vvencFFapp v1.9.0-RC3](https://github.com/fraunhoferhhi/vvenc/releases/tag/v1.9.0-rc3)
+
+- Currently none
 
 ### New
 
@@ -20,8 +20,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 - ~~[Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/download/1.2.5/BWDIF-1.2.5.7z)~~ » see https://github.com/staxrip/staxrip/blob/master/Changelog.md#v2200-2023-06-07
-- ~~[DePan+DePanEstimate 2.7.44](https://github.com/pinterf/mvtools/releases/tag/2.7.44)~~ » Done
-- ~~[edi_rpow2 AVSI 1.0 mod 87](https://github.com/realfinder/AVS-Stuff/blob/Community/avs%202.6%20and%20up/edi_rpow2.avsi)~~ » Done
 
 ### New
 
@@ -43,20 +41,16 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [nnedi3cl R8](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-NNEDI3CL/releases/tag/r8)
 - [nnedi3_rpow2 v1.1](https://gist.github.com/4re/342624c9e1a144a696c6)
 - [Sangnom R42](https://github.com/dubhater/vapoursynth-sangnom/releases/tag/r42)
-- [taa v0.8.2](https://github.com/HomeOfVapourSynthEvolution/vsTAAmbk/releases/tag/v0.8.2)
 - [TCanny R14](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/tag/r14)
 - [TimeCube v3.1](https://github.com/sekrit-twc/timecube/releases/tag/r3.1)
-- [FillBorders 20210613](https://github.com/dubhater/vapoursynth-fillborders/commit/78fe68044fe3414ce8061bf811a235e29c8f7d9d)
+- [FillBorders 20210613](https://github.com/dubhater/vapoursynth-fillborders/commit/78fe68044fe3414ce8061bf811a235e29c8f7d9d) » No DLL available
 - [L-SMASH-Works 20230611](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/20230611)
 - [mcdegrainsharp 20201104](https://gist.github.com/4re/b5399b1801072458fc80/abdc09395b42492bb2793d1199e6ede61b2611c0)
-- [muvsfunc 2023-05-24](https://github.com/WolframRhodium/muvsfunc/blob/b3ac7a442d75d568b851b4cd4734571bb370d7bc/muvsfunc.py)
 - [Oyster 20200531](https://github.com/IFeelBloated/Oyster/blob/7d52c78cb1eb27750d503ed6b36cc443d29140bf/Oyster.py)
 - [Plum 20210327](https://github.com/IFeelBloated/Plum/blob/647f53a80c4fc2cf26f1d9a56c6c2031554f46d8/Plum.py)
-- [resamplehq 20210112](https://github.com/4re/resamplehq/blob/master/resamplehq.py)
 - [SVPFlow 1,2 v4.3.0.168](https://www.svp-team.com/files/gpl/svpflow-4.3.0.168.zip)
 - [TTempSmooth r4.1](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TTempSmooth/releases/tag/r4.1)
 - [vcmod 20200902](http://www.avisynth.nl/users/vcmohan/vcmod/vcmod.7z)
-- [Vine 20200713](https://github.com/IFeelBloated/Vine/blob/b8285e8d17f020bdae8ab722dbf33a0e91763dca/Vine.py)
 - [Yadifmod 20181201](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Yadifmod/tree/085d75bba8f53b83c2131e06df7739b9671d253b)
 - [znedi3 r2.1](https://github.com/sekrit-twc/znedi3/releases/tag/r2.1)
 ### New
