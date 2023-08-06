@@ -42,7 +42,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- [ffms2_r1363](https://forum.doom9.org/showthread.php?p=1989259#post1989259) » not at the moment because of some possible issues with national letters
+- [ffms2_r1363](https://forum.doom9.org/showthread.php?p=1989259#post1989259) » not at the moment because of some possible issues with national letters file names
 
 
 ### New
