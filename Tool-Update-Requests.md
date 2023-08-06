@@ -33,8 +33,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [AddGrain](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-AddGrain/releases/tag/r10)
 - [Bwdif r4.1](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Bwdif/releases/tag/r4.1)
 - [EEDI3m R4](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-EEDI3/releases/tag/r4)
-- [fmtconv R30](https://github.com/EleonoreMizo/fmtconv/releases/tag/r30)
-- [fvsfunc 20221014](https://github.com/Irrational-Encoding-Wizardry/fvsfunc/blob/master/fvsfunc.py)
 - [nnedi3cl R8](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-NNEDI3CL/releases/tag/r8)
 - [TimeCube v3.1](https://github.com/sekrit-twc/timecube/releases/tag/r3.1)
 - [FillBorders 20210613](https://github.com/dubhater/vapoursynth-fillborders/commit/78fe68044fe3414ce8061bf811a235e29c8f7d9d) » No DLL available
