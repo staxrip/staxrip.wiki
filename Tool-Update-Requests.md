@@ -2,7 +2,7 @@ In this Wiki page you can request tool updates or new tools you would like to be
 
 You can also request new video filter profiles for the filter menu. However, _only requests with working script code will be accepted_.
 
-***Do not request update 7zip, it has problem of license.***
+***Do not request update 7zip, it can't be updated due to license issues.***
 
 ---------------------
 
@@ -33,8 +33,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [AddGrain](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-AddGrain/releases/tag/r10)
 - [Bwdif r4.1](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Bwdif/releases/tag/r4.1)
 - [EEDI3m R4](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-EEDI3/releases/tag/r4)
-- [nnedi3cl R8](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-NNEDI3CL/releases/tag/r8)
-- [TimeCube v3.1](https://github.com/sekrit-twc/timecube/releases/tag/r3.1)
 - [FillBorders 20210613](https://github.com/dubhater/vapoursynth-fillborders/commit/78fe68044fe3414ce8061bf811a235e29c8f7d9d) » No DLL available
 - [SVPFlow 1,2 v4.3.0.168](https://www.svp-team.com/files/gpl/svpflow-4.3.0.168.zip)
 - [vcmod 20200902](http://www.avisynth.nl/users/vcmohan/vcmod/vcmod.7z) » offline
