@@ -10,7 +10,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- Currently none
+- chapterEditor v1.40 https://forum.doom9.org/showthread.php?p=1990680#post1990680
 
 ### New
 
