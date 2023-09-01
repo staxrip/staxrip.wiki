@@ -36,7 +36,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - ~~[znedi3 r2.1](https://github.com/sekrit-twc/znedi3/releases/tag/r2.1)~~ » already up to date
 ### New
 
-- Currently none
+- [DFTTest2 (CUDA/CPU implemtation)](https://github.com/AmusementClub/vs-dfttest2)
 
 
 ## Dual plug-in requests
