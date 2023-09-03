@@ -9,7 +9,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ## App requests
 ### Existing
 
-- Currently none
+- [SVT-AV1 version 1.7](https://gitlab.com/AOMediaCodec/SVT-AV1/-/releases)
 
 ### New
 
