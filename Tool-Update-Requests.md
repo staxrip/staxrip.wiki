@@ -10,7 +10,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 
-- chapterEditor v1.40 https://forum.doom9.org/showthread.php?p=1990680#post1990680
+- Currently none
 
 ### New
 
@@ -20,7 +20,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### Existing
 - ~~[Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/download/1.2.5/BWDIF-1.2.5.7z)~~ » see https://github.com/staxrip/staxrip/blob/master/Changelog.md#v2200-2023-06-07
-- [JincResize v2.1.2](https://github.com/Asd-g/AviSynth-JincResize/releases/tag/2.1.2)
 
 ### New
 
