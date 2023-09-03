@@ -7,7 +7,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 ---------------------
 
 ## App requests
-
 ### Existing
 
 - Currently none
@@ -17,7 +16,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 - Currently none
 
 ## AviSynth requests
-
 ### Existing
 - ~~[Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/download/1.2.5/BWDIF-1.2.5.7z)~~ » see https://github.com/staxrip/staxrip/blob/master/Changelog.md#v2200-2023-06-07
 
@@ -25,25 +23,22 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 - Currently none
 
-
 ## VapourSynth requests
-
 ### Existing
 
 - [FillBorders 20210613](https://github.com/dubhater/vapoursynth-fillborders/commit/78fe68044fe3414ce8061bf811a235e29c8f7d9d) » No DLL available
 - [Yadifmod 20181201](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Yadifmod/releases/tag/r10.1) » No DLL available
 - ~~[znedi3 r2.1](https://github.com/sekrit-twc/znedi3/releases/tag/r2.1)~~ » already up to date
+
 ### New
 
-- [DFTTest2 (CUDA/CPU implemtation)](https://github.com/AmusementClub/vs-dfttest2)
+- Currently none
 
 
 ## Dual plug-in requests
-
 ### Existing
 
 - [ffms2_r1363](https://forum.doom9.org/showthread.php?p=1989259#post1989259) » not at the moment because of some possible issues with national letters file names
-
 
 ### New
 
