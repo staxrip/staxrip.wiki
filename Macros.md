@@ -28,14 +28,16 @@ StaxRip supports 2 types of audio encoding profiles, a GUI based profile used fo
 default audio profiles and a Command Line based profile which supports the following macros:
 
 | Name               | Description           |
-|--------------------|-----------------------|
-| %input%            | Audio source file     |
-| %output%           | Audio target File     |
-| %bitrate%          | Audio bitrate         |
-| %delay%            | Audio delay           |
-| %channels%         | Audio channels count  |
-| %language_native%  | Native language name  |
-| %language_english% | English language name |
+|--------------------|------------------------|
+| %input%            | Audio source file      |
+| %output%           | Audio target File      |
+| %bitrate%          | Audio bitrate          |
+| %channels%         | Audio channels count   |
+| %delay%            | Audio delay            |
+| %language_native%  | Native language name   |
+| %language_english% | English language name  |
+| %streamid0%        | Stream ID of 1st audio |
+| %streamid1%        | Stream ID of 2nd audio |
 
 
 Global Macros
@@ -48,6 +50,14 @@ Global Macros
 | %app_path:name% | Returns the path of a given tool, it can be any type of tool found in the Apps dialog. Example: %app:x265% |
 | %app_version:name% | Returns the version of a given tool, it can be any type of tool found in the Apps dialog. Example: %version:x265% |
 | %audio_bitrate% | Overall audio bitrate. |
+| %audio_bitrate1% | Audio bitrate of the first audio track. |
+| %audio_bitrate2% | Audio bitrate of the second audio track. |
+| %audio_channels1% | Audio channels of the first audio track. |
+| %audio_channels2% | Audio channels of the second audio track. |
+| %audio_codec1% | Audio codec of the first audio track. |
+| %audio_codec2% | Audio codec of the second audio track. |
+| %audio_delay1% | Audio delay of the first audio track. |
+| %audio_delay2% | Audio delay of the second audio track. |
 | %audio_file1% | File path of the first audio file. |
 | %audio_file2% | File path of the second audio file. |
 | %compressibility% | Compressibility value. |
@@ -57,11 +67,15 @@ Global Macros
 | %crop_right% | Right crop value. |
 | %crop_top% | Top crop value. |
 | %crop_width% | Crop width. |
-| %delay% | Audio delay of the first audio track. |
-| %delay2% | Audio delay of the second audio track. |
+| %current_date% | Returns the current date. |
+| %current_time% | Returns the current time (12h). |
+| %current_time24% | Returns the current time (24h). |
 | %dpi% | DPI value of the main dialog. |
+| %encoder% | Name of the active video encoder. |
 | %encoder_ext% | File extension of the format the encoder of the active project outputs. |
 | %encoder_out_file% | Output file of the video encoder. |
+| %encoder_profile% | Name of the selected video encoder profile name. |
+| %encoder_settings% | Settings of the active video encoder. |
 | %eval:expression% | Evaluates a PowerShell expression which may contain macros. |
 | %filter:name% | Returns the script code of a filter of the active project that matches the specified name. |
 | %media_info_audio:property% | Returns a MediaInfo audio property for the video source file. |
@@ -73,6 +87,7 @@ Global Macros
 | %pos_ms% | Current preview position in milliseconds. |
 | %processing% | Returns 'True' if a job is currently processing otherwise 'False'. |
 | %programs_dir% | Programs system directory. |
+| %random:digits% | Returns a 'digits' long random number, whereas 'digits' is clamped between 1 and 10. |
 | %script_dir% | Users PowerShell scripts directory. |
 | %script_ext% | File extension of the AviSynth/VapourSynth script so either avs or vpy. |
 | %script_file% | Path of the AviSynth/VapourSynth script. |
@@ -118,6 +133,4 @@ Global Macros
 | %text_editor% | Path of the application currently associated with TXT files. |
 | %version% | StaxRip version. |
 | %video_bitrate% | Video bitrate in Kbps |
-| %video_encoder% | Name of the active video encoder. |
-| %video_encoder_settings% | Settings of the active video encoder. |
 | %working_dir% | Directory of the source file or the temp directory if enabled. |
