@@ -23,11 +23,19 @@ Commands
 
 ### -AddBatchJob:sourcefile
 
-Adds a batch job.
+Adds a batch job for a single file.
 
 | Parameter |
 | --- |
 | sourcefile \<string\> |
+
+### -AddBatchJobs:sourcefiles
+
+Adds batch jobs for multiple files.
+
+| Parameter |
+| --- |
+| sourcefiles \<string[]\> |
 
 ### -AddFilter:active,name,category,script
 
@@ -60,7 +68,7 @@ Adds tags to the container (works only with mkvmerge).
 
 ### -CheckForUpdate
 
-Checks if a update is available.
+Checks if an update is available.
 
 ### -ClearJobs
 
@@ -103,22 +111,23 @@ Executes a command line. If Shell Execute is disabled then macros are passed in 
 | Use Shell Execute \<boolean\> | Executes the command line using the shell. Available when the Show Process Window option is disabled. |
 | Working Directory \<string\> | Working directory the process will use. |
 
-### -ExecutePowerShellScript:code,externalShell
+### -ExecutePowerShellCode:code,externalShell
 
-Executes PowerShell script code.
+Executes PowerShell code.
 
 | Parameter | Description |
 | --- | --- |
 | Script Code \<string\> | PowerShell script code to be executed. Macros are expanded. |
 | Use External Shell \<boolean\> | Execute in StaxRip to automate StaxRip or use external shell. |
 
-### -ExecuteScriptFile:filepath
+### -ExecutePowerShellFile:filepath,args
 
-Executes a PowerShell PS1 script file.
+Executes a PowerShell script file.
 
 | Parameter | Description |
 | --- | --- |
-| File Path \<string\> | Filepath to a PowerShell PS1 script file. May contain macros. |
+| File Path \<string\> | Filepath to a PowerShell script file. May contain macros. |
+| Arguments \<string\> | Semicolon separated arguments passed to the script host. May contain macros. |
 
 ### -Exit
 
@@ -126,7 +135,7 @@ Exits StaxRip
 
 ### -GenerateWikiContent
 
-Generates various wiki pages.
+Generates various wiki content.
 
 ### -ImportVideoEncoderCommandLine:commandLine
 
@@ -138,7 +147,7 @@ Changes video encoder settings.
 
 ### -LoadProfile:videoProfile,audioProfile1,audioProfile2
 
-Loads a audio or video profile.
+Loads an audio or video profile.
 
 | Parameter |
 | --- |
@@ -154,6 +163,14 @@ Loads a source file.
 | --- |
 | Source File Path \<string\> |
 
+### -LoadSourceFiles:paths
+
+Loads multiple source files.
+
+| Parameter |
+| --- |
+| Source File Paths \<string\> |
+
 ### -LoadTemplate:name
 
 Loads a template.
@@ -164,11 +181,11 @@ Loads a template.
 
 ### -OpenHelpTopic:topic
 
-Opens a given help topic In the help browser.
+Opens a given help topic in the help browser.
 
 | Parameter | Description |
 | --- | --- |
-| Help Topic \<string\> | Name Of the help topic To be opened. |
+| Help Topic \<string\> | Name of the help topic to be opened. |
 
 ### -PlaySound:FilePath,Volume
 
@@ -185,19 +202,15 @@ Shows a dialog allowing to reset specific settings.
 
 ### -SaveGIF
 
-Shows a Open File dialog to generate a short GIF.
+Shows an Open File dialog to generate a short GIF.
 
 ### -SaveMKVHDR
 
-Shows a Open File dialog to add the remaining HDR10 Metadata to a MKV file.
-
-### -SaveMTN
-
-Shows a Open File dialog to generate thumbnails using mtn engine
+Shows an Open File dialog to add the remaining HDR10 Metadata to a MKV file.
 
 ### -SavePNG
 
-Shows a open file dialog to create a high quality PNG animation.
+Shows an Open File dialog to create a high quality PNG animation.
 
 ### -SaveProject
 
@@ -229,7 +242,7 @@ Sets the target video bitrate in Kbps.
 
 ### -SetFilter:name,category,script
 
-Sets a filter replacing a existing filter of same category.
+Sets a filter replacing an existing filter of same category.
 
 | Parameter |
 | --- |
@@ -286,6 +299,10 @@ Sets the target image size by pixels (width x height).
 | --- |
 | pixel \<integer\> |
 
+### -ShowAdvancedScriptInfo
+
+Shows advanced AviSynth/VapourSynth output script info using various tools.
+
 ### -ShowAppsDialog
 
 Dialog to manage external tools.
@@ -297,10 +314,6 @@ Dialog to manage audio profiles.
 | Parameter |
 | --- |
 | Track Number (0 or 1) \<integer\> |
-
-### -ShowBatchGenerateThumbnailsDialog
-
-Shows a dialog to generate thumbnails.
 
 ### -ShowCodePreview
 
@@ -368,7 +381,7 @@ Shows media info on a given file.
 
 ### -ShowMediaInfoBrowse
 
-Shows a Open File dialog to show media info.
+Shows an Open File dialog to show media info.
 
 ### -ShowMediaInfoFolderViewDialog
 
@@ -382,11 +395,11 @@ Shows a message box.
 | --- | --- |
 | Main Instruction \<string\> | Main instruction may contain macros. |
 | Content \<string\> | May contain macros. |
-| Icon \<msgicon\> | None, Error, Question, Warning, Info |
+| Icon \<taskicon\> | None, Info, Warning, Question, Error, Shield |
 
 ### -ShowMkvInfo
 
-Shows a Open File dialog to open a file to be shown by the console tool mkvinfo.
+Shows an Open File dialog to open a file to be shown by the console tool mkvinfo.
 
 ### -ShowMuxerProfilesDialog
 
@@ -408,6 +421,10 @@ Dialog to open source files.
 
 Dialog to open a merged files source.
 
+### -ShowOpenSourceMultipleFilesDialog
+
+Dialog to open multiple file sources.
+
 ### -ShowOpenSourceSingleFileDialog
 
 Dialog to open a single file source.
@@ -418,11 +435,19 @@ Dialog to configure project options.
 
 ### -ShowPreview
 
+Window to preview or cut the video.
+
+### -ShowPreviewDialog
+
 Dialog to preview or cut the video.
+
+### -ShowRemovedFunctionalityMessage
+
+Shows a message about removed functionality.
 
 ### -ShowScriptInfo
 
-Shows script info using various console tools.
+Shows info about the output AviSynth/VapourSynth script.
 
 ### -ShowSettingsDialog
 
@@ -431,6 +456,10 @@ Shows the settings dialog.
 ### -ShowSizeMenuEditor
 
 Menu editor for the size menu.
+
+### -ShowThumbnailerDialogAsync
+
+Shows a dialog to select files, for those thumbnail sheets are created.
 
 ### -ShowVideoComparison
 
@@ -472,9 +501,9 @@ Starts a tool by name as shown in the app manage dialog.
 | --- | --- |
 | Tool Name \<string\> | Tool name as shown in the app manage dialog. |
 
-### -TestAndDynamicFileCreation
+### -Test
 
-Development tests and creation of doc files.
+Development tests.
 
 ### -WriteLog:header,message
 
@@ -484,3 +513,4 @@ Writes a log message to the log file.
 | --- | --- |
 | Header \<string\> | Header is optional and may contain macros. |
 | Message \<string\> | Message is optional and may contain macros. |
+
