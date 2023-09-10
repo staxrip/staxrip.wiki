@@ -30,11 +30,19 @@ Commands
 
 ### AddBatchJob
 
-Adds a batch job.
+Adds a batch job for a single file.
 
 | Parameter |
 | --- |
 | sourcefile \<string\> |
+
+### AddBatchJobs
+
+Adds batch jobs for multiple files.
+
+| Parameter |
+| --- |
+| sourcefiles \<string[]\> |
 
 ### AddFilter
 
@@ -125,7 +133,7 @@ Executes a PowerShell script file.
 
 | Parameter | Description |
 | --- | --- |
-| File Path \<string\> | Filepath to a PowerShell PS1 script file. May contain macros. |
+| File Path \<string\> | Filepath to a PowerShell script file. May contain macros. |
 | Arguments \<string\> | Semicolon separated arguments passed to the script host. May contain macros. |
 
 ### Exit
@@ -146,7 +154,7 @@ Changes video encoder settings.
 
 ### LoadProfile
 
-Loads a audio or video profile.
+Loads an audio or video profile.
 
 | Parameter |
 | --- |
@@ -161,6 +169,14 @@ Loads a source file.
 | Parameter |
 | --- |
 | Source File Path \<string\> |
+
+### LoadSourceFiles
+
+Loads multiple source files.
+
+| Parameter |
+| --- |
+| Source File Paths \<string\> |
 
 ### LoadTemplate
 
@@ -193,19 +209,15 @@ Shows a dialog allowing to reset specific settings.
 
 ### SaveGIF
 
-Shows a Open File dialog to generate a short GIF.
+Shows an Open File dialog to generate a short GIF.
 
 ### SaveMKVHDR
 
-Shows a Open File dialog to add the remaining HDR10 Metadata to a MKV file.
-
-### SaveMTN
-
-Shows a Open File dialog to generate thumbnails using mtn engine
+Shows an Open File dialog to add the remaining HDR10 Metadata to a MKV file.
 
 ### SavePNG
 
-Shows a open file dialog to create a high quality PNG animation.
+Shows an Open File dialog to create a high quality PNG animation.
 
 ### SaveProject
 
@@ -237,7 +249,7 @@ Sets the target video bitrate in Kbps.
 
 ### SetFilter
 
-Sets a filter replacing a existing filter of same category.
+Sets a filter replacing an existing filter of same category.
 
 | Parameter |
 | --- |
@@ -310,10 +322,6 @@ Dialog to manage audio profiles.
 | --- |
 | Track Number (0 or 1) \<integer\> |
 
-### ShowBatchGenerateThumbnailsDialog
-
-Shows a dialog to generate thumbnails.
-
 ### ShowCodePreview
 
 Dialog to preview script code.
@@ -380,7 +388,7 @@ Shows media info on a given file.
 
 ### ShowMediaInfoBrowse
 
-Shows a Open File dialog to show media info.
+Shows an Open File dialog to show media info.
 
 ### ShowMediaInfoFolderViewDialog
 
@@ -398,7 +406,7 @@ Shows a message box.
 
 ### ShowMkvInfo
 
-Shows a Open File dialog to open a file to be shown by the console tool mkvinfo.
+Shows an Open File dialog to open a file to be shown by the console tool mkvinfo.
 
 ### ShowMuxerProfilesDialog
 
@@ -420,6 +428,10 @@ Dialog to open source files.
 
 Dialog to open a merged files source.
 
+### ShowOpenSourceMultipleFilesDialog
+
+Dialog to open multiple file sources.
+
 ### ShowOpenSourceSingleFileDialog
 
 Dialog to open a single file source.
@@ -430,7 +442,15 @@ Dialog to configure project options.
 
 ### ShowPreview
 
+Window to preview or cut the video.
+
+### ShowPreviewDialog
+
 Dialog to preview or cut the video.
+
+### ShowRemovedFunctionalityMessage
+
+Shows a message about removed functionality.
 
 ### ShowScriptInfo
 
@@ -443,6 +463,10 @@ Shows the settings dialog.
 ### ShowSizeMenuEditor
 
 Menu editor for the size menu.
+
+### ShowThumbnailerDialogAsync
+
+Shows a dialog to select files, for those thumbnail sheets are created.
 
 ### ShowVideoComparison
 
