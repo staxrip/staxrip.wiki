@@ -9,11 +9,11 @@ You can also request new video filter profiles for the filter menu. However, _on
 ## App requests
 ### Existing
 
-- [NVEnc 7.39](https://github.com/rigaya/NVEnc/releases/tag/7.39)
+- [NVEnc 7.40](https://github.com/rigaya/NVEnc/releases/tag/7.40)
 - [MKVToolNix 81.0](https://mkvtoolnix.download/downloads.html#windows)
 - [MediaInfo v23.11.1](https://mediaarea.net/de/MediaInfo/Download/Windows)
 - [SubtitleEdit 4.0.2](https://github.com/SubtitleEdit/subtitleedit/releases/tag/4.0.2)
-- [eac3to_mod 3.41](https://www.rationalqm.us/eac3to/)
+- [eac3to 3.42](https://www.rationalqm.us/eac3to/)
 
 ### New
 
