@@ -13,7 +13,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 - [MKVToolNix 81.0](https://mkvtoolnix.download/downloads.html#windows)
 - [MediaInfo v23.11.1](https://mediaarea.net/de/MediaInfo/Download/Windows)
 - [SubtitleEdit 4.0.2](https://github.com/SubtitleEdit/subtitleedit/releases/tag/4.0.2)
-- [eac3to 3.42](https://www.rationalqm.us/eac3to/)
+- [eac3to 3.43](https://www.rationalqm.us/eac3to/)
 
 ### New
 
