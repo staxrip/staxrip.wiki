@@ -18,6 +18,8 @@ You can also request new video filter profiles for the filter menu. However, _on
 ## AviSynth requests
 ### Existing
 - ~~[Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/download/1.2.5/BWDIF-1.2.5.7z)~~ » see https://github.com/staxrip/staxrip/blob/master/Changelog.md#v2200-2023-06-07
+- [TIVTC 1.0.28](https://github.com/pinterf/TIVTC/releases/tag/v1.0.28)
+- [TDeint 1.9](https://github.com/pinterf/TIVTC/releases/tag/v1.0.28)
 
 ### New
 
