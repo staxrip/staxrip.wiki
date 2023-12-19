@@ -40,6 +40,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 - [ffms2_r1363](https://forum.doom9.org/showthread.php?p=1989259#post1989259) » not at the moment because of some possible issues with national letters file names
 - [ffms2 r1391](https://codeberg.org/StvG/ffms2/releases/tag/r1391)
+- [L-SMASH-Works 20231214 1160.0.0.0](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/1160.0.0.0)
 
 ### New
 
