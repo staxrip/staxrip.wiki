@@ -154,53 +154,53 @@ This page is based on the StaxRip version 2.29.0
 | YFRC | AviSynth Script | YFRC.avsi | 2015-10-01 | 2019-01-01 |
 | Zs_RF_Shared | AviSynth Script | Zs_RF_Shared.avsi | 1.161 | 2023-09-03 |
 | 7zip | Console App | 7za.exe | 19.0 | 2019-02-21 |
-| AOMEnc | Console App | aomenc.exe | 3.7.0-363-g02b419c62e-x64-msvc1937 | 2023-09-04 |
+| AOMEnc | Console App | aomenc.exe | 3.8.0-178-ge065e0fead-x64-msvc1938 | 2023-12-27 |
 | AutoCrop | Console App | AutoCrop.exe | 2.2 | 2021-04-14 |
 | avs2pipemod | Console App | avs2pipemod64.exe | 1.1.1 UTF8 + long path Mod | 2021-02-04 |
 | AVSMeter | Console App | AVSMeter64.exe | 3.0.9.0 | 2021-03-31 |
 | DEE | Console App | dee.exe |  |  |
-| DeeZy | Console App | deezy.exe | 0.1.1 | 2023-09-02 |
+| DeeZy | Console App | deezy.exe | 0.1.4 | 2023-09-20 |
 | eac3to | Console App | eac3to.exe | 3.36 | 2022-05-08 |
 | Err | Console App | Err.exe | 10.0.17763.1 | 2020-03-08 |
 | fdkaac | Console App | fdkaac.exe | 1.0.0 |  |
-| ffmpeg | Console App | ffmpeg.exe | N-111918-g0adaa90d89-x64-gcc13.2.0 | 2023-09-04 |
+| ffmpeg | Console App | ffmpeg.exe | N-113112-gf5f414d9c4-x64-gcc13.2.0 | 2023-12-23 |
 | ffmpeg non-free | Console App | ffmpeg.exe |  |  |
-| mkvextract | Console App | mkvextract.exe | 79.0 | 2023-08-20 |
-| mkvinfo | Console App | mkvinfo.exe | 79.0 | 2023-08-20 |
-| mkvmerge | Console App | mkvmerge.exe | 79.0 | 2023-08-20 |
-| MP4Box | Console App | MP4Box.exe | 2.3-DEV-rev512-g0cdcdbaaa-x64-msvc1937 | 2023-09-04 |
+| mkvextract | Console App | mkvextract.exe | 81.0 | 2023-12-02 |
+| mkvinfo | Console App | mkvinfo.exe | 81.0 | 2023-12-02 |
+| mkvmerge | Console App | mkvmerge.exe | 81.0 | 2023-12-02 |
+| MP4Box | Console App | MP4Box.exe | 2.3-DEV-rev724-g8684dfbcc-x64-msvc1938 | 2023-12-27 |
 | NeroAAC | Console App | neroAacEnc.exe |  | 2010-02-18 |
-| NVEncC | Console App | NVEncC64.exe | 7.31 | 2023-08-28 |
+| NVEncC | Console App | NVEncC64.exe | 7.40 | 2023-12-10 |
 | OpusDec | Console App | opusdec.exe | 1.4.6 | 2023-07-05 |
 | OpusEnc | Console App | opusenc.exe | 1.4.6 | 2023-07-05 |
 | PNGopt | Console App | apngopt.exe | 1.4 | 2019-01-01 |
 | Python | Console App | python.exe | 3.11.4 | 2023-06-07 |
 | qaac | Console App | qaac64.exe | 2.80 | 2023-07-05 |
-| QSVEncC | Console App | QSVEncC64.exe | 7.48 | 2023-08-08 |
-| rav1e | Console App | rav1e.exe | 0.6.1-(p20230808)-x64-gcc13.2.0 | 2023-08-20 |
-| SvtAv1EncApp | Console App | SvtAv1EncApp.exe | 1.7.0-0+13-b922871f-[Mod-by-Patman]-x64-msvc1937 | 2023-08-29 |
-| VCEEncC | Console App | VCEEncC64.exe | 8.16 | 2023-06-24 |
-| vspipe | Console App | vspipe.exe | R63 | 2023-06-14 |
-| vvencFFapp | Console App | vvencFFapp.exe | 1.9.0 r189-19efe30 | 2023-09-03 |
-| x264 | Console App | x264.exe | 0.164.3107+12-d987552-[Mod-by-Patman]-x64-gcc13.2.0 | 2023-08-20 |
-| x265 | Console App | x265.exe | 3.5+147+17-e8947f740-.Mod-by-Patman.-x64-avx2-msvc1937 | 2023-09-05 |
+| QSVEncC | Console App | QSVEncC64.exe | 7.57 | 2023-12-08 |
+| rav1e | Console App | rav1e.exe | 0.6.1 (p20231226)-x64-gcc13.2.0 | 2023-12-27 |
+| SvtAv1EncApp | Console App | SvtAv1EncApp.exe | 1.8.0-1+3-43997134-[Mod-by-Patman]-x64-msvc1938 | 2023-12-27 |
+| VCEEncC | Console App | VCEEncC64.exe | 8.21 | 2023-12-10 |
+| vspipe | Console App | vspipe.exe | R65 | 2023-10-29 |
+| vvencFFapp | Console App | vvencFFapp.exe | 1.10.0 | 2023-12-16 |
+| x264 | Console App | x264.exe | 0.164.3172+8-d0a13eb-.Mod-by-Patman.-x64-gcc13.2.0 | 2023-12-28 |
+| x265 | Console App | x265.exe | 3.5+153+14-caf1c2580-.Mod-by-Patman.-x64-avx2-msvc1938 | 2023-12-28 |
 | xvid_encraw | Console App | xvid_encraw.exe | 1.3.7 |  |
 | BDSup2Sub++ | GUI App | bdsup2sub++.exe | 1.0.3 | 2018-05-09 |
 | chapterEditor | GUI App | chapterEditor.exe | 1.40 | 2023-08-12 |
 | D2V Witch | GUI App | d2vwitch.exe | v5 |  |
 | DGIndex | GUI App | DGIndex.exe | 2.0.0.8 | 2022-12-27 |
 | MediaInfo.NET | GUI App | MediaInfoNET.exe | 7.3.0.0 | 2022-04-02 |
-| MKVToolnix GUI | GUI App | mkvtoolnix-gui.exe | 79.0 | 2023-08-20 |
+| MKVToolnix GUI | GUI App | mkvtoolnix-gui.exe | 81.0 | 2023-12-02 |
 | MPC | GUI App | mpc-be64.exe |  | 2023-08-16 |
 | mpv.net | GUI App | mpvnet.exe | 6.0.4.0 | 2023-08-17 |
-| Subtitle Edit | GUI App | SubtitleEdit.exe | 4.0 | 2023-09-04 |
+| Subtitle Edit | GUI App | SubtitleEdit.exe | 4.0.2 | 2023-11-19 |
 | VSRip | GUI App | VSRip.exe | 1.0.0.7 | 2011-07-14 |
 | Apple Application Support | Library | CoreAudioToolbox.dll |  |  |
 | AviSynth | Library | AviSynth.dll | 3.7.3 | 2023-07-16 |
 | DirectX 9 | Library | d3d9.dll |  | 2020-12-04 |
 | FFTW | Library | libfftw3-3.dll | 3.3.10 | 2023-06-12 |
-| MediaInfo | Library | MediaInfo.dll | 23.07 | 2023-07-12 |
-| VapourSynth | Library | vapoursynth.dll | R63 | 2023-06-14 |
+| MediaInfo | Library | MediaInfo.dll | 23.11 | 2023-11-30 |
+| VapourSynth | Library | vapoursynth.dll | R65 | 2023-10-29 |
 | Visual C++ 2010 | Library | msvcp100.dll |  | 2016-10-25 |
 | Visual C++ 2012 | Library | msvcp110.dll |  | 2016-07-19 |
 | Visual C++ 2013 | Library | msvcp120.dll |  | 2017-05-24 |
