@@ -1,4 +1,4 @@
-This page is based on the StaxRip version 2.29.0
+This page is based on the StaxRip version 2.31.0
 
 [Console App](Tools#console-app)
 
@@ -48,7 +48,7 @@ This page is based on the StaxRip version 2.29.0
 | EEDI3 | AviSynth Plugin | eedi3.dll | 0.9.2.3 | 2019-01-01 |
 | ExactDedup | AviSynth Plugin | ExactDeDup_x64.dll | 0.0.7Beta | 2021-06-04 |
 | f3kdb Neo | AviSynth Plugin | neo-f3kdb.dll | r9 | 2022-12-16 |
-| ffms2 | AviSynth Plugin | ffms2.dll | 3.0.1.0 1329+20 ad42af1 StvG | 2023-02-15 |
+| ffms2 | AviSynth Plugin | ffms2.dll | v3.0.1.0 1357+34 r1391 4fbfa13 StvG | 2023-12-17 |
 | FFT3D Neo | AviSynth Plugin | neo-fft3d.dll | r11 | 2021-08-17 |
 | FFT3DFilter | AviSynth Plugin | fft3dfilter.dll | 2.10 | 2021-10-18 |
 | FFT3DGPU | AviSynth Plugin | FFT3dGPU.dll | 0.8.6 | 2021-01-04 |
@@ -62,7 +62,7 @@ This page is based on the StaxRip version 2.29.0
 | JincResize | AviSynth Plugin | JincResize.dll | 2.1.2 | 2022-12-23 |
 | JPSDR | AviSynth Plugin | Plugins_JPSDR.dll | 3.3.4 W7 AVX2 | 2023-03-26 |
 | KNLMeansCL | AviSynth Plugin | KNLMeansCL.dll | 1.1.1e | 2020-11-12 |
-| L-SMASH-Works | AviSynth Plugin | LSMASHSource.dll | 1129.0.1.0 20230806 | 2023-08-06 |
+| L-SMASH-Works | AviSynth Plugin | LSMASHSource.dll | 1160 [20231214] | 2023-12-14 |
 | masktools2 | AviSynth Plugin | masktools2.dll | 2.2.30 | 2022-02-19 |
 | MedianBlur2 | AviSynth Plugin | MedianBlur2.dll | 1.1 | 2021-01-30 |
 | MiniDeen | AviSynth Plugin | neo-minideen.dll | r11 | 2021-09-27 |
