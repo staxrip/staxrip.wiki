@@ -81,6 +81,10 @@ Checks if an update is available.
 
 Clears the job list.
 
+### CloseProject
+
+Closes the current project.
+
 ### CopyToClipboard
 
 Copies a string to the clipboard.
@@ -139,6 +143,18 @@ Executes a PowerShell script file.
 ### Exit
 
 Exits StaxRip
+
+### ExitWithoutSaving
+
+Exits StaxRip without saving an unsaved project.
+
+### ExtractHdrMetadata
+
+Extract dynamic HDR metadata from a source file.
+
+| Parameter |
+| --- |
+| sourcePath \<string\> |
 
 ### GenerateWikiContent
 
@@ -246,6 +262,17 @@ Sets the target video bitrate in Kbps.
 | Parameter |
 | --- |
 | Target Video Bitrate \<integer\> |
+
+### SetCrop
+
+Sets crop values
+
+| Parameter | Description |
+| --- | --- |
+| Left Crop \<integer\> | Sets the left crop value. |
+| Top Crop \<integer\> | Sets the top crop value. |
+| Right Crop \<integer\> | Sets the right crop value. |
+| Bottom Crop \<integer\> | Sets the bottom crop value. |
 
 ### SetFilter
 
