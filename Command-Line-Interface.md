@@ -21,7 +21,7 @@ Strings don't have to be enclosed in quotes unless they contain spaces.
 Commands
 --------
 
-### -AddBatchJob:sourcefile
+### AddBatchJob
 
 Adds a batch job for a single file.
 
@@ -29,7 +29,7 @@ Adds a batch job for a single file.
 | --- |
 | sourcefile \<string\> |
 
-### -AddBatchJobs:sourcefiles
+### AddBatchJobs
 
 Adds batch jobs for multiple files.
 
@@ -37,7 +37,7 @@ Adds batch jobs for multiple files.
 | --- |
 | sourcefiles \<string[]\> |
 
-### -AddFilter:active,name,category,script
+### AddFilter
 
 Adds a filter at the end of the script.
 
@@ -48,7 +48,7 @@ Adds a filter at the end of the script.
 | category \<string\> |
 | script \<string\> |
 
-### -AddJob:showConfirmation,templateName,position
+### AddJob
 
 Adds a job to the job list.
 
@@ -58,7 +58,7 @@ Adds a job to the job list.
 | Template Name \<string\> | Name of the template to be loaded after the job was added. Empty to load no template. |
 | Position to insert new job \<integer\> | |
 
-### -AddTags:tags
+### AddTags
 
 Adds tags to the container (works only with mkvmerge).
 
@@ -66,15 +66,19 @@ Adds tags to the container (works only with mkvmerge).
 | --- | --- |
 | Tags \<string\> | name 1 = value 1; name 2 = value 2; etc. |
 
-### -CheckForUpdate
+### CheckForUpdate
 
 Checks if an update is available.
 
-### -ClearJobs
+### ClearJobs
 
 Clears the job list.
 
-### -CopyToClipboard:value
+### CloseProject
+
+Closes the current project.
+
+### CopyToClipboard
 
 Copies a string to the clipboard.
 
@@ -82,7 +86,7 @@ Copies a string to the clipboard.
 | --- | --- |
 | Value \<string\> | Copies text to the clipboard. May contain macros. |
 
-### -DeleteFiles:dir,filter
+### DeleteFiles
 
 Deletes files in a given directory.
 
@@ -91,7 +95,7 @@ Deletes files in a given directory.
 | Directory \<string\> | Directory in which to delete files. |
 | Filter \<string\> | Example: '.txt .log' |
 
-### -DynamicMenuItem:id
+### DynamicMenuItem
 
 Placeholder for dynamically updated menu items.
 
@@ -99,7 +103,7 @@ Placeholder for dynamically updated menu items.
 | --- | --- |
 | ID \<dynamicmenuitemid\> | Audio1Profiles, Audio2Profiles, EncoderProfiles, FilterSetupProfiles, MuxerProfiles, RecentProjects, TemplateProjects, HelpApplications, Scripts, AddFilters, InsertFilters, ReplaceFilters, FilterCategory |
 
-### -ExecuteCommandLine:commandLine,waitForExit,showProcessWindow,useShellExecute,workingDirectory
+### ExecuteCommandLine
 
 Executes a command line. If Shell Execute is disabled then macros are passed in as environment variables.
 
@@ -111,7 +115,7 @@ Executes a command line. If Shell Execute is disabled then macros are passed in 
 | Use Shell Execute \<boolean\> | Executes the command line using the shell. Available when the Show Process Window option is disabled. |
 | Working Directory \<string\> | Working directory the process will use. |
 
-### -ExecutePowerShellCode:code,externalShell
+### ExecutePowerShellCode
 
 Executes PowerShell code.
 
@@ -120,7 +124,7 @@ Executes PowerShell code.
 | Script Code \<string\> | PowerShell script code to be executed. Macros are expanded. |
 | Use External Shell \<boolean\> | Execute in StaxRip to automate StaxRip or use external shell. |
 
-### -ExecutePowerShellFile:filepath,args
+### ExecutePowerShellFile
 
 Executes a PowerShell script file.
 
@@ -129,15 +133,27 @@ Executes a PowerShell script file.
 | File Path \<string\> | Filepath to a PowerShell script file. May contain macros. |
 | Arguments \<string\> | Semicolon separated arguments passed to the script host. May contain macros. |
 
-### -Exit
+### Exit
 
 Exits StaxRip
 
-### -GenerateWikiContent
+### ExitWithoutSaving
+
+Exits StaxRip without saving an unsaved project.
+
+### ExtractHdrMetadata
+
+Extract dynamic HDR metadata from a source file.
+
+| Parameter |
+| --- |
+| sourcePath \<string\> |
+
+### GenerateWikiContent
 
 Generates various wiki content.
 
-### -ImportVideoEncoderCommandLine:commandLine
+### ImportVideoEncoderCommandLine
 
 Changes video encoder settings.
 
@@ -145,7 +161,7 @@ Changes video encoder settings.
 | --- |
 | Command Line \<string\> |
 
-### -LoadProfile:videoProfile,audioProfile1,audioProfile2
+### LoadProfile
 
 Loads an audio or video profile.
 
@@ -155,7 +171,7 @@ Loads an audio or video profile.
 | Audio 1 \<string\> |
 | Audio 2 \<string\> |
 
-### -LoadSourceFile:path
+### LoadSourceFile
 
 Loads a source file.
 
@@ -163,7 +179,7 @@ Loads a source file.
 | --- |
 | Source File Path \<string\> |
 
-### -LoadSourceFiles:paths
+### LoadSourceFiles
 
 Loads multiple source files.
 
@@ -171,7 +187,7 @@ Loads multiple source files.
 | --- |
 | Source File Paths \<string\> |
 
-### -LoadTemplate:name
+### LoadTemplate
 
 Loads a template.
 
@@ -179,7 +195,7 @@ Loads a template.
 | --- |
 | name \<string\> |
 
-### -OpenHelpTopic:topic
+### OpenHelpTopic
 
 Opens a given help topic in the help browser.
 
@@ -187,7 +203,7 @@ Opens a given help topic in the help browser.
 | --- | --- |
 | Help Topic \<string\> | Name of the help topic to be opened. |
 
-### -PlaySound:FilePath,Volume
+### PlaySound
 
 Plays audio file.
 
@@ -196,35 +212,35 @@ Plays audio file.
 | FilePath \<string\> | Filepath to a mp3, wav or wmv sound file. |
 | Volume (%) \<integer\> | |
 
-### -ResetSettings
+### ResetSettings
 
 Shows a dialog allowing to reset specific settings.
 
-### -SaveGIF
+### SaveGIF
 
 Shows an Open File dialog to generate a short GIF.
 
-### -SaveMKVHDR
+### SaveMKVHDR
 
 Shows an Open File dialog to add the remaining HDR10 Metadata to a MKV file.
 
-### -SavePNG
+### SavePNG
 
 Shows an Open File dialog to create a high quality PNG animation.
 
-### -SaveProject
+### SaveProject
 
 Saves the current project.
 
-### -SaveProjectAs
+### SaveProjectAs
 
 Saves the current project.
 
-### -SaveProjectAsTemplate
+### SaveProjectAsTemplate
 
 Saves the current project as template.
 
-### -SaveProjectPath:path
+### SaveProjectPath
 
 Saves the current project at the specified path.
 
@@ -232,7 +248,7 @@ Saves the current project at the specified path.
 | --- | --- |
 | path \<string\> | The path may contain macros. |
 
-### -SetBitrate:bitrate
+### SetBitrate
 
 Sets the target video bitrate in Kbps.
 
@@ -240,7 +256,18 @@ Sets the target video bitrate in Kbps.
 | --- |
 | Target Video Bitrate \<integer\> |
 
-### -SetFilter:name,category,script
+### SetCrop
+
+Sets crop values
+
+| Parameter | Description |
+| --- | --- |
+| Left Crop \<integer\> | Sets the left crop value. |
+| Top Crop \<integer\> | Sets the top crop value. |
+| Right Crop \<integer\> | Sets the right crop value. |
+| Bottom Crop \<integer\> | Sets the bottom crop value. |
+
+### SetFilter
 
 Sets a filter replacing an existing filter of same category.
 
@@ -250,7 +277,7 @@ Sets a filter replacing an existing filter of same category.
 | category \<string\> |
 | script \<string\> |
 
-### -SetHideDialogsOption:hide
+### SetHideDialogsOption
 
 Sets the project option 'Hide dialogs asking to demux, source filter etc.'
 
@@ -258,7 +285,7 @@ Sets the project option 'Hide dialogs asking to demux, source filter etc.'
 | --- |
 | hide \<boolean\> |
 
-### -SetPercent:value
+### SetPercent
 
 Sets the bitrate according to the compressibility.
 
@@ -266,7 +293,7 @@ Sets the bitrate according to the compressibility.
 | --- |
 | Percent Value \<integer\> |
 
-### -SetSize:targetSize
+### SetSize
 
 Sets the target file size in MB.
 
@@ -274,7 +301,7 @@ Sets the target file size in MB.
 | --- |
 | Target File Size \<integer\> |
 
-### -SetTargetFile:path
+### SetTargetFile
 
 Sets the file path of the target file.
 
@@ -282,7 +309,7 @@ Sets the file path of the target file.
 | --- |
 | Target File Path \<string\> |
 
-### -SetTargetImageSize:width,height
+### SetTargetImageSize
 
 Sets the target image size.
 
@@ -291,7 +318,7 @@ Sets the target image size.
 | width \<integer\> |
 | height \<integer\> |
 
-### -SetTargetImageSizeByPixel:pixel
+### SetTargetImageSizeByPixel
 
 Sets the target image size by pixels (width x height).
 
@@ -299,15 +326,15 @@ Sets the target image size by pixels (width x height).
 | --- |
 | pixel \<integer\> |
 
-### -ShowAdvancedScriptInfo
+### ShowAdvancedScriptInfo
 
 Shows advanced AviSynth/VapourSynth output script info using various tools.
 
-### -ShowAppsDialog
+### ShowAppsDialog
 
 Dialog to manage external tools.
 
-### -ShowAudioProfilesDialog:number
+### ShowAudioProfilesDialog
 
 Dialog to manage audio profiles.
 
@@ -315,63 +342,63 @@ Dialog to manage audio profiles.
 | --- |
 | Track Number (0 or 1) \<integer\> |
 
-### -ShowCodePreview
+### ShowCodePreview
 
 Dialog to preview script code.
 
-### -ShowCropDialog
+### ShowCropDialog
 
 Shows the crop dialog to crop borders.
 
-### -ShowDemuxTool
+### ShowDemuxTool
 
 Allows to use StaxRip's demuxing GUIs independently.
 
-### -ShowEncoderProfilesDialog
+### ShowEncoderProfilesDialog
 
 Shows a dialog to manage video encoder profiles.
 
-### -ShowEventCommandsDialog
+### ShowEventCommandsDialog
 
 Shows the Event Command dialog.
 
-### -ShowFileBrowserToOpenProject
+### ShowFileBrowserToOpenProject
 
 Shows a file browser to open a project file.
 
-### -ShowFilterProfilesDialog
+### ShowFilterProfilesDialog
 
 Dialog to configure filter profiles.
 
-### -ShowFiltersEditor
+### ShowFiltersEditor
 
 Dialog to edit filters.
 
-### -ShowFilterSetupProfilesDialog
+### ShowFilterSetupProfilesDialog
 
 Dialog to configure filter setup profiles.
 
-### -ShowHardcodedSubtitleDialog
+### ShowHardcodedSubtitleDialog
 
 Shows a dialog to add a hardcoded subtitle.
 
-### -ShowJobsDialog
+### ShowJobsDialog
 
 Dialog to manage batch jobs.
 
-### -ShowLogFile
+### ShowLogFile
 
 Shows the log file with the built-in log file viewer.
 
-### -ShowMacrosDialog
+### ShowMacrosDialog
 
 Dialog that shows available macros.
 
-### -ShowMainMenuEditor
+### ShowMainMenuEditor
 
 Dialog to configure the main menu.
 
-### -ShowMediaInfo:filepath
+### ShowMediaInfo
 
 Shows media info on a given file.
 
@@ -379,15 +406,15 @@ Shows media info on a given file.
 | --- | --- |
 | Filepath \<string\> | May contain macros. |
 
-### -ShowMediaInfoBrowse
+### ShowMediaInfoBrowse
 
 Shows an Open File dialog to show media info.
 
-### -ShowMediaInfoFolderViewDialog
+### ShowMediaInfoFolderViewDialog
 
 Presents MediaInfo of all files in a folder in a grid view.
 
-### -ShowMessageBox:mainInstruction,content,icon
+### ShowMessageBox
 
 Shows a message box.
 
@@ -397,103 +424,103 @@ Shows a message box.
 | Content \<string\> | May contain macros. |
 | Icon \<taskicon\> | None, Info, Warning, Question, Error, Shield |
 
-### -ShowMkvInfo
+### ShowMkvInfo
 
 Shows an Open File dialog to open a file to be shown by the console tool mkvinfo.
 
-### -ShowMuxerProfilesDialog
+### ShowMuxerProfilesDialog
 
 Dialog to manage Muxer profiles.
 
-### -ShowOpenSourceBatchFilesDialog
+### ShowOpenSourceBatchFilesDialog
 
 Dialog to open a file batch source.
 
-### -ShowOpenSourceBlurayFolderDialog
+### ShowOpenSourceBlurayFolderDialog
 
 Dialog to open a Blu-ray folder source.
 
-### -ShowOpenSourceDialog
+### ShowOpenSourceDialog
 
 Dialog to open source files.
 
-### -ShowOpenSourceMergeFilesDialog
+### ShowOpenSourceMergeFilesDialog
 
 Dialog to open a merged files source.
 
-### -ShowOpenSourceMultipleFilesDialog
+### ShowOpenSourceMultipleFilesDialog
 
 Dialog to open multiple file sources.
 
-### -ShowOpenSourceSingleFileDialog
+### ShowOpenSourceSingleFileDialog
 
 Dialog to open a single file source.
 
-### -ShowOptionsDialog
+### ShowOptionsDialog
 
 Dialog to configure project options.
 
-### -ShowPreview
+### ShowPreview
 
 Window to preview or cut the video.
 
-### -ShowPreviewDialog
+### ShowPreviewDialog
 
 Dialog to preview or cut the video.
 
-### -ShowRemovedFunctionalityMessage
+### ShowRemovedFunctionalityMessage
 
 Shows a message about removed functionality.
 
-### -ShowScriptInfo
+### ShowScriptInfo
 
 Shows info about the output AviSynth/VapourSynth script.
 
-### -ShowSettingsDialog
+### ShowSettingsDialog
 
 Shows the settings dialog.
 
-### -ShowSizeMenuEditor
+### ShowSizeMenuEditor
 
 Menu editor for the size menu.
 
-### -ShowThumbnailerDialogAsync
+### ShowThumbnailerDialogAsync
 
 Shows a dialog to select files, for those thumbnail sheets are created.
 
-### -ShowVideoComparison
+### ShowVideoComparison
 
 Shows a dialog to compare different videos.
 
-### -Shutdown
+### Shutdown
 
 Shut down PC.
 
-### -Standby
+### Standby
 
 Standby PC.
 
-### -StartAutoCrop
+### StartAutoCrop
 
 Crops borders automatically.
 
-### -StartCompCheck
+### StartCompCheck
 
 Starts the compressibility check.
 
-### -StartEncoding
+### StartEncoding
 
 Creates a job and runs the job list.
 
-### -StartJobs
+### StartJobs
 
 Runs all active jobs of the job list.
 
-### -StartSmartCrop
+### StartSmartCrop
 
 Crops borders automatically until the proper aspect ratio is found.
 
-### -StartTool:name
+### StartTool
 
 Starts a tool by name as shown in the app manage dialog.
 
@@ -501,11 +528,11 @@ Starts a tool by name as shown in the app manage dialog.
 | --- | --- |
 | Tool Name \<string\> | Tool name as shown in the app manage dialog. |
 
-### -Test
+### Test
 
 Development tests.
 
-### -WriteLog:header,message
+### WriteLog
 
 Writes a log message to the log file.
 
