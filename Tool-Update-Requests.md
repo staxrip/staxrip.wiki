@@ -9,7 +9,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ## App requests
 ### Existing
 
-- [eac3to 3.43](https://www.rationalqm.us/eac3to/)
+- Currently none
 
 ### New
 
@@ -18,8 +18,6 @@ You can also request new video filter profiles for the filter menu. However, _on
 ## AviSynth requests
 ### Existing
 - ~~[Bwdif v1.2.5](https://github.com/Asd-g/AviSynth-BWDIF/releases/download/1.2.5/BWDIF-1.2.5.7z)~~ » see https://github.com/staxrip/staxrip/blob/master/Changelog.md#v2200-2023-06-07
-- [TIVTC 1.0.28](https://github.com/pinterf/TIVTC/releases/tag/v1.0.28)
-- [TDeint 1.9](https://github.com/pinterf/TIVTC/releases/tag/v1.0.28)
 
 ### New
 
@@ -36,13 +34,10 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 - Currently none
 
-
 ## Dual plug-in requests
 ### Existing
 
-- [ffms2_r1363](https://forum.doom9.org/showthread.php?p=1989259#post1989259) » not at the moment because of some possible issues with national letters file names
-- [ffms2 r1391](https://codeberg.org/StvG/ffms2/releases/tag/r1391)
-- [L-SMASH-Works 20231214 1160.0.0.0](https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/tag/1160.0.0.0)
+- Currently none
 
 ### New
 
