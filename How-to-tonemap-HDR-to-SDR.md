@@ -2,13 +2,13 @@ If your hardware or video renderer cannot handle HDR videos, you need to _tonema
 
 ![HDR video not properly tonemapped](https://i.imgur.com/HDjmPtv.jpg)
 
-Four tonemapping methods are available in StaxRip.
+Five tonemapping methods are available in StaxRix.
 
 For all methods, you need to disable `Import VUI metadata` in `Options` > `Video` (for template/project) in order to prevent the source VUI metadata from getting into the encoder settings.
 
 ![](https://i.imgur.com/L9QTlTz.jpg)
 
-For Methods 2 & 3, you need to refer to [this how-to](https://github.com/staxrip/staxrip/wiki/How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip) and have `DGTonemap` or `DGHDRtoSDR` ready. And it helps to enable default MT(multi-thread) mode to `2`(`MT_MULTI_INSTANCE`) (AVS only).
+For Methods 3 & 4, you need to refer to [this how-to](https://github.com/staxrip/staxrip/wiki/How-to-register-DGTonemap-&-DGHDRtoSDR-filters-in-StaxRip) and have `DGTonemap` or `DGHDRtoSDR` ready. And it helps to enable default MT(multi-thread) mode to `2`(`MT_MULTI_INSTANCE`) (AVS only).
 
 ![](https://i.imgur.com/1Hqf1tV.jpg)
 
@@ -16,14 +16,20 @@ For Methods 2 & 3, you need to refer to [this how-to](https://github.com/staxrip
 SetFilterMTMode("DEFAULT_MT_MODE", 2)
 ```
 
-(This is also true for Method 1.)
+(This is also true for Method 2.)
 
-For Method 4, you need to have either an Nvidia graphics card that can run `NVEnc` or an AMD graphics card that supports `VCEEnc`.
+For Method 5, you need to have either an Nvidia graphics card that can run `NVEnc` or an AMD graphics card that supports `VCEEnc`.
 
 For any method, it is recommended that you construct the script/encoder settings with no source loaded and _**save the project as a template**_ for later use.
 
 
-## Method 1: HDRTools (AVS only, Preview possible)
+## Method 1: LibPlacebo (AVS and VPY, Preview possible)
+
+![image](https://github.com/staxrip/staxrip/assets/50659978/9a0599fc-9043-4421-ac6c-2527c9941e41)
+
+Starting with v2.26.0, LibPlacebo is integrated in StaxRip for AviSynth and VapourSynth. Once selected, you get a few options to choose from. 
+
+## Method 2: HDRTools (AVS only, Preview possible)
 
 Starting in v2.7.0, HDRTools is available as the default HDR to SDR tonemapping filter menu.
 
@@ -34,7 +40,7 @@ You can see whether the source HDR video is PQ or HLG on its mediainfo.
 > FYI, PQ(Perceptual Quantizer) = st2084 = SMPTE ST 2084, and HLG(Hybrid Log-Gamma) = std-b67 = arib-std-b67
 
 
-## Method 2: DGTonemap (AVS only, Preview possible)
+## Method 3: DGTonemap (AVS only, Preview possible)
 
 A sample filter composition is as follows:
 
@@ -72,7 +78,7 @@ z_ConvertFormat(pixel_type="YV12", colorspace_op="rgb:linear:2020:l=>709:709:709
 For more info on `z_ConvertFormat` filter, see [here](http://avisynth.nl/index.php/Avsresize).
 
 
-## Method 3: DGHDRtoSDR (AVS/VS, Preview possible)
+## Method 4: DGHDRtoSDR (AVS/VS, Preview possible)
 
 A sample AVS filter composition is as follows:
 
@@ -104,7 +110,7 @@ Add `fulldepth=true` option if you want the output pixel format to be `YUV420P16
 For reference, see [manolito's test result](https://forum.doom9.org/showthread.php?p=1943079#post1943079) in tweaking `DGHDRtoSDR` for better option settings.
 
 
-## Method 4: Embedded `--vpp-colorspace` filter in NVEnc or VCEEnc (**Preview not available**)
+## Method 5: Embedded `--vpp-colorspace` filter in NVEnc or VCEEnc (**Preview not available**)
 
 In `VPP` > `Colorspace`, activate `Colorspace` filter as follows:
 
