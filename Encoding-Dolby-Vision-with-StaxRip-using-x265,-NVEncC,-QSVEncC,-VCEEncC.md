@@ -27,23 +27,78 @@ When it comes to cropping, the settings in `Images » Crop` are also important. 
 Since `v2.35` StaxRip ensures, that you get proper results without distracting the encode. This means, that you cannot crop more than the metadata allows you to do. If you try to crop too far into the image, you get a decent warning by the *Assistant*, telling you which side if affected, that you cannot skip. To ensure the max crop is set, the `Auto Crop` feature is enhanced to take the given metadata into account. You just have to open the source file and everything else is being prepared by StaxRip - for all types of *Dolby Vision* videos.
 
 ***No crop even when there is a letterbox...***  
-However there might be use cases, where you want to alter the cropping, for example when the image seems to have continuous same letterboxes, but StaxRip does not let you crop it. As it turned out, some videos have uncropped intros and outros, that use metadata as well, and StaxRip will (of course) protect those. So in order to solve the issue there are the following options:
+However there might be use cases, where you want to alter the cropping, for example when the image seems to have continuous same letterboxes, but StaxRip does not let you crop it. As it turned out, some videos have uncropped intros and outros, that use metadata as well, and StaxRip will (of course) protect those. So in order to solve the issue, you have to ignore these scenes, meaning you literally *destroy the image or visual experience* for that scene. If it's even visible depends on the scene itself and the metadata - maybe it's just a black screen. There are the following options to solve the issue:
 
 #### Manual Threshold:
-So in order to ignore the first and/or last seconds, you can set up a threshold in frames. This is what `Dolby Vision AutoCrop Threshold` is for *(see Figure B1)*. To not harm the outcome unintentionally, the feature is disabled by default, meaning the values are set to `0`, but you can adjust them depending on your needs and/or source files. Typical values would be around `100`-`500` frames for both start and end. They can also be adjusted after opening the video file, the crop will then be adjusted automatically, regardless what was set before.
+So in order to ignore the first and/or last seconds, you can set up a threshold in frames. This is what `Dolby Vision AutoCrop Threshold` is for *(see Figure B1)*. To not harm the outcome unintentionally, the feature is disabled by default, meaning the values are set to `0`, but you can adjust them depending on your needs and/or source files. Typical values would be around `100`-`500` frames for both start and end. They can also be adjusted after opening the video file, the crop will then be adjusted automatically, regardless what was set before.  
+You may want to check out *Manual Alteration*, especially *(Data D1)*, to know how to read out the exact scene change in case you want/need it.
 
 #### Manual Alteration:
-*Coming soon...*
+When the extraction of *Dolby Vision* metadata is enabled *(see Figure A1)* StaxRip extracts the RPU file and exports the *Level5* data out of it, all using `dovi_tool`. Usually this file can be found in the Temp folder and it's name is `HDRDVmetadata_L5.json`. This file includes the "scenes", connected by `id` and separated in 2 blocks: `presets` and `edits`. To manually alter the data to get rid of the *blocking* scene(s), that StaxRip protects, you have to identify the one(s) that is/are causing it and verify, that it is not *important* for the video experience. So the relevant scenes are usually at the beginning and/or the end. Identify them and replace the values with high ones, such as `9999`, but at least with the lowest one that are important to protect. In *Data 2* I decided to copy the values from the main scene. After that, you have to save the file and open the source file again in StaxRip - opening the saved project will not work! Because the metadata files are not overwritten by StaxRip, this time it won't complain anymore and, depending on your settings, auto crop the video based on the metadata.  
+⚠️ Be careful, otherwise you might destroy the encode!
+
+<details>
+<summary><i>Data 1:</i> Typical Level5 data of a video with uncropped metadata at the beginning</summary>
+
+```json
+{
+  "crop": true,
+  "presets": [
+    {
+      "id": 0,
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    {
+      "id": 1,
+      "left": 0,
+      "right": 0,
+      "top": 276,
+      "bottom": 276
+    }
+  ],
+  "edits": {
+    "0-311": 0,
+    "312-186545": 1
+  }
+}
+```
+</details>
+
+<details>
+<summary><i>Data 2:</i> Altered Level5 data to ignore the intro scene and crop the video</summary>
+
+```json
+{
+  "crop": true,
+  "presets": [
+    {
+      "id": 0,
+      "left": 0,
+      "right": 0,
+      "top": 276,
+      "bottom": 276
+    },
+    {
+      "id": 1,
+      "left": 0,
+      "right": 0,
+      "top": 276,
+      "bottom": 276
+    }
+  ],
+  "edits": {
+    "0-311": 0,
+    "312-186545": 1
+  }
+}
+```
+</details>
 
 *Figure B1:*  
 <img src="https://github.com/staxrip/staxrip/assets/50659978/fabb46dd-fca6-467a-834f-69356dafa530" width="700">
-
-
-
-
-
-
-
 
 --------------------------------
 
