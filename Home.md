@@ -163,7 +163,7 @@ Guides
 - [[How to tonemap HDR to SDR]]
 - [[Encoding Dynamic HDR10plus with StaxRip using x265, NVEncC, QSVEncC, VCEEncC]]
 - [[Encoding Dolby Vision with StaxRip]]
-- [[Subtitles: how to hardcode them]]
+- [[How to hardcode subtitles]]
 - [[How to handle .ts and .m2ts files in StaxRip]]
 - [[qsvenc bitrate modes]]
 - [[x264 x265 Custom Quality Definitions]]
