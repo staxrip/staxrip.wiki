@@ -110,7 +110,7 @@ A template can be saved using:
 > [!NOTE] 
 > Saving a template is possible only if no video is loaded in StaxRip.
 
-# Video Encooding
+# Video Encoding
 
 Supported encoders are:
 

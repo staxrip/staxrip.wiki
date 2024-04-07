@@ -1,4 +1,4 @@
-Hardcoding the subtitles to your video could be done in several ways, although it is recommended not the harcode them, i.e. just multiplex them to the container file, here is how to hardcode them:
+Hardcoding the subtitles to your video could be done in several ways, although it is recommended not the hardcode them, i.e. just multiplex them to the container file, here is how to hardcode them:
 
 ### Method 1 - AviSynth
 
