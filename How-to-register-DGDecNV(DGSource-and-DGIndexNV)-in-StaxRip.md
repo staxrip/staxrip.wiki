@@ -13,7 +13,7 @@ This page shows how to register **DGDecNV** in StaxRip using the macro `%setting
 
 ![](https://i.imgur.com/FaD1pb1.jpg)
 
-So your DGDecNV folder becomes `%settings_dir%Plugins\Dual\DGDecNV`.
+So your DGDecNV folder becomes `%settings_dir%\Plugins\Dual\DGDecNV`.
 
 Use the default x64 build and don't forget to rename `DGIndexNV.exe.manifest~` to `DGIndexNV.exe.manifest`. This makes the generated `dgi` file encoded in UTF-8.
 
@@ -27,7 +27,7 @@ Use the default x64 build and don't forget to rename `DGIndexNV.exe.manifest~` t
 
 ```
 DGSource =
-    LoadPlugin("%settings_dir%Plugins\Dual\DGDecNV\DGDecodeNV.dll")
+    LoadPlugin("%settings_dir%\Plugins\Dual\DGDecNV\DGDecodeNV.dll")
     DGSource("%source_file%")
 ```
 
@@ -37,7 +37,7 @@ DGSource =
 
 ```
 DGSource =
-    LoadPlugin("%settings_dir%Plugins\Dual\DGDecNV\DGDecodeNV.dll")
+    LoadPlugin("%settings_dir%\Plugins\Dual\DGDecNV\DGDecodeNV.dll")
     # deinterlace: 0/1/2 (default: 0) (Nvidia PureVideo Deinterlacer)
     # 0: no deinterlacing / 1: single rate deinterlacing / 2: double rate deinterlacing (bobbing)
     # fieldop: 0/1/2 (default: 0)
@@ -59,7 +59,7 @@ For VapourSynth, switch to the VapourSynth mode and repeat similar steps as foll
 
 ```
 DGSource =
-    core.std.LoadPlugin(r"%settings_dir%Plugins\Dual\DGDecNV\DGDecodeNV.dll")
+    core.std.LoadPlugin(r"%settings_dir%\Plugins\Dual\DGDecNV\DGDecodeNV.dll")
     clip = core.dgdecodenv.DGSource(r"%source_file%")
 ```
 
@@ -67,7 +67,7 @@ Or alternatively, incorporate hardware filter options (for deinterlacing/IVTC-in
 
 ```
 DGSource =
-    core.std.LoadPlugin(r"%settings_dir%Plugins\Dual\DGDecNV\DGDecodeNV.dll")
+    core.std.LoadPlugin(r"%settings_dir%\Plugins\Dual\DGDecNV\DGDecodeNV.dll")
     # deinterlace: 0/1/2 (default: 0) (Nvidia PureVideo Deinterlacer)
     # 0: no deinterlacing / 1: single rate deinterlacing / 2: double rate deinterlacing (bobbing)
     # fieldop: 0/1/2 (default: 0)
@@ -91,7 +91,7 @@ You can create 2 types of preprocessors with DGIndexNV _depending on the input f
 
 ![](https://i.imgur.com/x3xI2bw.jpg)
 
-Command: `"%settings_dir%Plugins\Dual\DGDecNV\DGIndexNV.exe"`
+Command: `"%settings_dir%\Plugins\Dual\DGDecNV\DGIndexNV.exe"`
 
 Arguments: `-i %source_files_comma% -o "%temp_file%.dgi" -h`
 
@@ -102,7 +102,7 @@ Arguments: `-i %source_files_comma% -o "%temp_file%.dgi" -h`
 
 ![](https://i.imgur.com/aI0Ntso.jpg)
 
-Command: `"%settings_dir%Plugins\Dual\DGDecNV\DGIndexNV.exe"`
+Command: `"%settings_dir%\Plugins\Dual\DGDecNV\DGIndexNV.exe"`
 
 Arguments: `-i %source_files_comma% -o "%temp_file%.dgi" -a -h`
 
@@ -143,6 +143,6 @@ Shortcut Key(optional): `Ctrl+Alt+I` (your choice)
 
 **Command**: `ExecuteCommandLine`
 
-**Command Line**: `"%settings_dir%Plugins\Dual\DGDecNV\DGIndexNV.exe"`
+**Command Line**: `"%settings_dir%\Plugins\Dual\DGDecNV\DGIndexNV.exe"`
 
 Working Directory: `%source_dir%`
