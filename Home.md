@@ -92,8 +92,9 @@ StaxRip is free to use under MIT license. If you want to contribute, you can rep
 ##### **Donation**
 If you want to donate for the huge amount of time and effort, you can do it by using those links:
 
-- https://ko-fi.com/dendraspis
-- https://www.buymeacoffee.com/dendraspis
+- https://patreon.com/Dendraspis
+- https://ko-fi.com/Dendraspis
+- https://www.buymeacoffee.com/Dendraspis
 
 Any contribution is highly appreciated! 
 
