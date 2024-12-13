@@ -32,7 +32,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 
 ### New
 
-- Currently none
+- [mvmulti v24](https://github.com/dubhater/vapoursynth-mvtools/releases/tag/v24)
 
 ## Dual plug-in requests
 ### Existing
