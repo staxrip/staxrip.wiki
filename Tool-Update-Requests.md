@@ -9,7 +9,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ## App requests
 ### Existing
 
-- [NVEnc 7.81](https://github.com/rigaya/NVEnc/releases/tag/7.81)
+- [NVEnc 7.81](https://github.com/rigaya/NVEnc/releases/tag/7.81) » fix for Dolby Vision
 
 ### New
 
