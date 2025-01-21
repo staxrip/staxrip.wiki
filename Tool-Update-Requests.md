@@ -9,7 +9,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ## App requests
 ### Existing
 
-- [NVEnc 7.81](https://github.com/rigaya/NVEnc/releases/tag/7.81) » fix for Dolby Vision
+- Currently none
 
 ### New
 
@@ -37,7 +37,7 @@ You can also request new video filter profiles for the filter menu. However, _on
 ## Dual plug-in requests
 ### Existing
 
-- [BestSource R6](https://github.com/vapoursynth/bestsource/releases/download/R6/BestSource-R6.7z)
+- Currently none
 
 ### New
 
