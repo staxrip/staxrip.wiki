@@ -5,7 +5,7 @@ Most popular single-layer profiles are 5(Dolby Vision only), 8.1(HDR10 compatibl
 Profile 7 is a typical dual-layer profile that is used in Dolby Vision 4K UHD Blu-ray content. It is composed of a _base layer_ (BL, usually UHD), and an _enhancement layer_ (EL, FHD). 
 
 Currently all encoders, that support *Dolby Vision RPU metadata*, are supported.  
-Those are `x265`, `NVEncC` and `QSVEncC`.
+Those are `x265`, `NVEncC`, `QSVEncC` and `VCEEncC`.
 
 Since `v2.35.0` StaxRip is able to properly extract the metadata, alter it if needed and hand over the metadata to the encoder. The responsible options are called `Extract HDR metadata`, which can limit the extraction, `RPU Conversion Mode` to convert the metadata into another profile and `Import VUI metadata` which copies and sets all necessary encoder settings. You can find them in `Options » Video` and by default they are set to ensure the most compatible option.
 
