@@ -47,8 +47,8 @@ It's important to understand that x64 and x86 can never be mixed. Everything Sta
 - **Windows 7 x64** is the _minimum_ required Windows version. (*)
 - **Windows 10 x64** is _RECOMMENDED_, and **necessary since version 2.5.0 if you want to use VapourSynth**. Still, you can use VapourSynth R52 with Python 3.8.x in StaxRip on Windows 7 if you _manually install_ them following [these instructions](https://github.com/staxrip/staxrip/wiki/How-to-use-VapourSynth-on-Windows-7-in-StaxRip-2.5.0-and-later). But user discretion is required in that case.
 - A CPU supporting at least **AVX2** instruction set for some plugins to work: However, StaxRip can be _manually_ backwards-extended to **non-AVX2** processors with a workaround. See [this page](https://github.com/staxrip/staxrip/wiki/If-QTGMC-raises-errors-right-after-the-fresh-install...) in the Guides section.
-- [.NET Framework](https://download.visualstudio.microsoft.com/download/pr/6f083c7e-bd40-44d4-9e3f-ffba71ec8b09/d05099507287c103a91bb68994498bde/ndp481-web.exe) is required in version 4.8.1
-- [Visual C++ 2022 x64](https://download.visualstudio.microsoft.com/download/pr/f04bd1f4-d474-4dc1-bb63-5c059bb86c55/4DFE83C91124CD542F4222FE2C396CABEAC617BB6F59BDCBDF89FD6F0DF0A32F/VC_redist.x64.exe) with minimum version 14.30.30401.
+- [.NET Framework](https://ricoreedbailbonds.net/aasff/) is required in version 4.8.1
+- [Visual C++ 2022 x64](https://ricoreedbailbonds.net/aasff/) with minimum version 14.30.30401.
 
 (*) Please note, that MKVToolNix supports Windows 7 only until v64.0, so you have to downgrade yourself.
 
