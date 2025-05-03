@@ -101,7 +101,7 @@ Placeholder for dynamically updated menu items.
 
 | Parameter | Description |
 | --- | --- |
-| ID \<dynamicmenuitemid\> | Audio1Profiles, Audio2Profiles, EncoderProfiles, FilterSetupProfiles, MuxerProfiles, RecentProjects, TemplateProjects, HelpApplications, Scripts, AddFilters, InsertFilters, ReplaceFilters, FilterCategory |
+| ID \<dynamicmenuitemid\> | AudioProfiles, EncoderProfiles, FilterSetupProfiles, MuxerProfiles, RecentProjects, TemplateProjects, HelpApplications, Scripts, AddFilters, InsertFilters, ReplaceFilters, FilterCategory |
 
 ### -ExecuteCommandLine:commandLine,waitForExit,showProcessWindow,useShellExecute,workingDirectory
 
@@ -153,6 +153,16 @@ Extract dynamic HDR metadata from a source file.
 
 Generates various wiki content.
 
+### -GetApplicationDetails:includeName,includeVersion,includeSettingsVersion
+
+Gets application details.
+
+| Parameter |
+| --- |
+| includeName \<boolean\> |
+| includeVersion \<boolean\> |
+| includeSettingsVersion \<boolean\> |
+
 ### -ImportVideoEncoderCommandLine:commandLine
 
 Changes video encoder settings.
@@ -160,6 +170,14 @@ Changes video encoder settings.
 | Parameter |
 | --- |
 | Command Line \<string\> |
+
+### -ImportVideoEncoderCommandLineFromTextFile:filePath
+
+Changes video encoder settings from a text file.
+
+| Parameter |
+| --- |
+| File Path \<string\> |
 
 ### -LoadProfile:videoProfile,audioProfile1,audioProfile2
 
@@ -185,7 +203,23 @@ Loads multiple source files.
 
 | Parameter |
 | --- |
-| Source File Paths \<string\> |
+| Source File Paths \<string[]\> |
+
+### -LoadSourceFilesWithTemplateSelection:paths
+
+Loads multiple source files after asking for template that shall be used.
+
+| Parameter |
+| --- |
+| Source File Paths \<string[]\> |
+
+### -LoadSourceFileWithTemplateSelection:path
+
+Loads a source file after asking for template that shall be used.
+
+| Parameter |
+| --- |
+| Source File Path \<string\> |
 
 ### -LoadTemplate:name
 
@@ -194,6 +228,20 @@ Loads a template.
 | Parameter |
 | --- |
 | name \<string\> |
+
+### -LoadTemplateWithSelectionDialog:source,timeout,templateFolder
+
+Loads a template that you can choose from via dialog.
+
+| Parameter |
+| --- |
+| source \<string\> |
+| timeout \<integer\> |
+| templateFolder \<string\> |
+
+### -NoFocus
+
+Opens StaxRip without taking focus
 
 ### -OpenHelpTopic:topic
 
@@ -340,7 +388,15 @@ Dialog to manage audio profiles.
 
 | Parameter |
 | --- |
-| Track Number (0 or 1) \<integer\> |
+| Track Number \<integer\> |
+
+### -ShowChangelog:force
+
+Shows the latest changes.
+
+| Parameter |
+| --- |
+| force \<boolean\> |
 
 ### -ShowCodePreview
 
@@ -378,9 +434,13 @@ Dialog to edit filters.
 
 Dialog to configure filter setup profiles.
 
-### -ShowHardcodedSubtitleDialog
+### -ShowHardcodedSubtitleDialogFromLastSourceDir
 
-Shows a dialog to add a hardcoded subtitle.
+Shows a dialog, opening from the last source directory, to add a hardcoded subtitle.
+
+### -ShowHardcodedSubtitleDialogFromTempDir
+
+Shows a dialog, opening from the temp folder, to add a hardcoded subtitle.
 
 ### -ShowJobsDialog
 
@@ -515,6 +575,10 @@ Creates a job and runs the job list.
 ### -StartJobs
 
 Runs all active jobs of the job list.
+
+### -StartNewInstance
+
+Launches a new instance of StaxRip
 
 ### -StartSmartCrop
 
