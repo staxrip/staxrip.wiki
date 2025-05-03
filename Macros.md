@@ -60,6 +60,7 @@ Global Macros
 | %audio_delay2% | Audio delay of the second audio track. |
 | %audio_file1% | File path of the first audio file. |
 | %audio_file2% | File path of the second audio file. |
+| %commandline% | Returns the command line used for the running app. |
 | %compressibility% | Compressibility value. |
 | %crop_bottom% | Bottom crop value. |
 | %crop_height% | Crop height. |
@@ -71,15 +72,17 @@ Global Macros
 | %current_time% | Returns the current time (12h). |
 | %current_time24% | Returns the current time (24h). |
 | %dpi% | DPI value of the main dialog. |
+| %empty% | Empty character for special use like removing transferred values. |
 | %encoder% | Name of the active video encoder. |
+| %encoder_codec% | Codec that is used by the active video encoder. |
 | %encoder_ext% | File extension of the format the encoder of the active project outputs. |
 | %encoder_out_file% | Output file of the video encoder. |
 | %encoder_profile% | Name of the selected video encoder profile name. |
 | %encoder_settings% | Settings of the active video encoder. |
 | %eval:expression% | Evaluates a PowerShell expression which may contain macros. |
 | %filter:name% | Returns the script code of a filter of the active project that matches the specified name. |
-| %media_info_audio:property% | Returns a MediaInfo audio property for the video source file. |
-| %media_info_video:property% | Returns a MediaInfo video property for the source file. |
+| %jobs% | Number of all jobs in Jobs List. |
+| %jobs_active% | Number of active jobs in Jobs List. |
 | %muxer_ext% | Output extension of the active muxer. |
 | %player% | Path of the media player. |
 | %plugin_dir% | AviSynth/VapourSynth plugin auto load directory. |
@@ -87,6 +90,8 @@ Global Macros
 | %pos_ms% | Current preview position in milliseconds. |
 | %processing% | Returns 'True' if a job is currently processing otherwise 'False'. |
 | %programs_dir% | Programs system directory. |
+| %progress% | Returns the current progress as Integer value. |
+| %progressline% | Returns the progress line received from the running app. |
 | %random:digits% | Returns a 'digits' long random number, whereas 'digits' is clamped between 1 and 10. |
 | %script_dir% | Users PowerShell scripts directory. |
 | %script_ext% | File extension of the AviSynth/VapourSynth script so either avs or vpy. |
@@ -105,12 +110,19 @@ Global Macros
 | %source_framerate% | Frame rate returned by the source filter AviSynth section. |
 | %source_frames% | Length in frames of the source video. |
 | %source_height% | Image height of the source video. |
+| %source_mi_a:property% | Returns the given MediaInfo property from the Audio section for the source file. Before ':' you can add a zero-based index for the track number of that section. |
+| %source_mi_ac% | Audio track count of the source video. |
+| %source_mi_g:property% | Returns the given MediaInfo property from the General section for the source file. |
+| %source_mi_t:property% | Returns the given MediaInfo property from the Text section for the source file. Before ':' you can add a zero-based index for the track number of that section. |
+| %source_mi_tc% | Text track count of the source video. |
+| %source_mi_v:Format% | Video codec of the source file. |
+| %source_mi_v:property% | Returns the given MediaInfo property from the Video section for the source file. Before ':' you can add a zero-based index for the track number of that section. |
+| %source_mi_vc% | Video track count of the source video. |
 | %source_name% | The name of the source file without file extension. |
 | %source_par_x% | Source pixel/sample aspect ratio. |
 | %source_par_y% | Source pixel/sample aspect ratio. |
 | %source_seconds% | Length in seconds of the source video. |
 | %source_temp_file% | File located in the temp directory using the same name as the source file. |
-| %source_video_format% | Video codec of the source file. |
 | %source_width% | Image width of the source video. |
 | %startup_dir% | Directory of the application. |
 | %system_dir% | System directory. |
@@ -134,3 +146,4 @@ Global Macros
 | %version% | StaxRip version. |
 | %video_bitrate% | Video bitrate in Kbps |
 | %working_dir% | Directory of the source file or the temp directory if enabled. |
+
